@@ -1,0 +1,11 @@
+{"last_period":"2026-W45","started":"2026-11-05T10:42:34+10:00",
+ "progress":["step-1","step-2","step-3","step-4: no live screens on the map, no browser lane","step-6","step-7: 0 appended","step-8"],
+ "recipes":[],
+ "assumptions":["first scored week: window opened at local Monday 2026-11-02T00:00:00+10:00 because no last_window_end existed","counted skip records as runs of that status","fleet total read across all 7 Employees in charter/fleet-map.md, wider than the 2 runlogs named in metric-map Fleet metrics","a weekly file absent for W45 and W44 at all six sibling paths counted as never published","the 2026-10-29 failure left no record, lease or state; most likely cause is the pre 2026-11-02 Sydney timed cron firing outside the Brisbane window; this run wrote state before any work"],
+ "budget_minutes_used":3,
+ "window_start":"2026-11-02T00:00:00+10:00","window_end":"2026-11-05T10:42:34+10:00","window_days":3.45,
+ "last_window_end":"2026-11-05T10:42:34+10:00","last_window_days":3.45,
+ "weeks_scored":1,"rate_floor":30,
+ "last_values":{"runs_recorded":109,"runs_ok":69,"runs_partial":18,"runs_failed":1,"runs_skipped_out_of_window":7,"runs_skipped_already_ran":14,"runs_chief_of_staff":12,"runs_web_dev":13,"runs_ad_manager":16,"runs_customer_service":17,"runs_sales":17,"runs_seo":15,"runs_social_media":19,"routines_silent":0,"faults_open":1,"decisions_proposed_total":5,"decisions_proposed_in_window":0,"decisions_accepted":0,"decisions_done":0,"malformed_lines":0,"sibling_weekly_files":0},
+ "sources":{"runs_recorded":"each employee runlog.jsonl per charter/fleet-map.md","routines_silent":"fleet/fleet.json","faults_open":"fleet/fleet.json","decisions":"decisions/decisions.jsonl","sibling_weekly_files":"weekly_output paths in charter/fleet-map.md","business":"not wired (charter/metric-map.md Business metrics empty)"},
+ "screens":{},"proof_appended":[],"malformed_lines":{},"archive_last_run":"2026-W45"}

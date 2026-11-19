@@ -1,0 +1,32 @@
+# Social Media Employee schedule commands, Grok Bot recurring tasks
+# Written by soc-intake-and-voice on 2026-10-23. schedule.register has no route from inside the kit, so the parent Grok Bot session creates one recurring task per entry.
+# Timezone for every cron: Australia/Sydney. One task per routine, named exactly after the routine id. Never chain them.
+# Fire times are SCHEDULE.md, moved where a sibling Employee on this computer already used the shipped minute. Leave the day of week field open on the monthly line.
+
+name: soc-engagement-sweep
+cron: 45 5 * * 1-5   (05:45 Mon to Fri, Australia/Sydney)
+prompt: Read /workspace/social-media-employee/routines/soc-engagement-sweep/SKILL.md and follow it.
+
+name: soc-calendar-standup
+cron: 0 7 * * 1-5   (07:00 Mon to Fri, window ends 07:20, before the publish run window opens at 07:22, Australia/Sydney)
+prompt: Read /workspace/social-media-employee/routines/soc-calendar-standup/SKILL.md and follow it.
+
+name: soc-publish-run
+cron: 45 7 * * 1-5   (07:45 Mon to Fri, after the standup; publishes nothing while the allow list is empty, Australia/Sydney)
+prompt: Read /workspace/social-media-employee/routines/soc-publish-run/SKILL.md and follow it.
+
+name: soc-material-sweep
+cron: 5 8 * * 1-5   (08:05 Mon to Fri, Australia/Sydney)
+prompt: Read /workspace/social-media-employee/routines/soc-material-sweep/SKILL.md and follow it.
+
+name: soc-draft-queue
+cron: 10 9 * * 1-5   (09:10 Mon to Fri, after the material sweep, Australia/Sydney)
+prompt: Read /workspace/social-media-employee/routines/soc-draft-queue/SKILL.md and follow it.
+
+name: soc-performance-review
+cron: 20 16 * * 5   (16:20 Fri, Australia/Sydney)
+prompt: Read /workspace/social-media-employee/routines/soc-performance-review/SKILL.md and follow it.
+
+name: soc-intake-and-voice
+cron: 55 12 1-7 * *   (12:55 on days 1 to 7, the guard keeps the first weekday only, Australia/Sydney)
+prompt: Read /workspace/social-media-employee/routines/soc-intake-and-voice/SKILL.md and follow it.

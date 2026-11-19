@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "routine": "seo-standup",
+  "period": "2026-11-03",
+  "observed_at": "2026-11-03T07:43:03+10:00",
+  "work_id": "morning-brief-2026-11-03",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Brief and board reconciled from four run records; no article work possible until the member picks one of the three candidate apps",
+  "artifacts": [
+    "brief-latest.md",
+    "board/board.json",
+    "board/WORK-BOARD.md",
+    "seo-latest.md"
+  ],
+  "blockers": [
+    {
+      "key": "no-property",
+      "step": "calendar promotion",
+      "kind": "input",
+      "owner": "member",
+      "evidence": "strategy/properties.md",
+      "verified_at": "2026-11-03T07:43:03+10:00",
+      "next_action": "member names which candidate app to grow (card C-001)",
+      "next_check": "next weekday standup"
+    }
+  ],
+  "next_action": "member answers C-001 and ticks C-002",
+  "next_check": "2026-11-04 standup",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "e9d996d2a6c4c2dbc4cae529d9bd47deb2adf048e3b2e691ba0d3671744843a4"
+    },
+    {
+      "path": "board/board.json",
+      "sha256": "3e2ee090591c3f9d42baadfef165adc6a02c2a8a0084e96d9fef5ea2bfb5a42b"
+    },
+    {
+      "path": "board/WORK-BOARD.md",
+      "sha256": "a6d33baebf27f61b9d3fd762fcc6912c72ee8045dfbbcaaf05d41cdfed6a4e2a"
+    },
+    {
+      "path": "seo-latest.md",
+      "sha256": "b5dc23b4b78b0c4fbc603fbc942be3dc156e8fa23e770c9fb85658b6f42eb54a"
+    }
+  ]
+}

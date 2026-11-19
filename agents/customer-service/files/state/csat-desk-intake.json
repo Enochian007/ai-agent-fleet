@@ -1,0 +1,60 @@
+{
+ "last_period": "2026-11",
+ "started": "2026-11-02T13:49:46+10:00",
+ "complete": true,
+ "progress": [
+  "evidence-read",
+  "product-updated",
+  "channels-retested",
+  "drift-checked",
+  "kit-checked"
+ ],
+ "recipes": [],
+ "assumptions": [
+  "monthly pass run as a same day catch up at 13:50 Australia/Brisbane after the Sydney time registration skipped the 12:50 fire",
+  "registered jobs could not be listed from inside the kit; csat-inbox-sweep, csat-reply-desk and csat-desk-standup have no run since 2026-10-23 and the others have never run, so their registration is unconfirmed",
+  "desk/desk.json does not exist yet because csat-desk-standup has never run; desk counts read n/a",
+  "dev-comments and github-issues re-tested by fetch 2026-11-02: 0 comments on 11 DEV posts, 0 issues on AXIS and QuantumApp; codepen-comments and support-mailbox still unresolved",
+  "severity rules and member claims still unconfirmed; not yet a month since first run, so no card filed"
+ ],
+ "budget_minutes_used": 6,
+ "csat_root": "/workspace/customer-service-employee",
+ "timezone_id_at_intake": "Australia/Sydney",
+ "first_run_completed_on": "2026-10-23",
+ "research_done_on": "2026-10-23",
+ "dashboard_built_on": "2026-10-23",
+ "capability_notes": [
+  "shell.run, file read and write, web.fetch through curl and the harness fetch, web.search through the harness search: present",
+  "browser: a headless Chrome on this computer with no session of Dan's, so a signed in mailbox or helpdesk is unreadable",
+  "mail.read, helpdesk.read, billing.read: absent, no connector for any of them",
+  "schedule.register: no route from inside the kit; the parent Grok Bot session registers recurring tasks from schedule-commands.txt",
+  "brief.deliver: through the bot's own thread when a scheduled run posts",
+  "claude auth status: not applicable on Grok Bot, the runs are Grok Bot recurring tasks, not a Claude CLI"
+ ],
+ "installed_employees": [
+  "web-dev-employee",
+  "chief-of-staff-employee",
+  "seo-employee",
+  "ad-manager-employee",
+  "sales-employee",
+  "social-media-employee"
+ ],
+ "dashboard_tabs": [
+  "Today: board and brief, always",
+  "Waiting: open tickets, always",
+  "Drafts: reply queue, always",
+  "At risk: churn flags, always",
+  "Week: Friday report, always"
+ ],
+ "registered_times": {
+  "csat-inbox-sweep": "06:40",
+  "csat-desk-standup": "07:40",
+  "csat-reply-desk": "08:20",
+  "csat-churn-watch": "09:25",
+  "csat-deflection-desk": "11:05 wed",
+  "csat-satisfaction-report": "16:10 fri",
+  "csat-desk-intake": "12:50 days 1 to 7",
+  "csat-taxonomy-refresh": "14:10 days 25 to 31"
+ },
+ "contribution_cursor": "2026-11-02"
+}

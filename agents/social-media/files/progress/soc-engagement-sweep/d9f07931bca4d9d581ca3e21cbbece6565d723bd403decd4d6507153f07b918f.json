@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "routine": "soc-engagement-sweep",
+  "period": "2026-11-06",
+  "observed_at": "2026-11-05T19:51:30.000Z",
+  "work_id": "engagement-monitor-ai-myths-buffer",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "Nothing due yet before tonight. Buffer has 0 sent and 0 error posts on YouTube AI-Myths and TikTok @aimyths.explained; 20 scheduled posts intact including ai-detectors at 19:00/20:00 Brisbane. DEV public list: 0 comments on 11 posts. Empty reply queue written.",
+  "artifacts": [
+    "queue/2026-11-06-replies.md"
+  ],
+  "blockers": [
+    {
+      "key": "dev-notifications-session",
+      "step": "inbound:dev notifications and mentions",
+      "kind": "access",
+      "owner": "member",
+      "evidence": "no signed in DEV session on this computer, unchanged since 2026-10-23",
+      "verified_at": "2026-11-05T19:51:30.000Z",
+      "next_action": "Member signs in to DEV in the Grok Bot box browser if notifications should be swept",
+      "next_check": "next weekday run"
+    },
+    {
+      "key": "yt-tt-notifications-session",
+      "step": "inbound:youtube and tiktok notifications DMs comments",
+      "kind": "access",
+      "owner": "member",
+      "evidence": "Buffer covers post status and scheduled metrics; signed-in YouTube Studio or TikTok session not on this computer for comment or DM capture",
+      "verified_at": "2026-11-05T19:51:30.000Z",
+      "next_action": "Member signs in to YouTube and TikTok on the box browser if comment and DM sweeps are wanted beyond Buffer metrics",
+      "next_check": "next weekday run after first Short goes live"
+    }
+  ],
+  "next_action": "Re-check Buffer after 19:00/20:00 Brisbane tonight for ai-detectors sent status; confirm live on public channels tomorrow morning",
+  "next_check": "2026-11-07",
+  "verified_artifacts": [
+    {
+      "path": "queue/2026-11-06-replies.md",
+      "sha256": "81690bf546f12f085062b6215f361c77cd75bc8fc5f89e4f60e709ec0184e551"
+    }
+  ]
+}

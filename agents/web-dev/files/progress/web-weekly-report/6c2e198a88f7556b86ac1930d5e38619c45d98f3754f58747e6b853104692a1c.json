@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "routine": "web-weekly-report",
+  "period": "2026-W45",
+  "observed_at": "2026-11-06T15:40:23+10:00",
+  "work_id": "weekly-score-2026-W45",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "First scored week 2026-W45 report written with sourced numbers from health/checks.jsonl and runlog.jsonl; changes and deps ledgers absent so those blocks are n/a; no fix or stop card; replay skipped.",
+  "artifacts": [
+    "reports/report-2026-W45.md"
+  ],
+  "blockers": [
+    {
+      "key": "changes-ledger-missing",
+      "step": "Step 3 fold changes",
+      "kind": "input",
+      "owner": "web-fix-runner",
+      "evidence": "changes/ directory absent under /workspace/web-dev-employee",
+      "verified_at": "2026-11-06",
+      "next_action": "web-fix-runner creates changes/changes.jsonl on its next drafting run",
+      "next_check": "2026-W46"
+    },
+    {
+      "key": "deps-ledger-missing",
+      "step": "Step 3 fold deps",
+      "kind": "input",
+      "owner": "web-dependency-run",
+      "evidence": "deps/ directory absent under /workspace/web-dev-employee",
+      "verified_at": "2026-11-06",
+      "next_action": "web-dependency-run creates deps/dependency-ledger.jsonl when a project becomes eligible",
+      "next_check": "2026-W46"
+    }
+  ],
+  "next_action": "web-standup names reports/report-2026-W45.md in Monday brief; web-dependency-run reads project order heading",
+  "next_check": "2026-W46",
+  "verified_artifacts": [
+    {
+      "path": "reports/report-2026-W45.md",
+      "sha256": "caacd3556d18997e94fef10df78afecad0299faf27c7cce0cfe7ac7166a7c7ab"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "routine": "ads-change-list",
+  "period": "2026-W45",
+  "start": "2026-11-06T16:16:36+10:00",
+  "end": "2026-11-06T16:17:44+10:00",
+  "status": "partial",
+  "outputs": [
+    "changes/change-list-2026-W45.md (dead week, Numbers only)",
+    "state/ads-change-list.json (first run)"
+  ],
+  "blockers": [
+    "metrics/daily.jsonl held no row inside the window (file absent); ads-account-read has no reachable ad account, C-002 already open",
+    "plan/offer.md monthly ceiling and daily cap are unresolved; C-006 already open for the member"
+  ],
+  "notes": "window 2026-11-02 to 2026-11-06 on reporting dates; first ever run; 0 applied changes scored; no landing page check; no new cards (C-002 and C-006 cover the gaps); no browser lock; copy-check: script; push: not available; claim finish next"
+}

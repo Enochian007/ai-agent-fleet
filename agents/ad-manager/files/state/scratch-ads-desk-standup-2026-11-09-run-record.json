@@ -1,0 +1,19 @@
+{
+ "routine": "ads-desk-standup",
+ "period": "2026-11-09",
+ "start": "2026-11-09T07:47:08+10:00",
+ "end": "2026-11-09T07:51:44+10:00",
+ "status": "ok",
+ "outputs": [
+  "brief-latest.md (2 waiting, 4 blocked)",
+  "board/board.json (6 cards, +0 folded)",
+  "board/LAUNCH-BOARD.md",
+  "briefs/brief-2026-11-09.md",
+  "ads-latest.md",
+  "operating-summary.md"
+ ],
+ "blockers": [
+  "ads-account-read: no ad account is recorded or connected, so no account screen was opened and nothing was read"
+ ],
+ "notes": "inbox_cursor 6, runlog_lines_read 27; no ticks; applied dates stamped as the observation date; copy-check: script; brief: file only; push: not available; work-cycle delivery stalled since 2026-11-06"
+}

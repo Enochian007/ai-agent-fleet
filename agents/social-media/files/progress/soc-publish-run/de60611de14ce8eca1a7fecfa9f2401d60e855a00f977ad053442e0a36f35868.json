@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "routine": "soc-publish-run",
+  "period": "2026-11-04",
+  "observed_at": "2026-11-04T08:00:46+10:00",
+  "work_id": "publish-2026-11-04",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unknown",
+  "summary": "Nothing publishable today: the one due slot (S-008, DEV Community) is drafted but its destination is not on the publish allow list, which is still empty, and RELEASES.md has no rows.",
+  "artifacts": [],
+  "blockers": [],
+  "next_action": "Dan writes a destination into plan/channels.md publish_allow_list when he wants posts to go out; soc-publish-run checks again next weekday",
+  "next_check": "2026-11-05",
+  "verified_artifacts": []
+}

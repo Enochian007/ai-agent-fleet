@@ -1,0 +1,51 @@
+{
+ "last_period": "2026-11-06",
+ "started": "2026-11-06T07:36:30+10:00",
+ "progress": [
+  "guard",
+  "preflight",
+  "fold",
+  "reconcile",
+  "inbox",
+  "readiness",
+  "pipeline",
+  "blockers",
+  "brief",
+  "digest",
+  "archive",
+  "record"
+ ],
+ "budget_minutes_used": 3,
+ "inbox_cursor": 5,
+ "runlog_lines_read": 23,
+ "queue_ticks_reconciled": [],
+ "next_card_id": 6,
+ "blocker_ages": {
+  "sales-desk-setup|no mailbox name is settled in strategy/accounts.md, so the drafting routines cannot compose in a mailbox": {
+   "first_seen": "2026-11-03",
+   "last_seen": "2026-11-03",
+   "routine": "sales-desk-setup"
+  },
+  "sales-first-touch-drafts|strategy/accounts.md names no mailbox, so the drafts are in the queue file only and not in a Drafts folder; Dan names the account under ## Mailbox": {
+   "first_seen": "2026-11-04",
+   "last_seen": "2026-11-04",
+   "routine": "sales-first-touch-drafts"
+  }
+ },
+ "assumptions": [
+  "2026-11-03: first run with no state file, so run records were taken from the last four calendar days and strategy and improvements changelog lines were surfaced in full once",
+  "2026-11-03: a tick is reconciled on the day it is observed, and the archive window bounds how far back queue boxes are read",
+  "2026-11-03: sent_on is stamped as the date the kit observed a tick, not the date of the send"
+ ],
+ "assumptions_seen": [
+  "2026-11-03: first run with no state file, so run records were taken from the last four calendar days and strategy and improvements changelog lines were surfaced in full once",
+  "2026-11-03: a tick is reconciled on the day it is observed, and the archive window bounds how far back queue boxes are read",
+  "2026-11-03: sent_on is stamped as the date the kit observed a tick, not the date of the send"
+ ],
+ "improvements_cursor": "2026-10-23",
+ "archive_last_run": "2026-11-06",
+ "last_run_end": "2026-11-06T07:37:47+10:00",
+ "capacity_default_recorded": false,
+ "kit_news_seen_on": "2026-11-02",
+ "paused_since": null
+}

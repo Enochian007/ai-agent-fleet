@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "routine": "soc-calendar-standup",
+  "period": "2026-11-16",
+  "observed_at": "2026-11-16T06:57:20+10:00",
+  "work_id": "morning-brief-2026-11-16",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Calendar reconciled (S-015 missed, S-016 planned) and the brief names today's Buffer 19:00 and 20:00 posts, the 15 Nov media 402 failures, and how to stop tonight's posts.",
+  "artifacts": [
+    "brief-latest.md",
+    "calendar/calendar.json",
+    "calendar/CALENDAR.md",
+    "soc-latest.md",
+    "briefs/brief-2026-11-16.md"
+  ],
+  "blockers": [],
+  "next_action": "Dan reads the brief and decides how to fix the disabled Vercel media host before 19:00 Australia/Brisbane.",
+  "next_check": "2026-11-17",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "a85e17142f070acef2e89ffa243548dbad375beac883d81e3dbfd53b5973aeb3"
+    },
+    {
+      "path": "calendar/calendar.json",
+      "sha256": "5b14af7736a1ed6da300e90a25acdaa040b756c872a09f11838d84d447b80f76"
+    },
+    {
+      "path": "calendar/CALENDAR.md",
+      "sha256": "140a1cd2a5854f30f55f61ad29a00f588db2c6145dd9e2194c713a8e4e8a0dcb"
+    },
+    {
+      "path": "soc-latest.md",
+      "sha256": "19a86a6725ea3ffdd30baf88e5e026550737c896db30029738216daab824ff5e"
+    },
+    {
+      "path": "briefs/brief-2026-11-16.md",
+      "sha256": "a85e17142f070acef2e89ffa243548dbad375beac883d81e3dbfd53b5973aeb3"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "routine": "seo-intake-and-map",
+  "period": "2026-11",
+  "observed_at": "2026-11-02T14:58:00+10:00",
+  "work_id": "monthly-intake-2026-11",
+  "expected": true,
+  "delivery": "advanced",
+  "business": "unmeasured",
+  "summary": "Monthly pass: confirmed the eight scheduled jobs match SCHEDULE.md, kit is current, and recorded three live member web apps as candidate properties so the member can pick one in a line; still no property adopted",
+  "artifacts": [
+    "strategy/properties.md",
+    "strategy/CHANGELOG.md"
+  ],
+  "blockers": [
+    {
+      "key": "no-property",
+      "step": "property discovery",
+      "kind": "input",
+      "owner": "member",
+      "evidence": "strategy/properties.md",
+      "verified_at": "2026-11-02T14:55:00+10:00",
+      "next_action": "member names which candidate site (or another URL) to grow, card C-001",
+      "next_check": "by hand intake rerun once named, else 2026-12 first weekday"
+    }
+  ],
+  "next_action": "member picks a site; intake then writes its property block",
+  "next_check": "2026-12 first weekday",
+  "verified_artifacts": [
+    {
+      "path": "strategy/properties.md",
+      "sha256": "75000b81b3127c27644a27fc4c3cc7fa3242b1464f98f78f910ff4ee2995384b"
+    },
+    {
+      "path": "strategy/CHANGELOG.md",
+      "sha256": "aad411908fa758cf24a21b9c07dbe92a9778ff192e035da71c704d889d979017"
+    }
+  ]
+}

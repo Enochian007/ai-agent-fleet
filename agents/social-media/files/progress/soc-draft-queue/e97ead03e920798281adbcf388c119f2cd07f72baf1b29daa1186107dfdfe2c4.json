@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "soc-draft-queue",
+  "period": "2026-11-09",
+  "observed_at": "2026-11-08T23:16:09.529Z",
+  "work_id": "draft-S-012",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Tomorrow DEV slot S-012 drafted as a short-note on pillar p-2, body and entry passed copy-check, link confirmed by fetch",
+  "artifacts": [
+    "queue/2026-11-09-dev.md"
+  ],
+  "blockers": [],
+  "next_action": "soc-calendar-standup surfaces the draft; DEV publish allow list stays empty so Dan posts it himself if wanted; soc-material-sweep needs new material to end the short-note run",
+  "next_check": "2026-11-10",
+  "verified_artifacts": [
+    {
+      "path": "queue/2026-11-09-dev.md",
+      "sha256": "a752771a7ef69301833029f3155320a3cb7d653bf6c14ed924f5ca79f35da5cd"
+    }
+  ]
+}

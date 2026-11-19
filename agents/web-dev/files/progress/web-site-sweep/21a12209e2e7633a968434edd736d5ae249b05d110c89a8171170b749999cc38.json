@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "routine": "web-site-sweep",
+  "period": "2026-11-04",
+  "observed_at": "2026-11-04T06:56:00+10:00",
+  "work_id": "daily-sweep",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "First full sweep of the six watched Vercel projects: six reachability checks passed, six host runtime log surfaces read through the Vercel connector with no error lines, digest rewritten. Console and render timing not measured.",
+  "artifacts": [
+    "health/checks.jsonl",
+    "health/health-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "web-standup folds the new checks this morning",
+  "next_check": "2026-11-05",
+  "verified_artifacts": [
+    {
+      "path": "health/checks.jsonl",
+      "sha256": "2d412161705a8a49c8965355170e459f8e0e61702c82f81c67379f53c240c9f6"
+    },
+    {
+      "path": "health/health-latest.md",
+      "sha256": "e043b674de145d79f0d9a7ba98078fee6027b8a7f39ad23a5585b6c63d5e0cd4"
+    }
+  ]
+}

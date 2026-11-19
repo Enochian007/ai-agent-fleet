@@ -1,0 +1,10 @@
+# One recurring task per routine, Australia/Sydney local time, working folder /workspace/web-dev-employee
+
+web-site-sweep | cron: 45 6 * * 1-5 | 06:45 Mon to Fri | prompt: Read /workspace/web-dev-employee/routines/web-site-sweep/SKILL.md and follow it.
+web-standup | cron: 30 7 * * 1-5 | 07:30 Mon to Fri | prompt: Read /workspace/web-dev-employee/routines/web-standup/SKILL.md and follow it.
+web-fix-runner | cron: 10 8 * * 1-5 | 08:10 Mon to Fri | prompt: Read /workspace/web-dev-employee/routines/web-fix-runner/SKILL.md and follow it.
+web-platform-guard | cron: 30 10 * * 1 | 10:30 Mon | prompt: Read /workspace/web-dev-employee/routines/web-platform-guard/SKILL.md and follow it.
+web-inventory-refresh | cron: 45 11 1-7 * * | 11:45 on days 1 to 7, the guard skips weekend days | prompt: Read /workspace/web-dev-employee/routines/web-inventory-refresh/SKILL.md and follow it.
+web-dependency-run | cron: 30 13 * * 3 | 13:30 Wed | prompt: Read /workspace/web-dev-employee/routines/web-dependency-run/SKILL.md and follow it.
+web-weekly-report | cron: 30 15 * * 5 | 15:30 Fri | prompt: Read /workspace/web-dev-employee/routines/web-weekly-report/SKILL.md and follow it.
+web-guardrail-review | cron: 45 16 22-31 * * | 16:45 on days 22 to 31, the guard runs only on a weekday in the last seven days | prompt: Read /workspace/web-dev-employee/routines/web-guardrail-review/SKILL.md and follow it.

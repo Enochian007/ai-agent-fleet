@@ -1,0 +1,36 @@
+# Customer Satisfaction Employee schedule commands, Grok Bot recurring tasks
+# Written by csat-desk-intake on 2026-10-23. schedule.register has no route from inside the kit, so the parent Grok Bot session creates one recurring task per entry.
+# Timezone for every cron: Australia/Sydney. One task per routine, named exactly after the routine id. Never chain them.
+# Fire times are SCHEDULE.md, moved where a sibling Employee on this computer already used the shipped minute. Leave the day of week field open on the two monthly lines.
+
+name: csat-inbox-sweep
+cron: 40 6 * * 1-5   (06:40 Mon to Fri, Australia/Sydney)
+prompt: Read /workspace/customer-service-employee/routines/csat-inbox-sweep/SKILL.md and follow it.
+
+name: csat-desk-standup
+cron: 40 7 * * 1-5   (07:40 Mon to Fri, Australia/Sydney)
+prompt: Read /workspace/customer-service-employee/routines/csat-desk-standup/SKILL.md and follow it.
+
+name: csat-reply-desk
+cron: 20 8 * * 1-5   (08:20 Mon to Fri, after the sweep, Australia/Sydney)
+prompt: Read /workspace/customer-service-employee/routines/csat-reply-desk/SKILL.md and follow it.
+
+name: csat-churn-watch
+cron: 25 9 * * 1-5   (09:25 Mon to Fri, after the reply desk, Australia/Sydney)
+prompt: Read /workspace/customer-service-employee/routines/csat-churn-watch/SKILL.md and follow it.
+
+name: csat-deflection-desk
+cron: 5 11 * * 3   (11:05 Wed, Australia/Sydney)
+prompt: Read /workspace/customer-service-employee/routines/csat-deflection-desk/SKILL.md and follow it.
+
+name: csat-satisfaction-report
+cron: 10 16 * * 5   (16:10 Fri, Australia/Sydney)
+prompt: Read /workspace/customer-service-employee/routines/csat-satisfaction-report/SKILL.md and follow it.
+
+name: csat-desk-intake
+cron: 50 12 1-7 * *   (12:50 on days 1 to 7, the guard keeps the first weekday only, Australia/Sydney)
+prompt: Read /workspace/customer-service-employee/routines/csat-desk-intake/SKILL.md and follow it.
+
+name: csat-taxonomy-refresh
+cron: 10 14 25-31 * *   (14:10 on days 25 to 31, the guard keeps one last weekday run, Australia/Sydney)
+prompt: Read /workspace/customer-service-employee/routines/csat-taxonomy-refresh/SKILL.md and follow it.

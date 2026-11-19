@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "routine": "soc-engagement-sweep",
+  "period": "2026-11-09",
+  "observed_at": "2026-11-09T05:56:25+10:00",
+  "work_id": "engagement-monitor-ai-myths-buffer",
+  "expected": true,
+  "delivery": "advanced",
+  "business": "unmeasured",
+  "summary": "First live posts after Friday confirmed. Four YouTube Shorts live on the handle with matching first lines. Three TikTok videos confirmed live from public pages or a matching related card. Buffer had no error posts and no overdue scheduled posts. Two YouTube comments drafted into today's reply queue. TikTok comment text was behind a sign-in wall so those replies were not drafted. Hands TikTok is an engagement spike versus the other TikTok posts.",
+  "artifacts": [
+    "queue/2026-11-09-replies.md",
+    "posts/metrics.jsonl",
+    "posts/posts.jsonl",
+    "engagement/inbound.jsonl"
+  ],
+  "blockers": [
+    {
+      "key": "yt-tt-notifications-session",
+      "step": "inbound:tiktok comments",
+      "kind": "access",
+      "owner": "member",
+      "evidence": "public TikTok comments panel showed Log in to comment; no comment text was readable without a signed-in session",
+      "verified_at": "2026-11-08T19:56:25.000Z",
+      "next_action": "Member signs in to TikTok on this computer if TikTok comment text should be drafted",
+      "next_check": "next weekday run"
+    }
+  ],
+  "next_action": "Member pastes the two YouTube replies from queue/2026-11-09-replies.md and decides whether to sign in for TikTok comments on the hands video",
+  "next_check": "2026-11-10"
+}

@@ -1,0 +1,19 @@
+AI phishing emails can be polished and personal, so perfect spelling is no longer a sign that an email is genuine.
+
+Check the real sender address, hover over or long-press links, watch for urgency or secrecy, and go to the official site or app yourself for anything about money or passwords.
+
+Spotting scam emails by their bad spelling? AI just took that clue away.
+
+Scammers can now use AI tools to write polished, personal messages in perfect English, in seconds and at huge scale. So a well written email is no longer a sign that it's genuine. 
+
+1) check the real sender address, and hover over or long-press links to see where they actually go before you click.
+2) watch for pressure: an urgent deadline, a locked account, or a request to keep it secret. Real organisations rarely demand action within minutes.
+3) if it's about money or passwords, go to the official website or app yourself instead of using the link in the message. Report suspicious messages, and warn anyone else who might get the same one.
+
+Judge the request, not the grammar.
+
+Sources:
+• FBI IC3 PSA, criminals using generative AI to facilitate fraud (Dec 2024): https://www.ic3.gov/PSA/2024/PSA241203
+• CISA, Recognize and report phishing: https://www.cisa.gov/secure-our-world/recognize-and-report-phishing
+
+#Shorts #Phishing #CyberSecurity #AI #ScamAlert

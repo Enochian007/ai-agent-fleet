@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "cos-metrics-review",
+  "period": "2026-W45",
+  "observed_at": "2026-11-05T10:44:34+10:00",
+  "work_id": "metrics-review-weekly",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "First weekly scorecard written: 109 run records across 7 Employees counted by status with a source beside every figure, 1 open fault and 5 decisions cited; business metrics not wired; passed copy-check.",
+  "artifacts": [
+    "metrics/metrics-2026-W45.md"
+  ],
+  "blockers": [],
+  "next_action": "cos-decision-brief reads metrics/metrics-2026-W45.md on Friday 2026-11-06",
+  "next_check": "2026-W46",
+  "verified_artifacts": [
+    {
+      "path": "metrics/metrics-2026-W45.md",
+      "sha256": "4be76cb1ff0895862bc53ba4508206ef3b9bc8b6534eccc54a7f024d82b088f9"
+    }
+  ]
+}

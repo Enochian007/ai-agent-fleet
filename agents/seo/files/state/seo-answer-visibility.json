@@ -1,0 +1,16 @@
+{
+  "last_period": "2026-W45",
+  "started": "2026-11-05T11:18:07+10:00",
+  "run_id": "sav-2026-W45-f25b8a16",
+  "claim_token_ref": "<ask the user for …>",
+  "progress": [
+    "gsc native report: unavailable x3 recorded",
+    "inbox: research card for question set appended"
+  ],
+  "assumptions": [],
+  "budget_minutes_used": 0,
+  "proposed_keys": [
+    "research|answer-map-question-set-v1"
+  ],
+  "coverage": {}
+}

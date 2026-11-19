@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "routine": "cos-fault-dossier",
+  "period": "2026-11-06",
+  "observed_at": "2026-11-06T14:54:00+10:00",
+  "work_id": "fault-dossier-monitor-2026-11-06",
+  "expected": true,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "One open fault in fleet/fleet.json; web-weekly-report silent-stop skipped as younger than one weekly period; Friday fire window not yet open; no dossier written.",
+  "artifacts": [],
+  "blockers": [],
+  "next_action": "Re-check web-weekly-report after its Friday 2026-11-06 fire window, on the next weekday dossier run.",
+  "next_check": "2026-11-09",
+  "verified_artifacts": []
+}

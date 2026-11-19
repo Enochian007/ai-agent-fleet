@@ -1,0 +1,101 @@
+{
+ "last_period": "2026-11-16",
+ "started": "2026-11-13T07:38:46+10:00",
+ "progress": [
+  "step 1 preflight",
+  "step 2 fold (runlog lines 29 to 33)",
+  "step 3 no ticks, no ledger closures",
+  "step 4 inbox: 0 lines",
+  "step 5 no next card",
+  "step 6 board",
+  "step 7 blockers: index sweep old cleared, new added",
+  "step 8 brief",
+  "step 9 seo-latest",
+  "step 10 archive skipped"
+ ],
+ "assumptions": [
+  "the unit of work is a record observed today, not the day it was written, bounded by the archive window",
+  "the SCHEDULE.md browser value never is read as this routine's lane none",
+  "2026-11-09: no technical or refresh card open, so the draft run works research card C-006 rather than a calendar promotion",
+  "2026-11-10: C-006 left done although its markdown box was unticked, because the draft run closed it after the board was drawn.",
+  "2026-11-10: no calendar entry promoted, given the rejected routes, Atlas rename wait and I Ching hold.",
+  "2026-11-13: index sweep exit with no work attributed to strategy/properties.md declaring no sitemap although C-007 and C-011 record live ones; intake is the only writer."
+ ],
+ "budget_minutes_used": 7,
+ "inbox_cursor": 13,
+ "runlog_lines_read": 39,
+ "next_card_id": 14,
+ "blocker_ages": {
+  "seo-intake-and-map|no property: three live web apps found, none adopted until the member names which to grow (card C-001, see strategy/properties.md)": {
+   "first_seen": "2026-11-02",
+   "last_seen": "2026-11-02",
+   "routine": "seo-intake-and-map"
+  },
+  "seo-calendar-refill|each property defended fewer than a third of its 30 entry block (calendar/CALENDAR.md): topic maps are young and no rank evidence exists yet (3 research cards for seo-intake-and-map)": {
+   "first_seen": "2026-11-05",
+   "last_seen": "2026-11-05",
+   "routine": "seo-calendar-refill"
+  },
+  "seo-answer-visibility|the answer map has no buyer-question set yet, so no answers could be sampled; the member supplies or approves the questions through seo-intake-and-map": {
+   "first_seen": "2026-11-06",
+   "last_seen": "2026-11-06",
+   "routine": "seo-answer-visibility"
+  },
+  "seo-answer-visibility|no Search Console property is mapped and no Search Console read route exists, so the native Generative AI report could not be read": {
+   "first_seen": "2026-11-06",
+   "last_seen": "2026-11-06",
+   "routine": "seo-answer-visibility"
+  },
+  "seo-index-sweep|no property declares a sitemap or article route yet, so there was nothing to request": {
+   "first_seen": "2026-11-10",
+   "last_seen": "2026-11-10",
+   "routine": "seo-index-sweep"
+  }
+ },
+ "assumptions_seen": [
+  "SEO_ROOT is /workspace/seo-employee on the Grok Bot box; the synced folder rule does not apply. Correct: name another folder.",
+  "No property: no home URL was named and none was found on GitHub, DEV Community or CodePen. Correct: reply with the site URL, and its repository and branch if any.",
+  "QuantumApp (empty GitHub repository) is not treated as a property until it has code or a live URL. Correct: name its live URL.",
+  "DEV Community and CodePen profiles are not adopted as publishing properties. Correct: say which one this Employee should publish to.",
+  "Voice samples are the member's one line DEV captions, marked provisional. Correct: point at writing that sounds more like you.",
+  "Working days Monday to Friday, three cards a day, pushes 09:00 to 18:00. Correct: one line in strategy/properties.md Corrections.",
+  "Country and audience not established; no search locale chosen. Correct: name the country the business sells into.",
+  "Four fire times moved off minutes shared with the Chief of Staff Employee (standup 07:20, refill 13:05, intake 14:40, rank review 16:30). Correct: edit the row in SCHEDULE.md.",
+  "Brief delivery on Grok Bot is the bot's own thread, per CAPABILITIES.md brief.deliver. Correct: name another route.",
+  "the unit of work is a record observed today, not the day it was written, bounded by the archive window",
+  "the SCHEDULE.md browser value never is read as this routine's lane none",
+  "2026-11: three live member web apps (Atlas Game Design Studio, AstrologyPro, I Ching Oracle) recorded as candidates, not adopted until the member names one. Correct: name the one to grow.",
+  "2026-11-03: all three properties have no article route; pillars are plans for pages until Web Dev adds a route the member approves. Correct: name where articles should live.",
+  "Country for all three properties not established; English, global by default. Correct: name the country each site serves.",
+  "Atlas Game Design Studio is being renamed; brand queries are not targeted until the name is settled. Correct: give the new name.",
+  "Voice file unchanged: still the provisional DEV captions; the three sites' copy is product UI, not prose. Correct: point at writing that sounds like you.",
+  "seo-calendar-refill: the 64 hexagram reference pages suit a reference route rather than the weekday article queue",
+  "seo-calendar-refill: the online 3D game maker query was dropped as commercial intent",
+  "seo-calendar-refill: entries can be drafted but not published until a publish route exists on each site",
+  "seo-calendar-refill: rank review has not run, so the refill used the topic map and live result sets only",
+  "seo-calendar-refill: competitors read by plain fetch, no browser",
+  "seo-calendar-refill: no new statistics entered; probability tables left for the writer to derive and verify",
+  "seo-draft-run: C-003 artifact named strategy/properties.md, which the draft run never writes; the brief went to drafts/c-003-atlas-crawl-basics/brief.md",
+  "seo-draft-run: C-004 artifact named strategy/properties.md, which the draft run never writes; the brief went to drafts/c-004-astrology-crawl-basics/brief.md",
+  "Assumed: with no technical or refresh card open and no article route on any site, the draft run works the research card C-006 instead of promoting a calendar entry.",
+  "2026-11-10: C-006 left done although its markdown box was unticked, because the draft run closed it after the board was drawn.",
+  "2026-11-10: no calendar entry promoted, given the rejected routes, Atlas rename wait and I Ching hold.",
+  "no property has a publish_route yet, so these entries can be drafted but not published until the member releases a route",
+  "2026-11-09: no technical or refresh card open, so the draft run works research card C-006 rather than a calendar promotion",
+  "tracking/rank-latest.md says the rank review has not run: researched from the topic map and live result sets only",
+  "no new statistics entered; probability tables left for the writer to derive and verify at draft time",
+  "competitors were read by plain fetch of page text and headings plus search excerpts; no browser used",
+  "GSC Generative AI figures taken from tracking/generative-ai-latest.md (seo-answer-visibility 2026-11-05) rather than a live console read this run, because no Search Console property or read route exists.",
+  "zero-work exit: no property declares a sitemap or post prefix",
+  "Baseline week: last_window_end was absent, so window_start was set to window_end minus 28 days with no comparison.",
+  "hexagram-by-number cluster not fed by calendar entries: 64 reference pages suit a reference route rather than a weekday article queue",
+  "dropped the online 3D game maker query: its result set is tool landing pages, commercial intent"
+ ],
+ "improvements_cursor": 7,
+ "refresh_share_this_week": 0,
+ "cards_promoted": [],
+ "archive_last_run": "2026-11-03",
+ "last_run_end": "2026-11-16T07:45:00+10:00",
+ "capacity_default_recorded": true,
+ "kit_news_seen_on": null
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "routine": "sales-followup-sweep",
+  "period": "2026-11-06",
+  "observed_at": "2026-11-06T13:50:00+10:00",
+  "work_id": "followup-monitor-2026-11-06",
+  "expected": true,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "Checked replies and due follow ups; no sent threads to search and nobody due. Mailbox phases skipped because accounts.md has no settled mailbox.",
+  "artifacts": [],
+  "blockers": [],
+  "next_action": "Wait for member ticks so standup can write sent_on; next eligible weekday period rechecks.",
+  "next_check": "2026-11-07 weekday afternoon window"
+}

@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "routine": "sales-desk-standup",
+  "period": "2026-11-05",
+  "observed_at": "2026-11-05T07:29:42+10:00",
+  "work_id": "daily-brief-and-pipeline",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Morning brief written with the veto line; three queue files read with no ticks, pipeline unchanged, mailbox blockers still open and verified against strategy/accounts.md",
+  "artifacts": [
+    "brief-latest.md",
+    "briefs/brief-2026-11-05.md",
+    "pipeline/pipeline.json",
+    "pipeline/PIPELINE.md",
+    "sales-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "Member names the mailbox in strategy/accounts.md and ticks any first touch he sends",
+  "next_check": "2026-11-06",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "1c57ac52dc3331b7d0a323b2f8af54aac6a5b7bb9ccc133710c370aeacf2c465"
+    },
+    {
+      "path": "briefs/brief-2026-11-05.md",
+      "sha256": "1c57ac52dc3331b7d0a323b2f8af54aac6a5b7bb9ccc133710c370aeacf2c465"
+    },
+    {
+      "path": "pipeline/pipeline.json",
+      "sha256": "35efaafdb5266e83d7f0df147f8fa0ca2b56f2448dabee82feadbf85597e144e"
+    },
+    {
+      "path": "pipeline/PIPELINE.md",
+      "sha256": "759b33aab456e6b81de12633541b10e2e641f53d2c207254890fd469cf1beb52"
+    },
+    {
+      "path": "sales-latest.md",
+      "sha256": "dd241947245078b8fdfe01d095f3a31969fa746c31a5665fa973cfaea5307003"
+    }
+  ]
+}

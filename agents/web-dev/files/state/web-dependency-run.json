@@ -1,0 +1,58 @@
+{
+ "last_period": "2026-W45",
+ "progress": [
+  {
+   "order": [
+    "quantumapp",
+    "aeonpegasus",
+    "atlas-game-studio",
+    "iching-oracle",
+    "astrology-pro",
+    "aegis-pegasus",
+    "atlas-nexus"
+   ],
+   "source": "inventory priority (no reports/ file exists)"
+  },
+  {
+   "project": "quantumapp",
+   "outcome": "skipped: no package_manager; repo_path is a Windows path not on the box; open card C-001 already covers it"
+  },
+  {
+   "project": "aeonpegasus",
+   "outcome": "skipped: no package_manager in inventory; research card filed"
+  },
+  {
+   "project": "atlas-game-studio",
+   "outcome": "skipped: no package_manager in inventory; research card filed"
+  },
+  {
+   "project": "astrology-pro",
+   "outcome": "skipped: no package_manager in inventory; research card filed"
+  },
+  {
+   "project": "aegis-pegasus",
+   "outcome": "skipped: no package_manager in inventory; research card filed"
+  },
+  {
+   "project": "atlas-nexus",
+   "outcome": "skipped: no package_manager in inventory; research card filed"
+  },
+  {
+   "project": "iching-oracle",
+   "outcome": "skipped: pip named but production_branch, build_command and test_command null and no lockfile; research card filed"
+  }
+ ],
+ "assumptions": [
+  "No reports/report-YYYY-Www.md exists, so project order taken from inventory priority",
+  "Dependency ledger and changes ledger do not exist yet; nothing to fold"
+ ],
+ "budget_minutes_used": 5,
+ "project_cursor": 0,
+ "branches_pushed": 0,
+ "held_carded": [],
+ "gate_results": {},
+ "docs_read": {},
+ "manager_route": {},
+ "recipes": [],
+ "advisory_seen": {}
+}

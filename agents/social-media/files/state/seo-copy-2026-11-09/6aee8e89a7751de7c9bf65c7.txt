@@ -1,0 +1,19 @@
+Fine-tuning vs prompting: fine-tuning means training an existing model further on your own examples, which takes data, time and money, so try a clear prompt with a few examples first.
+
+If it needs your facts, connect your documents with a search tool. Fine-tuning suits a consistent style or format, not teaching facts that keep changing.
+
+Want an AI that knows your business? You probably don't need to train your own model.
+
+Fine-tuning means training an existing model further on your own examples, and it takes data, time and money. 
+
+1) try a clear prompt with instructions and a few good examples. That's often enough on its own. Show it two or three examples of exactly what good looks like.
+2) if it needs your facts, connect your documents with a search tool, so answers update without any retraining.
+3) fine-tuning shines for a consistent style or format, not for teaching fresh facts that keep changing. Even then, you'll still need to test the results carefully.
+
+Prompt first, add your documents second, fine-tune last.
+
+Sources:
+• OpenAI, Fine-tuning guide (when to fine-tune vs prompt): https://platform.openai.com/docs/guides/fine-tuning
+• OpenAI, Optimizing LLM accuracy (prompting, RAG, fine-tuning): https://platform.openai.com/docs/guides/optimizing-llm-accuracy
+
+#Shorts #AI #LLM #FineTuning #Business

@@ -1,0 +1,69 @@
+{
+ "last_period": "2026-11",
+ "started": "2026-11-02T13:51:02+10:00",
+ "complete": true,
+ "progress": [
+  "evidence-read",
+  "freshness-checked",
+  "positioning-updated",
+  "drift-checked",
+  "kit-checked"
+ ],
+ "assumptions": [
+  "monthly pass run as a same day catch up at 13:52 Australia/Brisbane after the Sydney time registration skipped the 13:10 fire",
+  "scheduled_execution_verified set from the scheduled skip record of 2026-11-02 12:14 in runlog.jsonl, which proves the job fires",
+  "no connected ad account route, so Platform identity stays n/a and no account screen was opened",
+  "monthly ceiling and daily cap still unresolved, so every routine guards at zero spend",
+  "metrics/daily.jsonl and changes/ledger.jsonl do not exist; ads-account-read has never run, so there is nothing to measure",
+  "registered jobs could not be listed from inside the kit; ads-account-read, ads-build-desk, ads-change-list, ads-creative-studio and ads-creative-retro have no run record"
+ ],
+ "budget_minutes_used": 5,
+ "resumed_on": "2026-10-23",
+ "first_run_completed_on": "2026-10-23",
+ "accounts_read_on": null,
+ "ceiling_asked_on": "2026-10-23",
+ "ads_root": "/workspace/ad-manager-employee",
+ "timezone_id_at_intake": "Australia/Sydney",
+ "capability_notes": [
+  "clock.local: shell date, Australia/Sydney",
+  "file.read, file.write, file.list, shell.run: present on the Grok Bot box",
+  "node v20.19.2; copy-check, runlog, guard, work-cycle, run-state, review self tests all PASS",
+  "web.fetch: shell fetch and harness fetch, present; web.search: harness search, present",
+  "browser: not available to this install session; the box browser holds no signed in ad account session, so account reads land on a sign in wall",
+  "image.generate: a harness route exists but is not used on operator instruction; creative sets ship text only",
+  "schedule.register: Grok Bot recurring tasks, registered by the parent agent from schedule-commands.txt",
+  "4b ads.account.read: absent; ads.signal.check: absent; ads.creative.export: absent; ads.account.write: absent"
+ ],
+ "installed_employees": [
+  "web-dev-employee",
+  "chief-of-staff-employee",
+  "seo-employee"
+ ],
+ "dashboard_tabs": [
+  "Plan: always",
+  "Live and cost: always",
+  "Waiting on you: always",
+  "Changes: always",
+  "Build sheets: always",
+  "Doctrine: always"
+ ],
+ "registered_times": {
+  "ads-account-read": "06:50",
+  "ads-desk-standup": "07:35",
+  "ads-creative-studio": "08:15",
+  "ads-build-desk": "09:20",
+  "ads-change-list": "16:05",
+  "ads-account-intake": "13:10",
+  "ads-creative-retro": "14:00"
+ },
+ "milestones": {
+  "installed": "2026-10-23",
+  "context_confirmed": null,
+  "connection_verified": null,
+  "schedule_registered": "2026-11-02",
+  "scheduled_execution_verified": "2026-11-02",
+  "production_authorised": null,
+  "first_publication_verified": null
+ },
+ "contribution_cursor": "2026-11-02"
+}

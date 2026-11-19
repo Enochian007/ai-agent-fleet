@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "soc-material-sweep",
+  "period": "2026-11-04",
+  "observed_at": "2026-11-04T08:23:00+10:00",
+  "work_id": "material-sweep-daily",
+  "expected": true,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "Swept own work, own published pages, the codepen tag and inbound; no new dated item on a pillar since the last read, so nothing new captured. Digest names both pillars thin.",
+  "artifacts": [
+    "material/material-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "soc-material-sweep rechecks own pages next weekday; fresh material needs new shipped work or an inbound question",
+  "next_check": "2026-11-05",
+  "verified_artifacts": [
+    {
+      "path": "material/material-latest.md",
+      "sha256": "6fda656a0d2ffc0378d3661d8bf2121592f5d779fe5eb633d1d05f7a82d33596"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "routine": "cos-fleet-reconcile",
+  "period": "2026-11-02",
+  "observed_at": "2026-11-02T07:40:00+11:00",
+  "work_id": "fleet-reconcile-daily",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Fleet reconciled over the weekend window: three web-dev faults aged, one new web-weekly-report fault raised, the reconcile's own fault closed, two new decisions added to the register, brief written.",
+  "artifacts": [
+    "brief-latest.md",
+    "fleet/fleet.json",
+    "cos-latest.md",
+    "decisions/REGISTER.md"
+  ],
+  "blockers": [],
+  "next_action": "cos-fleet-reconcile walks the fleet again at the next weekday fire and ages the open faults",
+  "next_check": "2026-11-03",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "32705c43d034497372766ed616d179b098029cd68b11f46d326d365fef599cf5"
+    },
+    {
+      "path": "fleet/fleet.json",
+      "sha256": "d6237d082232332e55ab2c3c3ceba06dda020bde5e9424b0e54ea21d67f39a3b"
+    },
+    {
+      "path": "cos-latest.md",
+      "sha256": "e04d0fedb0479aef824e59760c1bd204be8a6a219249c60faef4f950391448a6"
+    },
+    {
+      "path": "decisions/REGISTER.md",
+      "sha256": "ffc38a7e3ed5b2c5091aaeedafcbb77fefd77a203f36a794fdaca457ab7de917"
+    }
+  ]
+}

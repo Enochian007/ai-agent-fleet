@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "routine": "cos-charter-and-fleet-audit",
+  "period": "2026-10",
+  "observed_at": "2026-10-22T22:38:17+11:00",
+  "work_id": "charter-and-fleet-first-run",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "First run: charter, fleet map with two Employees, seeded priorities and watchlist, dashboard built, schedule specs written for registration.",
+  "artifacts": [
+    "charter/business.md",
+    "charter/fleet-map.md",
+    "charter/priorities.md",
+    "market/watchlist.md",
+    "dashboard/index.html",
+    "schedule-commands.txt"
+  ],
+  "blockers": [],
+  "next_action": "Member answers the two stop questions; parent registers the seven routines",
+  "next_check": "2026-11",
+  "verified_artifacts": [
+    {
+      "path": "charter/business.md",
+      "sha256": "4732c30a2697494c4d78211027d973196f50213ba827ac385f60e3b0bca2cd90"
+    },
+    {
+      "path": "charter/fleet-map.md",
+      "sha256": "d01e101fe31357ed9a1c7d0d4cb1c53eca307eba7fa42a0b69372c5af055278d"
+    },
+    {
+      "path": "charter/priorities.md",
+      "sha256": "0250b43b31c4fb1d298557dd78c178e7998777b38d081f7436c537d6855bd812"
+    },
+    {
+      "path": "market/watchlist.md",
+      "sha256": "af3c676b78066f701cda91c935d6cbf9331a4a343f30fd6de6c17662972f9a5b"
+    },
+    {
+      "path": "dashboard/index.html",
+      "sha256": "19b1c9499ed6f60f08032aacc6dba015a011c7759e497c87c43ef0ebf05e3536"
+    },
+    {
+      "path": "schedule-commands.txt",
+      "sha256": "dbd49b9d8ab3fb3217b512b7af7b47514f39b80c06b3523d5905a751dc58ae61"
+    }
+  ]
+}

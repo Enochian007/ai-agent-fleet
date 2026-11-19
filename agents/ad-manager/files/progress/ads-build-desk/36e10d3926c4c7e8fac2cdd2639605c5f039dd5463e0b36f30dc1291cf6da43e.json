@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "routine": "ads-build-desk",
+  "period": "2026-11-03",
+  "observed_at": "2026-11-03T09:32:58+10:00",
+  "work_id": "build-desk-queue",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unknown",
+  "summary": "No build desk card exists on the board and no offer, landing page, daily cap or ad account is recorded, so no build sheet could be written from sourced values.",
+  "artifacts": [],
+  "blockers": [
+    {
+      "key": "ads-build-desk:no-plan-inputs",
+      "step": "assemble build sheet",
+      "kind": "input",
+      "owner": "member",
+      "evidence": "board/board.json holds 6 cards, none owned by ads-build-desk; plan/offer.md daily cap unresolved",
+      "verified_at": "2026-11-03T09:32:58+10:00",
+      "next_action": "Member names the offer, landing page, ad account and daily cap (C-006)",
+      "next_check": "2026-11-04"
+    }
+  ],
+  "next_action": "Wait for intake to record the plan, then build the first sheet",
+  "next_check": "2026-11-04",
+  "verified_artifacts": []
+}

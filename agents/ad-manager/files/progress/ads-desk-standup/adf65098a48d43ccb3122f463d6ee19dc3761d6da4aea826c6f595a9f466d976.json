@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "routine": "ads-desk-standup",
+  "period": "2026-11-10",
+  "observed_at": "2026-11-10T07:45:27+10:00",
+  "work_id": "daily-de<ask the user for …>",
+  "expected": true,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "Board and brief reconciled; no ticks, no new inbox cards and no metrics row for 2026-11-09; waiting on offer, account, ceiling and cap",
+  "artifacts": [
+    "brief-latest.md",
+    "board/board.json",
+    "ads-latest.md",
+    "operating-summary.md"
+  ],
+  "blockers": [
+    {
+      "key": "no-ad-account",
+      "step": "account read",
+      "kind": "input",
+      "owner": "member",
+      "evidence": "runlog.jsonl line 31",
+      "verified_at": "2026-11-10T07:45:27+10:00",
+      "next_action": "Member names the offer, landing page and ad account, and sets ceiling and cap",
+      "next_check": "2026-11-11"
+    }
+  ],
+  "next_action": "Fold ticks and new run records on the next weekday",
+  "next_check": "2026-11-11",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "dcb9a59abd42d19a4e5e4c664d336fc0f448af74d47f2fecbdda16df5f1c6a9f"
+    },
+    {
+      "path": "board/board.json",
+      "sha256": "8590314cca7813b8de49edf37b06cb541d8c6650af805e2f97e13ef857941a4c"
+    },
+    {
+      "path": "ads-latest.md",
+      "sha256": "5f9f6cb552d4b4fe5e5aa50621de1bc48f170c28d66a12b56148160d05b2d47f"
+    },
+    {
+      "path": "operating-summary.md",
+      "sha256": "f644840f8bb9c647cd7466a18ac31ac99eac107adf04df49cdef20be9164612f"
+    }
+  ]
+}

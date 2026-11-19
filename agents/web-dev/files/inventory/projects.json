@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "generated_on": "2026-11-03",
+  "projects": [
+    {
+      "id": "quantumapp",
+      "name": "QuantumApp",
+      "priority": 1,
+      "repo_path": "C:\\Users\\ADMIN\\Documents\\GitHub\\QuantumApp",
+      "remote": "https://github.com/Enochian007/QuantumApp",
+      "default_branch": "main",
+      "production_branch": "main",
+      "branch_convention": {
+        "fix": "fix/<card-id>-<slug>",
+        "deps": "deps/<date>-<project>"
+      },
+      "package_manager": null,
+      "build_command": null,
+      "test_command": null,
+      "rule_file": null,
+      "docs_dir": null,
+      "public_paths": [],
+      "tracked_path": null,
+      "hostnames": [],
+      "host_project": null,
+      "environments": [],
+      "required_env_names": [],
+      "database_project": null,
+      "log_surfaces": [],
+      "domains": [],
+      "status": "active",
+      "sources": {
+        "remote": "local repository remote read on the member machine during discovery 2026-10-22",
+        "default_branch": "GitHub API https://api.github.com/repos/Enochian007/QuantumApp re-read 2026-11-02: default_branch main, size 0, last push 2025-08-27, branches list empty",
+        "production_branch": "equals default_branch, no host connected",
+        "repo_contents": "GitHub API reports the repository still empty, 2026-11-02",
+        "host": "Vercel team project list read 2026-11-02 through the connected Vercel account: no project named for QuantumApp, so host_project stays null"
+      }
+    },
+    {
+      "id": "aeonpegasus",
+      "name": "AeonPegasus",
+      "priority": 2,
+      "repo_path": "/workspace/aeonpegasus",
+      "remote": null,
+      "default_branch": null,
+      "production_branch": null,
+      "branch_convention": {
+        "fix": "fix/<card-id>-<slug>",
+        "deps": "deps/<date>-<project>"
+      },
+      "package_manager": null,
+      "build_command": null,
+      "test_command": null,
+      "rule_file": null,
+      "docs_dir": null,
+      "public_paths": [
+        "https://aeonpegasus.vercel.app/"
+      ],
+      "tracked_path": "https://aeonpegasus.vercel.app/",
+      "hostnames": [
+        {
+          "host": "aeonpegasus.vercel.app",
+          "certificate_expires_on": null
+        }
+      ],
+      "host_project": "aeonpegasus",
+      "environments": [
+        "production"
+      ],
+      "required_env_names": [],
+      "database_project": null,
+      "log_surfaces": [
+        {
+          "kind": "host-runtime",
+          "screen": "https://vercel.com/axiss-projects-b5a335f2/aeonpegasus/logs"
+        }
+      ],
+      "domains": [],
+      "status": "active",
+      "watched": true,
+      "sources": {
+        "watch": "Dan approved watching all six Vercel projects on 2026-11-03 (chat answer 'All'), closing cards C-016 to C-021",
+        "host": "Vercel project read through the connected Vercel account 2026-11-03 (get_project, team team_M1gUfcoqo1BekOPO93DAQUZg): production alias aeonpegasus.vercel.app, latest production deployment READY, no Git repository linked (deployed by direct API upload), deployment protection off",
+        "code_root": "local working folder on the box /workspace/aeonpegasus, no git repository there, so remote and branches stay null",
+        "code": "aeonpegasus/package.json has no real test script (placeholder that exits 1); DEPLOY.md names `node tools/build.js` as the pre-deploy step and `node test.js` as the headless check",
+        "public": "curl https://aeonpegasus.vercel.app/ returned 200 on 2026-11-03; /robots.txt and /sitemap.xml returned 404",
+        "domains": "Vercel domain list 2026-11-02: 0 custom domains on the team",
+        "host_project": "Vercel project name on team team_M1gUfcoqo1BekOPO93DAQUZg"
+      }
+    },
+    {
+      "id": "atlas-game-studio",
+      "name": "Atlas Game Design Studio",
+      "priority": 3,
+      "repo_path": "/workspace/game-studio",
+      "remote": null,
+      "default_branch": null,
+      "production_branch": null,
+      "branch_convention": {
+        "fix": "fix/<card-id>-<slug>",
+        "deps": "deps/<date>-<project>"
+      },
+      "package_manager": null,
+      "build_command": null,
+      "test_command": null,
+      "rule_file": null,
+      "docs_dir": null,
+      "public_paths": [
+        "https://atlas-game-studio-lake.vercel.app/"
+      ],
+      "tracked_path": "https://atlas-game-studio-lake.vercel.app/",
+      "hostnames": [
+        {
+          "host": "atlas-game-studio-lake.vercel.app",
+          "certificate_expires_on": null
+        }
+      ],
+      "host_project": "atlas-game-studio",
+      "environments": [
+        "production"
+      ],
+      "required_env_names": [],
+      "database_project": null,
+      "log_surfaces": [
+        {
+          "kind": "host-runtime",
+          "screen": "https://vercel.com/axiss-projects-b5a335f2/atlas-game-studio/logs"
+        }
+      ],
+      "domains": [],
+      "status": "active",
+      "watched": true,
+      "sources": {
+        "watch": "Dan approved watching all six Vercel projects on 2026-11-03 (chat answer 'All'), closing cards C-016 to C-021",
+        "host": "Vercel project read through the connected Vercel account 2026-11-03 (get_project, team team_M1gUfcoqo1BekOPO93DAQUZg): production alias atlas-game-studio-lake.vercel.app, latest production deployment READY, no Git repository linked (deployed by direct API upload), deployment protection standard (all except custom domains)",
+        "code_root": "local working folder on the box /workspace/game-studio, no git repository there, so remote and branches stay null",
+        "code": "static release folder /workspace/game-studio/release with vercel.json; no manifest read",
+        "public": "curl https://atlas-game-studio-lake.vercel.app/ returned 200 on 2026-11-03; /robots.txt and /sitemap.xml returned 404",
+        "domains": "Vercel domain list 2026-11-02: 0 custom domains on the team",
+        "host_project": "Vercel project name on team team_M1gUfcoqo1BekOPO93DAQUZg"
+      }
+    },
+    {
+      "id": "iching-oracle",
+      "name": "I Ching Oracle",
+      "priority": 4,
+      "repo_path": "/workspace/iching",
+      "remote": null,
+      "default_branch": null,
+      "production_branch": null,
+      "branch_convention": {
+        "fix": "fix/<card-id>-<slug>",
+        "deps": "deps/<date>-<project>"
+      },
+      "package_manager": "pip",
+      "build_command": null,
+      "test_command": null,
+      "rule_file": null,
+      "docs_dir": null,
+      "public_paths": [
+        "https://iching-oracle-kappa.vercel.app/"
+      ],
+      "tracked_path": "https://iching-oracle-kappa.vercel.app/",
+      "hostnames": [
+        {
+          "host": "iching-oracle-kappa.vercel.app",
+          "certificate_expires_on": null
+        }
+      ],
+      "host_project": "iching-oracle",
+      "environments": [
+        "production"
+      ],
+      "required_env_names": [],
+      "database_project": null,
+      "log_surfaces": [
+        {
+          "kind": "host-runtime",
+          "screen": "https://vercel.com/axiss-projects-b5a335f2/iching-oracle/logs"
+        }
+      ],
+      "domains": [],
+      "status": "active",
+      "watched": true,
+      "sources": {
+        "watch": "Dan approved watching all six Vercel projects on 2026-11-03 (chat answer 'All'), closing cards C-016 to C-021",
+        "host": "Vercel project read through the connected Vercel account 2026-11-03 (get_project, team team_M1gUfcoqo1BekOPO93DAQUZg): production alias iching-oracle-kappa.vercel.app, latest production deployment READY, no Git repository linked (deployed by direct API upload), deployment protection standard (all except custom domains)",
+        "code_root": "local working folder on the box /workspace/iching, no git repository there, so remote and branches stay null",
+        "code": "FastAPI app (Vercel framework fastapi); /workspace/iching/release has requirements.txt and pyproject.toml, /workspace/iching/app has pytest.ini and tests/",
+        "public": "curl https://iching-oracle-kappa.vercel.app/ returned 200 on 2026-11-03; /robots.txt and /sitemap.xml returned 404",
+        "domains": "Vercel domain list 2026-11-02: 0 custom domains on the team",
+        "host_project": "Vercel project name on team team_M1gUfcoqo1BekOPO93DAQUZg"
+      }
+    },
+    {
+      "id": "astrology-pro",
+      "name": "AstrologyPro",
+      "priority": 5,
+      "repo_path": "/workspace/astrology",
+      "remote": null,
+      "default_branch": null,
+      "production_branch": null,
+      "branch_convention": {
+        "fix": "fix/<card-id>-<slug>",
+        "deps": "deps/<date>-<project>"
+      },
+      "package_manager": null,
+      "build_command": null,
+      "test_command": null,
+      "rule_file": null,
+      "docs_dir": null,
+      "public_paths": [
+        "https://astrology-pro-ten.vercel.app/"
+      ],
+      "tracked_path": "https://astrology-pro-ten.vercel.app/",
+      "hostnames": [
+        {
+          "host": "astrology-pro-ten.vercel.app",
+          "certificate_expires_on": null
+        }
+      ],
+      "host_project": "astrology-pro",
+      "environments": [
+        "production"
+      ],
+      "required_env_names": [],
+      "database_project": null,
+      "log_surfaces": [
+        {
+          "kind": "host-runtime",
+          "screen": "https://vercel.com/axiss-projects-b5a335f2/astrology-pro/logs"
+        }
+      ],
+      "domains": [],
+      "status": "active",
+      "watched": true,
+      "sources": {
+        "watch": "Dan approved watching all six Vercel projects on 2026-11-03 (chat answer 'All'), closing cards C-016 to C-021",
+        "host": "Vercel project read through the connected Vercel account 2026-11-03 (get_project, team team_M1gUfcoqo1BekOPO93DAQUZg): production alias astrology-pro-ten.vercel.app, latest production deployment READY, no Git repository linked (deployed by direct API upload), deployment protection standard (all except custom domains)",
+        "code_root": "local working folder on the box /workspace/astrology, no git repository there, so remote and branches stay null",
+        "code": "static release folder /workspace/astrology/release with package.json and vercel.json",
+        "public": "curl https://astrology-pro-ten.vercel.app/ returned 200 on 2026-11-03; /robots.txt and /sitemap.xml returned 404",
+        "domains": "Vercel domain list 2026-11-02: 0 custom domains on the team",
+        "host_project": "Vercel project name on team team_M1gUfcoqo1BekOPO93DAQUZg"
+      }
+    },
+    {
+      "id": "aegis-pegasus",
+      "name": "Aegis Pegasus",
+      "priority": 6,
+      "repo_path": "/workspace/aegis-pegasus",
+      "remote": null,
+      "default_branch": null,
+      "production_branch": null,
+      "branch_convention": {
+        "fix": "fix/<card-id>-<slug>",
+        "deps": "deps/<date>-<project>"
+      },
+      "package_manager": null,
+      "build_command": null,
+      "test_command": null,
+      "rule_file": null,
+      "docs_dir": null,
+      "public_paths": [
+        "https://aegis-pegasus.vercel.app/"
+      ],
+      "tracked_path": "https://aegis-pegasus.vercel.app/",
+      "hostnames": [
+        {
+          "host": "aegis-pegasus.vercel.app",
+          "certificate_expires_on": null
+        }
+      ],
+      "host_project": "aegis-pegasus",
+      "environments": [
+        "production"
+      ],
+      "required_env_names": [],
+      "database_project": null,
+      "log_surfaces": [
+        {
+          "kind": "host-runtime",
+          "screen": "https://vercel.com/axiss-projects-b5a335f2/aegis-pegasus/logs"
+        }
+      ],
+      "domains": [],
+      "status": "active",
+      "watched": true,
+      "sources": {
+        "watch": "Dan approved watching all six Vercel projects on 2026-11-03 (chat answer 'All'), closing cards C-016 to C-021",
+        "host": "Vercel project read through the connected Vercel account 2026-11-03 (get_project, team team_M1gUfcoqo1BekOPO93DAQUZg): production alias aegis-pegasus.vercel.app, latest production deployment READY, no Git repository linked (deployed by direct API upload), deployment protection off",
+        "code_root": "local working folder on the box /workspace/aegis-pegasus, no git repository there, so remote and branches stay null",
+        "code": "site/ folder deployed by API per DEPLOY.md, with one function api/probe.js; no package.json",
+        "public": "curl https://aegis-pegasus.vercel.app/ returned 200 on 2026-11-03; /robots.txt and /sitemap.xml returned 404",
+        "domains": "Vercel domain list 2026-11-02: 0 custom domains on the team",
+        "host_project": "Vercel project name on team team_M1gUfcoqo1BekOPO93DAQUZg"
+      }
+    },
+    {
+      "id": "atlas-nexus",
+      "name": "Atlas Nexus",
+      "priority": 7,
+      "repo_path": "/workspace/atlas-nexus",
+      "remote": null,
+      "default_branch": null,
+      "production_branch": null,
+      "branch_convention": {
+        "fix": "fix/<card-id>-<slug>",
+        "deps": "deps/<date>-<project>"
+      },
+      "package_manager": null,
+      "build_command": null,
+      "test_command": null,
+      "rule_file": null,
+      "docs_dir": null,
+      "public_paths": [
+        "https://atlas-nexus-blush.vercel.app/"
+      ],
+      "tracked_path": "https://atlas-nexus-blush.vercel.app/",
+      "hostnames": [
+        {
+          "host": "atlas-nexus-blush.vercel.app",
+          "certificate_expires_on": null
+        }
+      ],
+      "host_project": "atlas-nexus",
+      "environments": [
+        "production"
+      ],
+      "required_env_names": [],
+      "database_project": null,
+      "log_surfaces": [
+        {
+          "kind": "host-runtime",
+          "screen": "https://vercel.com/axiss-projects-b5a335f2/atlas-nexus/logs"
+        }
+      ],
+      "domains": [],
+      "status": "active",
+      "watched": true,
+      "sources": {
+        "watch": "Dan approved watching all six Vercel projects on 2026-11-03 (chat answer 'All'), closing cards C-016 to C-021",
+        "host": "Vercel project read through the connected Vercel account 2026-11-03 (get_project, team team_M1gUfcoqo1BekOPO93DAQUZg): production alias atlas-nexus-blush.vercel.app, latest production deployment READY, no Git repository linked (deployed by direct API upload), deployment protection off",
+        "code_root": "local working folder on the box /workspace/atlas-nexus, no git repository there, so remote and branches stay null",
+        "code": "atlas-nexus/package.json has no real test script (placeholder that exits 1)",
+        "public": "curl https://atlas-nexus-blush.vercel.app/ returned 200 on 2026-11-03; /robots.txt and /sitemap.xml returned 404",
+        "domains": "Vercel domain list 2026-11-02: 0 custom domains on the team",
+        "host_project": "Vercel project name on team team_M1gUfcoqo1BekOPO93DAQUZg"
+      }
+    }
+  ]
+}

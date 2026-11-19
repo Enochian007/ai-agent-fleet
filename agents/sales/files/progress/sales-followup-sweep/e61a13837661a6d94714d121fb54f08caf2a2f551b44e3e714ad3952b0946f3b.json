@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "sales-followup-sweep",
+  "period": "2026-11-03",
+  "observed_at": "2026-11-03T13:49:00+10:00",
+  "work_id": "followup-sweep-2026-11-03",
+  "expected": true,
+  "delivery": "advanced",
+  "business": "unmeasured",
+  "summary": "Reply search had nothing to search (no row carries a sent date). Staleness sweep retired three unused step 1 drafts from 2026-10-23 after the standup reconciled that queue with no ticks, releasing those contacts for a fresh first touch with a different framework. Nobody is due a follow up.",
+  "artifacts": [
+    "crm/contacted.jsonl"
+  ],
+  "blockers": [],
+  "next_action": "sales-first-touch-drafts re-drafts the three released contacts with a different framework; Dan names a mailbox in strategy/accounts.md",
+  "next_check": "2026-11-04",
+  "verified_artifacts": [
+    {
+      "path": "crm/contacted.jsonl",
+      "sha256": "9630f70465351dfc1e6f6c3d203a92971be610c6930f62b578a677f0bd5fad33"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "routine": "seo-draft-run",
+  "period": "2026-11-05",
+  "observed_at": "2026-11-05T08:33:00+10:00",
+  "work_id": "C-004",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Change brief for astrology-pro crawl basics: robots.txt and sitemap.xml contents, the missing canonical, Open Graph and JSON-LD head tags, and an optional clearer title, ready for Dan or Web Dev to apply",
+  "artifacts": [
+    "drafts/c-004-astrology-crawl-basics/brief.md",
+    "drafts/c-004-astrology-crawl-basics/meta.json"
+  ],
+  "blockers": [],
+  "next_action": "Dan or Web Dev applies the brief to /workspace/astrology/release and redeploys; seo-index-sweep verifies live",
+  "next_check": "2026-11-06",
+  "verified_artifacts": [
+    {
+      "path": "drafts/c-004-astrology-crawl-basics/brief.md",
+      "sha256": "d39f81389417a06d96eba2cbd606652eede0ded10cb3eb9ae91effef66a8c776"
+    },
+    {
+      "path": "drafts/c-004-astrology-crawl-basics/meta.json",
+      "sha256": "5baece1988e0d35f4aede6fef34d99148e0764e5952da6d16bfdbb3f075cc36f"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "routine": "web-standup",
+  "period": "2026-11-10",
+  "observed_at": "2026-11-10T07:56:00+10:00",
+  "work_id": "morning-brief",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Reconciled runlog lines 25 to 27 (fix-runner quiet, sweep 6 checks 0 fail), board and inbox consistent, no drafted changes or incidents; brief, dated brief and digest rewritten and copy-checked.",
+  "artifacts": [
+    "brief-latest.md",
+    "board/board.json",
+    "web-latest.md",
+    "briefs/brief-2026-11-10.md"
+  ],
+  "blockers": [],
+  "next_action": "web-inventory-refresh works C-024 to C-030 on its next pass, or Dan asks for them sooner",
+  "next_check": "2026-11-11",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "a857fd72d2288f94cc9406db1c36521151ff0961b259242af199136accfa2993"
+    },
+    {
+      "path": "board/board.json",
+      "sha256": "4ec23b9dab5100c66fdf8d100b3cdf36a045473efcbf2233b4b61919ed45c1aa"
+    },
+    {
+      "path": "web-latest.md",
+      "sha256": "b873cb0dbf5aa386f80ccb9146ac4ca0c46d9bc11199c09bdf9974cdd3f02d4b"
+    },
+    {
+      "path": "briefs/brief-2026-11-10.md",
+      "sha256": "a857fd72d2288f94cc9406db1c36521151ff0961b259242af199136accfa2993"
+    }
+  ]
+}

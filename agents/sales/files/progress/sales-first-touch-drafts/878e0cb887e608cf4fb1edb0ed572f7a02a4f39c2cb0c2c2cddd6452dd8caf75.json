@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "routine": "sales-first-touch-drafts",
+  "period": "2026-11-06",
+  "observed_at": "2026-11-06T08:40:35+10:00",
+  "work_id": "first-touch-2026-11-06",
+  "expected": true,
+  "delivery": "advanced",
+  "business": "unmeasured",
+  "summary": "Three first touch emails for newly qualified segment-1 prospects passed copy-check and are queued; mailbox compose left for parent because this executor has no browser",
+  "artifacts": [
+    "queue/2026-11-06-first-touch.md"
+  ],
+  "blockers": [
+    {
+      "key": "mailbox-compose-pending",
+      "step": "mailbox phase",
+      "kind": "dependency",
+      "owner": "parent",
+      "evidence": "executor has no browser; strategy/accounts.md ## Mailbox still n/a (not settled)",
+      "verified_at": "2026-11-06T08:40:35+10:00",
+      "next_action": "Parent runs computerUse mailbox compose for the three email handoff drafts, then runlog.append and run-state finish",
+      "next_check": "2026-11-06"
+    }
+  ],
+  "next_action": "Parent composes three unsent mailbox drafts from the handoff list, then finishes the claim",
+  "next_check": "2026-11-06",
+  "verified_artifacts": [
+    {
+      "path": "queue/2026-11-06-first-touch.md",
+      "sha256": "f889609a9d8505d7d1c39a2334e7b186b7720212bfda5baa7dc90c091f578b6e"
+    }
+  ]
+}

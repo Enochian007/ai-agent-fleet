@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web Dev Employee</title>
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#f6f7f9;color:#1d2330}
+header{background:#1d2330;color:#fff;padding:12px 20px}
+header h1{margin:0 0 8px;font-size:20px}
+nav button{background:#2f384a;color:#fff;border:0;padding:6px 14px;margin-right:6px;border-radius:4px;cursor:pointer}
+nav button.on{background:#4a7bd0}
+main{padding:20px;max-width:900px}
+section{display:none;background:#fff;border-radius:6px;padding:16px 20px}
+section.on{display:block}
+dt{font-weight:600;margin-top:8px}dd{margin:2px 0 0 0}
+</style>
+</head>
+<body>
+<header><h1>Web Dev Employee</h1><nav id="tabs"><button data-tab="overview">Overview</button><button data-tab="quantumapp">QuantumApp</button></nav></header>
+<main><section id="overview"><h2>Overview</h2>
+<p>Project in this view: QuantumApp, listed in <code>inventory/projects.json</code>.</p>
+<p>Open <code>brief-latest.md</code> first each weekday morning. Live site checks land in <code>health/health-latest.md</code>.</p>
+<p>The cards waiting are in <code>board/inbox.jsonl</code> until the morning standup files them on <code>board/REVIEW-BOARD.md</code>.</p>
+<p>To pause everything, create an empty file named <code>PAUSED</code> in the kit folder.</p>
+</section>
+<section id="quantumapp"><h2>QuantumApp</h2>
+<dl>
+<dt>Repository</dt><dd>https://github.com/Enochian007/QuantumApp</dd>
+<dt>Local folder</dt><dd>C:\Users\ADMIN\Documents\GitHub\QuantumApp</dd>
+<dt>Default branch</dt><dd>main</dd>
+<dt>Production branch</dt><dd>main</dd>
+<dt>Package manager</dt><dd>not read yet</dd>
+<dt>Build command</dt><dd>not read yet</dd>
+<dt>Test command</dt><dd>not read yet</dd>
+<dt>Live site</dt><dd>not found yet</dd>
+<dt>Hostnames and certificate expiry</dt><dd>none recorded</dd>
+<dt>Host project</dt><dd>not connected</dd>
+<dt>Database project</dt><dd>not connected</dd>
+<dt>Domains and expiry</dt><dd>none recorded</dd>
+</dl>
+<p>The GitHub copy of this repository has no commits yet, so the code fields fill in once the code is pushed.</p>
+<p>Today's numbers live in <code>brief-latest.md</code> and <code>health/health-latest.md</code>.</p>
+</section>
+</main>
+<script>(function(){var b=document.querySelectorAll('nav button'),s=document.querySelectorAll('main section');
+function show(id){for(var i=0;i<s.length;i++){s[i].classList.toggle('on',s[i].id===id);b[i].classList.toggle('on',b[i].dataset.tab===id);}}
+for(var i=0;i<b.length;i++){b[i].addEventListener('click',function(){show(this.dataset.tab);});}
+if(b.length)show(b[0].dataset.tab);})();
+</script>
+</body>
+</html>

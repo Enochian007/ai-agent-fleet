@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "routine": "web-fix-runner",
+  "period": "2026-11-10",
+  "observed_at": "2026-11-10T08:30:00+10:00",
+  "work_id": "fix-queue",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "No card marked next on the board; nothing to draft.",
+  "artifacts": [],
+  "blockers": [],
+  "next_action": "Take the card the standup marks next",
+  "next_check": "2026-11-11",
+  "verified_artifacts": []
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "soc-material-sweep",
+  "period": "2026-11-13",
+  "observed_at": "2026-11-13T08:20:00+10:00",
+  "work_id": "material-sweep-daily",
+  "expected": true,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "Rechecked DEV posts and GitHub repos; no item newer than the ledger, so nothing new captured.",
+  "artifacts": [
+    "material/material-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "soc-material-sweep rechecks next weekday; fresh material needs new shipped work",
+  "next_check": "2026-11-16",
+  "verified_artifacts": [
+    {
+      "path": "material/material-latest.md",
+      "sha256": "746d95cf89767082cd336deeee8b5bf2540eccc9d6d9bbbd9ffdd992f48f022c"
+    }
+  ]
+}

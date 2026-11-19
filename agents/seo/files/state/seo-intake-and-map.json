@@ -1,0 +1,167 @@
+{
+ "last_period": "2026-11",
+ "started": "2026-11-02T14:50:07+10:00",
+ "progress": [
+  "branch: monthly run",
+  "step 11 fold: all ledgers empty, 0 scoreboards, evidence thin",
+  "step 12 topic map: no pillar, unchanged",
+  "step 13 link map: n/a, no published article",
+  "step 14 properties: no fact to correct; candidate surfaces recorded",
+  "step 10 drift check: eight Grok Bot routines match SCHEDULE.md",
+  "step 16 no lane collision change",
+  "step 16c kit 1.10.0 current; no improvement lines",
+  "step 17 changelog and state",
+  "step 18 run record",
+  "operator rerun 2026-11-03: step 4 discovery for three named sites",
+  "step 5 properties.md: three blocks",
+  "step 6/12 topic map: eight pillars seeded",
+  "AEO answer-map facts revised",
+  "step 9 cards: 3 technical, 1 research",
+  "step 17 changelog and state"
+ ],
+ "assumptions": [
+  "SEO_ROOT is /workspace/seo-employee on the Grok Bot box; the synced folder rule does not apply. Correct: name another folder.",
+  "QuantumApp (empty GitHub repository) is not treated as a property until it has code or a live URL. Correct: name its live URL.",
+  "DEV Community and CodePen profiles are not adopted as publishing properties. Correct: say which one this Employee should publish to.",
+  "Voice samples are the member's one line DEV captions, marked provisional. Correct: point at writing that sounds more like you.",
+  "Working days Monday to Friday, three cards a day, pushes 09:00 to 18:00. Correct: one line in strategy/properties.md Corrections.",
+  "Country and audience not established; no search locale chosen. Correct: name the country the business sells into.",
+  "Four fire times moved off minutes shared with the Chief of Staff Employee (standup 07:20, refill 13:05, intake 14:40, rank review 16:30). Correct: edit the row in SCHEDULE.md.",
+  "Brief delivery on Grok Bot is the bot's own thread, per CAPABILITIES.md brief.deliver. Correct: name another route.",
+  "2026-11-03: all three properties have no article route; pillars are plans for pages until Web Dev adds a route the member approves. Correct: name where articles should live.",
+  "Country for all three properties not established; English, global by default. Correct: name the country each site serves.",
+  "Atlas Game Design Studio is being renamed; brand queries are not targeted until the name is settled. Correct: give the new name.",
+  "Voice file unchanged: still the provisional DEV captions; the three sites' copy is product UI, not prose. Correct: point at writing that sounds like you."
+ ],
+ "budget_minutes_used": 6,
+ "installed_employees": [
+  {
+   "slug": "web-dev-employee",
+   "root": "/workspace/web-dev-employee",
+   "read_only": true
+  },
+  {
+   "slug": "chief-of-staff-employee",
+   "root": "/workspace/chief-of-staff-employee",
+   "read_only": true
+  }
+ ],
+ "properties_discovered": [
+  {
+   "id": "atlas-game-studio",
+   "first_written": "2026-11-03"
+  },
+  {
+   "id": "astrology-pro",
+   "first_written": "2026-11-03"
+  },
+  {
+   "id": "iching-oracle",
+   "first_written": "2026-11-03"
+  }
+ ],
+ "pillars": [
+  {
+   "id": "iching-hexagram-meanings",
+   "created": "2026-11",
+   "retired": null
+  },
+  {
+   "id": "iching-casting-methods",
+   "created": "2026-11",
+   "retired": null
+  },
+  {
+   "id": "iching-legge-source",
+   "created": "2026-11",
+   "retired": null
+  },
+  {
+   "id": "astro-natal-chart",
+   "created": "2026-11",
+   "retired": null
+  },
+  {
+   "id": "astro-house-systems",
+   "created": "2026-11",
+   "retired": null
+  },
+  {
+   "id": "astro-aspects-and-placements",
+   "created": "2026-11",
+   "retired": null
+  },
+  {
+   "id": "atlas-browser-3d-game-maker",
+   "created": "2026-11",
+   "retired": null
+  },
+  {
+   "id": "atlas-game-design-docs",
+   "created": "2026-11",
+   "retired": null
+  }
+ ],
+ "member_settings": {},
+ "schedule_registered": {
+  "seo-standup": {
+   "route": "Grok Bot routine, CRON_TZ=Australia/Brisbane",
+   "registered": true,
+   "verified": "2026-11-02"
+  },
+  "seo-draft-run": {
+   "route": "Grok Bot routine, CRON_TZ=Australia/Brisbane",
+   "registered": true,
+   "verified": "2026-11-02"
+  },
+  "seo-publish-run": {
+   "route": "Grok Bot routine, CRON_TZ=Australia/Brisbane",
+   "registered": true,
+   "verified": "2026-11-02"
+  },
+  "seo-index-sweep": {
+   "route": "Grok Bot routine, CRON_TZ=Australia/Brisbane",
+   "registered": true,
+   "verified": "2026-11-02"
+  },
+  "seo-calendar-refill": {
+   "route": "Grok Bot routine, CRON_TZ=Australia/Brisbane",
+   "registered": true,
+   "verified": "2026-11-02"
+  },
+  "seo-answer-visibility": {
+   "route": "Grok Bot routine, CRON_TZ=Australia/Brisbane",
+   "registered": true,
+   "verified": "2026-11-02"
+  },
+  "seo-rank-review": {
+   "route": "Grok Bot routine, CRON_TZ=Australia/Brisbane",
+   "registered": true,
+   "verified": "2026-11-02"
+  },
+  "seo-intake-and-map": {
+   "route": "Grok Bot routine, CRON_TZ=Australia/Brisbane",
+   "registered": true,
+   "verified": "2026-11-02"
+  }
+ },
+ "orphans_named": [],
+ "proposed_keys": [
+  "verify|name the site this employee publishes to",
+  "verify|create the eight seo- recurring tasks",
+  "technical|atlas-game-studio|no sitemap or robots declared",
+  "technical|astrology-pro|no sitemap or robots declared",
+  "technical|iching-oracle|no sitemap or robots declared",
+  "research|all|publish route for articles"
+ ],
+ "contribution_cursor": "2026-11-02",
+ "timezone_at_intake": "Australia/Sydney",
+ "operator_runs": [
+  {
+   "date": "2026-11-03",
+   "by": "operator session (Chief of Staff chat) on Dan's word",
+   "reason": "Dan chose all three sites on 2026-11-03; same-period rerun of the intake work after the 2026-11 monthly pass had already run. No scheduled run record appended, to keep one record per period; the trail is the changelog, card notes, and properties.md Corrections",
+   "guard_verdict_at_start": "skipped-out-of-window (13:21, window 14:15 to 18:00), --no-record inspection only; period 2026-11 already recorded"
+  }
+ ]
+}

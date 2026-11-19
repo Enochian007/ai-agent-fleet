@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "routine": "seo-rank-review",
+  "period": "2026-W45",
+  "observed_at": "2026-11-06T16:49:00+10:00",
+  "work_id": "rank-review-2026-W45",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "First baseline scoreboard for 2026-W45 with zero published articles to classify; Generative AI impressions recorded as unavailable from the prior answer-visibility capture; no browser opened.",
+  "artifacts": [
+    "scoreboard/scoreboard-2026-W45.md",
+    "tracking/rank-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "Publish at least one article and map Search Console properties so next Friday can read live figures",
+  "next_check": "2026-W46 Friday"
+}

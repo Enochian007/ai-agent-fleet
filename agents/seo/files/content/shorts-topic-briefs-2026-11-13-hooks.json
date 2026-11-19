@@ -1,0 +1,1370 @@
+{
+  "schema": 1,
+  "generated_at": "2026-11-13T09:36:00+10:00",
+  "timezone": "Australia/Brisbane",
+  "channel": {
+    "name": "AI-Myths Explained",
+    "youtube": "@AIMythsExplained",
+    "tiktok": "@aimyths.explained"
+  },
+  "source_ideas": "content/shorts-topic-ideas-2026-11-09.md",
+  "data_sources": {
+    "google_autocomplete": "re-checked 13 Nov 2026 via suggestqueries.google.com (client=firefox); raw: evidence/hook-titles-2026-11-13/autocomplete-2026-11-13.json. Keyword order unchanged from 10 Nov.",
+    "youtube_autocomplete": "re-checked 13 Nov 2026 via suggestqueries.google.com (client=firefox&ds=yt); same file.",
+    "google_trends": "n/a (not re-probed this pass; HTTP 429 on 10 Nov briefs and 13 Nov daily check)"
+  },
+  "house_format": "Per /workspace/shorts/<slug>/script.json: 6 sentences, voice en-AU-WilliamNeural +0%; meta.json fields topic, yt_title, yt_desc, sources, yt_tags, tt_caption, caveat, fact_checked. No per-slug brief files exist in /workspace/shorts, so no slug folders were created.",
+  "files_not_modified": [
+    "/workspace/shorts (no slug folders or rendered files edited)",
+    "Buffer (untouched)",
+    "content/shorts-seo-handoff-2026-11-13.md (left as the 13 Nov daily-check handoff; new titles live in this hook pass)"
+  ],
+  "briefs": [
+    {
+      "rank": 1,
+      "slug": "chatgpt-temporary-chat-private",
+      "idea_no": 1,
+      "working_title_9nov": "Does ChatGPT Use My Data? What Temporary Chat Does",
+      "myth": "Temporary Chat means nothing is kept and nobody can ever see it.",
+      "reality": "Temporary Chat stays out of your history, does not create memories and is not used for training, but OpenAI may keep a copy for up to 30 days for safety.",
+      "dup_check": "Distinct from does-chatgpt-remember-you (Memory feature, mentions temporary chat in one line) and hidden-cost-free-ai-tools (generic 'free apps use your data'). This one is only about what Temporary Chat does and does not do. Do not re-explain Memory.",
+      "target_query": {
+        "query": "chatgpt temporary chat",
+        "confirmed_by": "Google + YouTube",
+        "note": "YouTube expansions: problem, settings, not working; Google: privacy, history"
+      },
+      "related_queries": [
+        {
+          "query": "is chatgpt temporary chat private",
+          "confirmed_by": "Google",
+          "note": "Google also suggests 'really private', 'actually private'; YouTube returned nothing"
+        },
+        {
+          "query": "does chatgpt temporary chat save data",
+          "confirmed_by": "Google",
+          "note": "Google expansion of 'does chatgpt temporary chat save'; YouTube only 'how to save chats in chatgpt'"
+        },
+        {
+          "query": "does chatgpt use my data for training",
+          "confirmed_by": "Google",
+          "note": "YouTube returned nothing for 'does chatgpt use my data'"
+        }
+      ],
+      "query_strength": "strong (Google + YouTube on target; related are Google only)",
+      "volume": "n/a (Google Trends explore returned HTTP 429 this run)",
+      "hooks": [
+        "You turned on Temporary Chat, so it's gone forever, right? Not quite.",
+        "Temporary Chat isn't gone forever.",
+        "ChatGPT's Temporary Chat isn't a shredder. Here's what it actually does."
+      ],
+      "beats": [
+        {
+          "beat": "Hook (0 to 4s)",
+          "line": "You turned on Temporary Chat, so it's gone forever, right? Not quite.",
+          "facts": [
+            0,
+            3
+          ]
+        },
+        {
+          "beat": "Setup (4 to 10s)",
+          "line": "A temporary chat stays out of your chat history and won't create or update memories.",
+          "facts": [
+            0
+          ]
+        },
+        {
+          "beat": "First (10 to 18s)",
+          "line": "It isn't used to train OpenAI's models while it stays temporary.",
+          "facts": [
+            1
+          ]
+        },
+        {
+          "beat": "Second (18 to 26s)",
+          "line": "But OpenAI says it may keep a copy for up to 30 days for safety purposes.",
+          "facts": [
+            3
+          ]
+        },
+        {
+          "beat": "Third (26 to 35s)",
+          "line": "And if you use a GPT with actions, data sent to that third party follows their policy, which can mean longer. Save the chat, and it becomes a normal chat with your normal settings.",
+          "facts": [
+            2,
+            4
+          ]
+        },
+        {
+          "beat": "Payoff/CTA (35 to 42s)",
+          "line": "Temporary means off the record for you, not instantly erased. Follow for more AI myths, explained.",
+          "facts": []
+        }
+      ],
+      "facts": [
+        {
+          "claim": "A temporary chat stays out of chat history and does not create or update memories while it remains temporary.",
+          "source": "OpenAI Help Center, Temporary chat in ChatGPT",
+          "url": "https://help.openai.com/en/articles/8914046-temporary-chat-faq",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "A temporary chat is not used to improve OpenAI models while it remains temporary, whether or not personalization is chosen.",
+          "source": "OpenAI Help Center, Temporary chat in ChatGPT",
+          "url": "https://help.openai.com/en/articles/8914046-temporary-chat-faq",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "If you save a temporary chat it becomes a regular chat and follows your account's personalization and model-improvement settings.",
+          "source": "OpenAI Help Center, Temporary chat in ChatGPT",
+          "url": "https://help.openai.com/en/articles/8914046-temporary-chat-faq",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "OpenAI may keep a copy of a temporary chat for up to 30 days for safety purposes.",
+          "source": "OpenAI Help Center, Temporary chat in ChatGPT",
+          "url": "https://help.openai.com/en/articles/8914046-temporary-chat-faq",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "With GPTs that use actions, data sent to a third party is governed by the recipient's privacy policy and may be retained longer than 30 days.",
+          "source": "OpenAI Help Center, Temporary chat in ChatGPT",
+          "url": "https://help.openai.com/en/articles/8914046-temporary-chat-faq",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "Personalized temporary chats can use existing memories and custom instructions; Unpersonalized ones do not. The choice is made before the first message.",
+          "source": "OpenAI Help Center, Temporary chat in ChatGPT",
+          "url": "https://help.openai.com/en/articles/8914046-temporary-chat-faq",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "Free, Plus and Pro users can opt out of training via Settings > Data controls > Improve the model for everyone; thumbs up/down feedback can still let the whole associated conversation be used for training.",
+          "source": "OpenAI Help Center, How your data is used to improve model performance",
+          "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance",
+          "checked": "2026-11-10"
+        }
+      ],
+      "avoid": [
+        "Do not say 'deleted after 30 days'. The page says a copy 'may' be kept 'up to 30 days'. Use those words.",
+        "Do not say Temporary Chat ignores your memories. Personalized mode can use existing memories.",
+        "Do not claim humans read temporary chats; the source does not say that.",
+        "Help page shows 'Updated: 9 days ago' on 10 Nov 2026. Re-read it on lock day; policy wording changes.",
+        "Business, Enterprise and Edu have different rules; say 'on personal ChatGPT accounts' if scope is needed."
+      ],
+      "yt_title": "ChatGPT Temporary Chat May Keep a Copy for Up to 30 Days 🔒 #Shorts",
+      "yt_desc_line1": "Is ChatGPT Temporary Chat private? It stays out of your chat history, won't create or update memories, and isn't used to train OpenAI's models.",
+      "yt_desc_line2": "But OpenAI says it may keep a copy for up to 30 days for safety, and with GPTs that use actions, data sent to a third party follows that party's own policy.",
+      "yt_hashtags": [
+        "#Shorts",
+        "#ChatGPT",
+        "#AI",
+        "#Privacy",
+        "#Tech"
+      ],
+      "tt_caption": "Temporary Chat isn't gone forever 🔒 OpenAI may keep a copy for up to 30 days #chatgpt #AI #privacy #techtok #learnontiktok",
+      "visuals": [
+        "Generic chat window mock-up (no OpenAI logo) with a 'temporary' toggle; chat history sidebar that stays empty.",
+        "Calendar counting up to 30 days with a padlocked file icon, labelled 'up to 30 days, safety'.",
+        "Arrow from chat to a third-party box for the GPT actions beat.",
+        "'Save' button turning the chat into a normal history entry.",
+        "Text overlays quote the help page wording, not paraphrased absolutes."
+      ],
+      "readiness": "ready",
+      "blocker": "none (re-read help page on lock day)",
+      "yt_title_chars": 66,
+      "script_target": "6 sentences (house format: hook, setup, First, Second, Third, payoff ending 'Follow for more AI myths, explained.'), about 85 to 115 words for 30 to 45 s at en-AU-WilliamNeural +0%",
+      "volume_source_note": "autocomplete shows presence only, not volume",
+      "previous_yt_title": "Is ChatGPT Temporary Chat Private? Not Quite 🔒 #Shorts",
+      "previous_yt_title_chars": 54,
+      "previous_yt_title_13nov_handoff": "ChatGPT Temporary Chat: Is It Private? Not Quite 🔒 #Shorts",
+      "previous_yt_title_13nov_handoff_chars": 58,
+      "title_candidates": [
+        {
+          "title": "ChatGPT Temporary Chat May Keep a Copy for Up to 30 Days 🔒 #Shorts",
+          "note": "Leads with the YouTube-confirmed head query, then a specific, source-faithful stake. Google also surfaces 'chatgpt temporary chat 30 days'.",
+          "chars": 66,
+          "chosen": true
+        },
+        {
+          "title": "ChatGPT Temporary Chat Isn't Gone Forever 🔒 #Shorts",
+          "note": "Same head query, cleaner myth-bust, but less specific than the 30-day fact.",
+          "chars": 51,
+          "chosen": false
+        },
+        {
+          "title": "ChatGPT Temporary Chat: Is It Really Private? 🔒 #Shorts",
+          "note": "Matches Google's 'really private' expansion, but weaker stakes than naming the 30-day copy.",
+          "chars": 55,
+          "chosen": false
+        }
+      ],
+      "chosen_why": "Leads with the searched head term, then a concrete, verifiable stake (may keep a copy for up to 30 days) that Temporary Chat users actually worry about, harder to swipe past than 'Not Quite'.",
+      "opening_line": "Temporary Chat isn't gone forever.",
+      "opening_line_word_count": 5,
+      "rendered": true,
+      "opening_line_locked": "You turned on Temporary Chat, so it's gone forever, right? Not quite.",
+      "opening_line_note": "Video already rendered (final-short-v2.mp4, QA pass_all, 13 Nov). Keep the locked opening line in the cut. The new opening_line is optional for a recut only. Title and description may change."
+    },
+    {
+      "rank": 2,
+      "slug": "ai-fake-citations",
+      "idea_no": 3,
+      "working_title_9nov": "ChatGPT Fake Citations: Why AI Invents Sources",
+      "myth": "If the AI gives a citation or a link, it looked it up and the source backs the claim.",
+      "reality": "Chatbots can invent references that look real, and even real cited links can be incomplete, outdated or not actually support the answer.",
+      "dup_check": "Distinct from ai-hallucinations (general made-up facts; already uses the Mata v. Avianca lawyer case). This brief is about citations as evidence: fabricated references vs real links that don't support the claim, and how to check one. Do not reuse the lawyers/court case example.",
+      "target_query": {
+        "query": "chatgpt fake citations",
+        "confirmed_by": "Google",
+        "note": "Google expansions: reddit, fake references, fake quotes, gives fake citations; YouTube only 'chatgpt citation', 'chatgpt references'"
+      },
+      "related_queries": [
+        {
+          "query": "does chatgpt make up sources",
+          "confirmed_by": "Google",
+          "note": "also 'still make up sources', 'make up fake sources'; YouTube nothing"
+        },
+        {
+          "query": "chatgpt fake references",
+          "confirmed_by": "Google",
+          "note": "also 'giving fake references', 'generates fake references'; YouTube nothing"
+        },
+        {
+          "query": "are chatgpt citations accurate",
+          "confirmed_by": "Google",
+          "note": "from 'chatgpt citations' expansions; YouTube nothing"
+        },
+        {
+          "query": "chatgpt citation",
+          "confirmed_by": "YouTube",
+          "note": "YouTube echo for 'chatgpt citations' / 'chatgpt fake citations'"
+        }
+      ],
+      "query_strength": "medium (strong on Google, weak on YouTube)",
+      "volume": "n/a (Google Trends explore returned HTTP 429 this run)",
+      "hooks": [
+        "That ChatGPT citation might not exist.",
+        "That citation ChatGPT gave you? It might not exist.",
+        "A link at the end of an AI answer is not proof."
+      ],
+      "beats": [
+        {
+          "beat": "Hook (0 to 4s)",
+          "line": "That ChatGPT citation might not exist.",
+          "facts": []
+        },
+        {
+          "beat": "Setup (4 to 12s)",
+          "line": "Chatbots generate text, including text that looks exactly like a reference: real-sounding authors, journal, year.",
+          "facts": [
+            0
+          ]
+        },
+        {
+          "beat": "First (12 to 20s)",
+          "line": "In a 2023 study, many references from GPT-3.5 and GPT-4 were fabricated. Newer was better, but not perfect.",
+          "facts": [
+            0
+          ]
+        },
+        {
+          "beat": "Second (20 to 28s)",
+          "line": "With web search on, the link is usually real, but OpenAI itself says citations can be incomplete, outdated or incorrect.",
+          "facts": [
+            1
+          ]
+        },
+        {
+          "beat": "Third (28 to 36s)",
+          "line": "So open it, find the exact sentence, and check the date. If you can't find the claim on the page, it isn't sourced.",
+          "facts": [
+            1,
+            2
+          ]
+        },
+        {
+          "beat": "Payoff/CTA (36 to 42s)",
+          "line": "A citation is a lead, not a verdict. Follow for more AI myths, explained.",
+          "facts": []
+        }
+      ],
+      "facts": [
+        {
+          "claim": "Walters and Wilder (Scientific Reports, 7 Sep 2023): of citations in ChatGPT-generated literature reviews (texts generated April 2023), 55% of GPT-3.5 citations and 18% of GPT-4 citations were fabricated; GPT-4 was 'a major improvement' but 'problems remain'.",
+          "source": "Walters & Wilder 2023, Scientific Reports 13",
+          "url": "https://www.nature.com/articles/s41598-023-41032-5",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "OpenAI: 'Search results and citations can be incomplete, outdated, or incorrect. Open a cited source to check that it supports the answer, review when it was published or updated, and use an authoritative source when accuracy matters.'",
+          "source": "OpenAI Help Center, Searching the web with ChatGPT",
+          "url": "https://help.openai.com/en/articles/9237897-chatgpt-search",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "Perplexity: source labels describe a website, 'not the accuracy of any single article or claim', and reviewing original sources yourself 'remains the best way to build confidence in an answer'.",
+          "source": "Perplexity Help Center, Understanding source labels (read via headless browser; plain fetch returned 403)",
+          "url": "https://www.perplexity.ai/help-center/en/articles/20260806-understanding-source-labels",
+          "checked": "2026-11-10"
+        }
+      ],
+      "avoid": [
+        "If you quote 55% / 18%, say it was a 2023 study of GPT-3.5 and GPT-4 on literature-review prompts. Do not present it as today's rate or any current model's rate. Safer for VO: 'many' plus on-screen footnote.",
+        "Do not reuse the lawyer/court sanctions example (already in ai-hallucinations).",
+        "Do not say search-enabled chatbots 'never' invent sources or 'always' have real links. Say links are 'usually real' only as framing; the verified fact is OpenAI's own warning.",
+        "No current per-model fabrication percentages; none verified this run."
+      ],
+      "yt_title": "ChatGPT Fake Citations Can Look Completely Real 🔗 #Shorts",
+      "yt_desc_line1": "Does ChatGPT make up sources? It can: a 2023 study found many fabricated references from GPT-3.5 and GPT-4, though GPT-4 did better.",
+      "yt_desc_line2": "Even with web search, OpenAI says citations can be incomplete, outdated or incorrect, so open the source and find the exact claim.",
+      "yt_hashtags": [
+        "#Shorts",
+        "#ChatGPT",
+        "#AI",
+        "#FactCheck",
+        "#Tech"
+      ],
+      "tt_caption": "That ChatGPT citation might not exist 🔗 Fake citations can look completely real #chatgpt #AI #factcheck #studytok #learnontiktok",
+      "visuals": [
+        "Mock bibliography entry assembling itself word by word (fictional names, clearly marked 'example').",
+        "Magnifier over a fictional journal page with a 'not found' stamp.",
+        "Split screen: AI answer with a numbered citation vs the source page, highlighter finding (or not finding) the sentence.",
+        "Checklist overlay: open it, find the sentence, check the date.",
+        "No real author or journal names in fake-citation mock-ups."
+      ],
+      "readiness": "ready",
+      "blocker": "none (keep the study numbers dated if used)",
+      "yt_title_chars": 57,
+      "script_target": "6 sentences (house format: hook, setup, First, Second, Third, payoff ending 'Follow for more AI myths, explained.'), about 85 to 115 words for 30 to 45 s at en-AU-WilliamNeural +0%",
+      "volume_source_note": "autocomplete shows presence only, not volume",
+      "previous_yt_title": "ChatGPT Fake Citations: Why a Link Isn't Proof 🔗 #Shorts",
+      "previous_yt_title_chars": 56,
+      "title_candidates": [
+        {
+          "title": "ChatGPT Fake Citations Can Look Completely Real 🔗 #Shorts",
+          "note": "Exact target query, then a visual claim that covers both invented references and real-looking ones.",
+          "chars": 57,
+          "chosen": true
+        },
+        {
+          "title": "ChatGPT Fake Citations: That Link May Not Exist 🔗 #Shorts",
+          "note": "Sharper anxiety hook, but it only pays off the invented-link beat, not real links that don't support the claim.",
+          "chars": 57,
+          "chosen": false
+        },
+        {
+          "title": "ChatGPT Fake Citations Are Not Proof by Themselves 🔗 #Shorts",
+          "note": "Accurate, but more abstract and easier to swipe past.",
+          "chars": 60,
+          "chosen": false
+        }
+      ],
+      "chosen_why": "Keeps the exact target query in the first three words, then a specific visual claim the script pays off, without promising that every cited link is fake.",
+      "opening_line": "That ChatGPT citation might not exist.",
+      "opening_line_word_count": 6,
+      "rendered": false,
+      "opening_line_note": "First sentence of the script, spoken in under 2 seconds. Use this as the hook beat."
+    },
+    {
+      "rank": 3,
+      "slug": "ai-water-use",
+      "idea_no": 2,
+      "working_title_9nov": "Does AI Use a Lot of Water? What the Data Says",
+      "myth": "Every single chat drains a bottle of water (or, the opposite myth, AI uses basically no water).",
+      "reality": "Per-prompt company estimates are tiny (drops), but totals add up at scale, and estimates differ a lot depending on what they count and where the data centre is.",
+      "dup_check": "No existing slug on energy or water. Nearest is hidden-cost-free-ai-tools (money/data, not environment).",
+      "target_query": {
+        "query": "does ai use a lot of water",
+        "confirmed_by": "Google + YouTube",
+        "note": "Google expansions: compared to other things, and energy, reddit; YouTube echo"
+      },
+      "related_queries": [
+        {
+          "query": "ai water usage",
+          "confirmed_by": "Google + YouTube",
+          "note": "Google: compared to other industries, statistics, australia; YouTube: explained, meme, video"
+        },
+        {
+          "query": "how much water does chatgpt use",
+          "confirmed_by": "Google + YouTube",
+          "note": "Google: per day, per question; YouTube echo"
+        },
+        {
+          "query": "does chatgpt use water",
+          "confirmed_by": "Google + YouTube",
+          "note": "YouTube: 'is chatgpt using water', 'does chatgpt actually use water'"
+        },
+        {
+          "query": "ai data center water usage",
+          "confirmed_by": "Google + YouTube",
+          "note": "YouTube: cooling, pollution"
+        }
+      ],
+      "query_strength": "strong (Google + YouTube on target and related)",
+      "volume": "n/a (Google Trends explore returned HTTP 429 this run)",
+      "hooks": [
+        "One AI chat doesn't drink a bottle.",
+        "Does one AI chat really drink a whole bottle of water?",
+        "AI and water: both sides of this myth are wrong."
+      ],
+      "beats": [
+        {
+          "beat": "Hook (0 to 4s)",
+          "line": "One AI chat doesn't drink a bottle.",
+          "facts": []
+        },
+        {
+          "beat": "Setup (4 to 11s)",
+          "line": "Data centres can use water to keep cool, and more indirectly through the power stations that supply them.",
+          "facts": [
+            0,
+            3
+          ]
+        },
+        {
+          "beat": "First (11 to 20s)",
+          "line": "Google estimates a typical Gemini text prompt uses about five drops. OpenAI's CEO says a fifteenth of a teaspoon.",
+          "facts": [
+            0,
+            1
+          ]
+        },
+        {
+          "beat": "Second (20 to 28s)",
+          "line": "Researchers who also count power-station water got more: a 500 ml bottle per 10 to 50 GPT-3 responses.",
+          "facts": [
+            2
+          ]
+        },
+        {
+          "beat": "Third (28 to 36s)",
+          "line": "And scale matters: training GPT-3 alone was estimated at 700,000 litres evaporated on site.",
+          "facts": [
+            2
+          ]
+        },
+        {
+          "beat": "Payoff/CTA (36 to 43s)",
+          "line": "One prompt is tiny. Billions of them aren't. Ask what's being counted. Follow for more AI myths, explained.",
+          "facts": []
+        }
+      ],
+      "facts": [
+        {
+          "claim": "Google (21 Aug 2025): median Gemini Apps text prompt estimated at 0.24 Wh, 0.03 gCO2e and 0.26 mL of water ('about five drops'), based on May 2025 data and 2024 fleetwide water usage effectiveness; Google notes the claims 'have not been verified by an independent third-party'.",
+          "source": "Google Cloud Blog, Vahdat & Dean, Measuring the environmental impact of AI inference",
+          "url": "https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "Sam Altman (OpenAI CEO), blog post 10 Jun 2025: the average ChatGPT query 'uses about 0.000085 gallons of water; roughly one fifteenth of a teaspoon' (and about 0.34 Wh).",
+          "source": "Sam Altman, The Gentle Singularity",
+          "url": "https://blog.samaltman.com/the-gentle-singularity",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "Li et al., 'Making AI Less Thirsty' (arXiv 2304.03271 v5, Mar 2025, accepted by Communications of the ACM): training GPT-3 in Microsoft's US data centres can consume 5.4 million litres including 700,000 litres of scope-1 on-site water; GPT-3 needs a 500 ml bottle for roughly 10 to 50 medium-length responses depending on when and where deployed; global AI demand projected at 4.2 to 6.6 billion cubic metres of water withdrawal in 2027.",
+          "source": "Li, Yang, Islam, Ren (arXiv / CACM)",
+          "url": "https://arxiv.org/abs/2304.03271",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "Google lists data centre water consumption for cooling as part of the footprint; Li et al. distinguish on-site (scope-1) from total water including electricity generation.",
+          "source": "Li et al. PDF v5, p.1",
+          "url": "https://arxiv.org/pdf/2304.03271v5",
+          "checked": "2026-11-10"
+        }
+      ],
+      "avoid": [
+        "Always attribute each figure to who made it and its date; never merge them into one 'AI uses X' number. They measure different things (Google: on-site, median Gemini text prompt, May 2025; Li et al.: GPT-3 era, includes off-site; Altman: no method stated in the post).",
+        "Do not call Altman's figure an audited or official OpenAI disclosure; it is a CEO blog post.",
+        "Do not say a 'bottle per chat'; Li et al. say a bottle per roughly 10 to 50 responses (GPT-3).",
+        "No comparisons to other industries (golf, beef, Nestle etc.): none verified this run, even though autocomplete asks for them.",
+        "The 2027 withdrawal figure is a projection; say 'projected' if used.",
+        "Do not claim Australian data-centre figures (autocomplete 'ai water usage australia') without a separate source."
+      ],
+      "yt_title": "Does AI Use a Lot of Water? Both Sides Are Wrong 💧 #Shorts",
+      "yt_desc_line1": "Does AI use a lot of water? Per prompt, company estimates are tiny: Google says about 0.26 mL, roughly five drops, for a median Gemini text prompt.",
+      "yt_desc_line2": "But studies that count power-plant water find far more, and at billions of prompts plus training, the totals add up. Ask what each number counts.",
+      "yt_hashtags": [
+        "#Shorts",
+        "#AI",
+        "#ChatGPT",
+        "#Environment",
+        "#Tech"
+      ],
+      "tt_caption": "One AI chat doesn't drink a bottle 💧 Both sides of this myth are wrong #AI #chatgpt #climate #techtok #learnontiktok",
+      "visuals": [
+        "Eye-dropper releasing five drops next to a glass (per-prompt estimate), then a 500 ml bottle split across a stack of 10 to 50 chat bubbles.",
+        "Stylised data-centre with cooling tower vapour; second layer showing a power station feeding it (off-site water).",
+        "Counter ticking from one prompt to billions.",
+        "Source cards on screen for each figure (Google 2025, Li et al., Altman blog 2025).",
+        "No invented charts; any bar must use only the verified figures above."
+      ],
+      "readiness": "ready",
+      "blocker": "none (attribute every figure; no industry comparisons)",
+      "yt_title_chars": 58,
+      "script_target": "6 sentences (house format: hook, setup, First, Second, Third, payoff ending 'Follow for more AI myths, explained.'), about 85 to 115 words for 30 to 45 s at en-AU-WilliamNeural +0%",
+      "volume_source_note": "autocomplete shows presence only, not volume",
+      "previous_yt_title": "Does AI Use a Lot of Water? Per Prompt vs at Scale 💧 #Shorts",
+      "previous_yt_title_chars": 60,
+      "title_candidates": [
+        {
+          "title": "Does AI Use a Lot of Water? Both Sides Are Wrong 💧 #Shorts",
+          "note": "Exact target question plus a curiosity gap that avoids taking either false extreme.",
+          "chars": 58,
+          "chosen": true
+        },
+        {
+          "title": "Does AI Use a Lot of Water Per Chat? It's Drops 💧 #Shorts",
+          "note": "Specific, but can sound like 'so it's nothing' before the at-scale beat lands.",
+          "chars": 57,
+          "chosen": false
+        },
+        {
+          "title": "AI Water Usage Isn't a Bottle Per Prompt 💧 #Shorts",
+          "note": "Strong YouTube head term and a concrete myth, but it drops the 'does AI use a lot of water' wording.",
+          "chars": 50,
+          "chosen": false
+        }
+      ],
+      "chosen_why": "Leads with the searched question, then a curiosity gap ('both sides') that the script can pay off without unsourced industry comparisons or a one-sided water claim.",
+      "opening_line": "One AI chat doesn't drink a bottle.",
+      "opening_line_word_count": 7,
+      "rendered": false,
+      "opening_line_note": "First sentence of the script, spoken in under 2 seconds. Use this as the hook beat."
+    },
+    {
+      "rank": 4,
+      "slug": "perplexity-vs-google",
+      "idea_no": 4,
+      "working_title_9nov": "Perplexity vs Google: Is AI Search Really Better?",
+      "myth": "AI answer engines like Perplexity have replaced search, so you can trust the answer without clicking.",
+      "reality": "Perplexity and Google AI Mode both search the web and show links; both say answers can be wrong and point you back to the sources.",
+      "dup_check": "No existing slug on AI search engines. rag-explained covers retrieval in general; keep this a consumer comparison, no RAG theory.",
+      "target_query": {
+        "query": "perplexity vs google",
+        "confirmed_by": "Google + YouTube",
+        "note": "Google: ai, search, ai mode, gemini; YouTube: search, ai mode, gemini"
+      },
+      "related_queries": [
+        {
+          "query": "perplexity vs google ai mode",
+          "confirmed_by": "Google + YouTube",
+          "note": "Google: reddit, comet; YouTube echo"
+        },
+        {
+          "query": "is perplexity better than google",
+          "confirmed_by": "Google",
+          "note": "Google: search, gemini, ai mode; YouTube returned related only ('what is perplexity ai')"
+        },
+        {
+          "query": "google ai mode",
+          "confirmed_by": "Google + YouTube",
+          "note": "YouTube: 'google ai mode vs gemini'"
+        }
+      ],
+      "query_strength": "strong (Google + YouTube)",
+      "volume": "n/a (Google Trends explore returned HTTP 429 this run)",
+      "hooks": [
+        "Don't trust AI search without clicking.",
+        "Perplexity or Google AI Mode: which one should you trust? Trick question.",
+        "AI search didn't kill the blue link. It just hid it."
+      ],
+      "beats": [
+        {
+          "beat": "Hook (0 to 4s)",
+          "line": "Don't trust AI search without clicking.",
+          "facts": []
+        },
+        {
+          "beat": "Setup (4 to 11s)",
+          "line": "Both search the live web, then an AI writes a summary with links.",
+          "facts": [
+            0,
+            2
+          ]
+        },
+        {
+          "beat": "First (11 to 19s)",
+          "line": "Perplexity puts numbered citations in every answer, so you can check each claim.",
+          "facts": [
+            0
+          ]
+        },
+        {
+          "beat": "Second (19 to 27s)",
+          "line": "Google's AI Mode splits your question into sub-searches and blends the results, and Google says it can misinterpret web content or miss context.",
+          "facts": [
+            2,
+            3
+          ]
+        },
+        {
+          "beat": "Third (27 to 35s)",
+          "line": "Perplexity says its trusted-source labels rate a website, not a single claim. Both point you back to the source.",
+          "facts": [
+            1
+          ]
+        },
+        {
+          "beat": "Payoff/CTA (35 to 41s)",
+          "line": "Use the summary to find the page, then read the page. Follow for more AI myths, explained.",
+          "facts": []
+        }
+      ],
+      "facts": [
+        {
+          "claim": "Perplexity: it searches the internet in real time and 'each answer includes numbered citations linking to the original sources'.",
+          "source": "Perplexity Help Center, How does Perplexity work? (read via headless browser; plain fetch 403)",
+          "url": "https://www.perplexity.ai/help-center/en/articles/10352895-how-does-perplexity-work",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "Perplexity: source labels (Government, Academic, Trusted) rate the whole website, 'not the accuracy of any single article or claim'; reviewing original sources remains the best way to build confidence.",
+          "source": "Perplexity Help Center, Understanding source labels",
+          "url": "https://www.perplexity.ai/help-center/en/articles/20260806-understanding-source-labels",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "Google: AI Mode uses a 'query fan-out' technique, dividing your question into subtopics and searching each simultaneously, then combining results with links.",
+          "source": "Google Search Help, AI Mode",
+          "url": "https://support.google.com/websearch/answer/16011537",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "Google: 'AI Mode may misinterpret web content or miss context'; advice to check important info in more than one place and click the links.",
+          "source": "Google Search Help, AI Mode",
+          "url": "https://support.google.com/websearch/answer/16011537",
+          "checked": "2026-11-10"
+        }
+      ],
+      "avoid": [
+        "No accuracy, benchmark or 'X% better' claims (brief rule). No verdict on which is better.",
+        "Do not name the underlying models (GPT-5, Claude, Gemini 4 Argon); they change and vary by plan.",
+        "Don't claim Google AI Mode is available everywhere or free for all features; availability varies by country, language and plan.",
+        "No logos; describe as 'Perplexity' and 'Google AI Mode' in text only."
+      ],
+      "yt_title": "Perplexity vs Google AI Mode Won't Save You a Click 🔍 #Shorts",
+      "yt_desc_line1": "Perplexity vs Google: both search the web and write an AI summary with links, so neither is a reason to stop clicking.",
+      "yt_desc_line2": "Perplexity adds numbered citations; Google's AI Mode fans your question out into sub-searches, and Google says it can misread pages.",
+      "yt_hashtags": [
+        "#Shorts",
+        "#AI",
+        "#Perplexity",
+        "#Google",
+        "#Tech"
+      ],
+      "tt_caption": "Perplexity vs Google AI Mode won't save you a click 🔍 Still open the source #AI #perplexity #google #techtok #learnontiktok",
+      "visuals": [
+        "Two generic answer cards side by side (no logos), each with small numbered link chips.",
+        "Fan-out animation: one question splitting into several mini searches and merging back.",
+        "Shield label hovering over a whole website vs a single highlighted sentence (label != claim).",
+        "Final shot: cursor clicking through to a source page and highlighting the sentence."
+      ],
+      "readiness": "ready",
+      "blocker": "none",
+      "yt_title_chars": 61,
+      "script_target": "6 sentences (house format: hook, setup, First, Second, Third, payoff ending 'Follow for more AI myths, explained.'), about 85 to 115 words for 30 to 45 s at en-AU-WilliamNeural +0%",
+      "volume_source_note": "autocomplete shows presence only, not volume",
+      "previous_yt_title": "Perplexity vs Google AI Mode: Who Do You Trust? 🔍 #Shorts",
+      "previous_yt_title_chars": 57,
+      "title_candidates": [
+        {
+          "title": "Perplexity vs Google AI Mode Won't Save You a Click 🔍 #Shorts",
+          "note": "Comparison plus AI Mode, then a surprising, specific payoff (you still have to open the source).",
+          "chars": 61,
+          "chosen": true
+        },
+        {
+          "title": "Perplexity vs Google: Don't Trust Either Blindly 🔍 #Shorts",
+          "note": "Strong tension, slightly less specific, and drops 'AI Mode' from the front.",
+          "chars": 58,
+          "chosen": false
+        },
+        {
+          "title": "Perplexity vs Google AI Mode: Still Click the Link 🔍 #Shorts",
+          "note": "Clear advice, but reads more like a tip than a reason to stop scrolling.",
+          "chars": 60,
+          "chosen": false
+        }
+      ],
+      "chosen_why": "Leads with the confirmed comparison query, names AI Mode (the brief's angle), and replaces a generic 'who do you trust' with a concrete, true stake: the summary is not a substitute for the click.",
+      "opening_line": "Don't trust AI search without clicking.",
+      "opening_line_word_count": 6,
+      "rendered": false,
+      "opening_line_note": "First sentence of the script, spoken in under 2 seconds. Use this as the hook beat."
+    },
+    {
+      "rank": 5,
+      "slug": "gemini-vs-chatgpt",
+      "idea_no": 8,
+      "working_title_9nov": "Gemini vs ChatGPT: Which AI Is Smarter?",
+      "myth": "One of them is simply the smarter AI, for everything.",
+      "reality": "Both offer overlapping features on free tiers (chat, image generation, Deep Research with limits); which is better depends on the task, your plan and which apps you already use.",
+      "dup_check": "Nearest is bigger-ai-not-always-better (model size) and ollama-vs-lm-studio (local tools). No existing chatbot-vs-chatbot slug.",
+      "target_query": {
+        "query": "gemini vs chatgpt",
+        "confirmed_by": "Google + YouTube",
+        "note": "Google: vs claude, vs copilot, for image generation; YouTube: vs claude, vs grok, video"
+      },
+      "related_queries": [
+        {
+          "query": "gemini vs chatgpt which is better",
+          "confirmed_by": "Google + YouTube",
+          "note": "Google: for image generation, studying, research, coding"
+        },
+        {
+          "query": "is gemini better than chatgpt",
+          "confirmed_by": "Google + YouTube",
+          "note": "Google: reddit, for studying, for coding"
+        },
+        {
+          "query": "gemini vs chatgpt for studying",
+          "confirmed_by": "Google + YouTube",
+          "note": "YouTube: 'chatgpt vs claude vs gemini for studying'"
+        }
+      ],
+      "query_strength": "strong (Google + YouTube), but highly saturated",
+      "volume": "n/a (Google Trends explore returned HTTP 429 this run; probe used this query)",
+      "hooks": [
+        "Stop asking which AI is smarter.",
+        "Gemini or ChatGPT: which AI is smarter? Wrong question.",
+        "Stop asking which AI is smartest. Ask this instead."
+      ],
+      "beats": [
+        {
+          "beat": "Hook (0 to 4s)",
+          "line": "Stop asking which AI is smarter.",
+          "facts": []
+        },
+        {
+          "beat": "Setup (4 to 11s)",
+          "line": "Both have free plans that cover chat, image generation and a limited deep research mode.",
+          "facts": [
+            0,
+            1
+          ]
+        },
+        {
+          "beat": "First (11 to 19s)",
+          "line": "The models change constantly, so a winner from a few months ago can already be out of date.",
+          "facts": []
+        },
+        {
+          "beat": "Second (19 to 27s)",
+          "line": "Your setup matters: Gemini plans bundle Google storage across Gmail, Drive and Photos; ChatGPT's plans scale up access to things like deep research and Codex.",
+          "facts": [
+            1,
+            0
+          ]
+        },
+        {
+          "beat": "Third (27 to 36s)",
+          "line": "So test them on your real task: the same prompt, side by side, and judge the answer you'd actually use.",
+          "facts": []
+        },
+        {
+          "beat": "Payoff/CTA (36 to 41s)",
+          "line": "There's no smartest AI, just the best one for this job. Follow for more AI myths, explained.",
+          "facts": []
+        }
+      ],
+      "facts": [
+        {
+          "claim": "ChatGPT pricing page (Australia view): Free plan lists text chats, limited image creation, limited deep research, limited memory and context, limited Codex access; paid tiers Go, Plus, Pro add more access.",
+          "source": "OpenAI, ChatGPT Plans and Pricing (read via headless browser)",
+          "url": "https://chatgpt.com/pricing",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "Gemini subscriptions page (Australia view): free-of-charge plan lists image generation and editing, Deep Research, Gemini Live, Canvas, Gems and 15 GB storage across Gmail, Drive and Photos; paid tiers include Google AI Plus, Pro and Ultra.",
+          "source": "Google, Gemini subscriptions (read via headless browser)",
+          "url": "https://gemini.google/subscriptions/",
+          "checked": "2026-11-10"
+        }
+      ],
+      "avoid": [
+        "No benchmark scores, leaderboard ranks or accuracy percentages (brief rule).",
+        "Do not name current model versions in VO (GPT-6, Gemini 4 Argon, Flash-Lite etc.); they will date the Short within weeks.",
+        "Avoid prices in VO; they vary by region and change. If shown, label 'AUD, checked 10 Nov 2026'.",
+        "Beat 'models change constantly' is framing, not a sourced claim; keep it general.",
+        "No logos or brand UI screenshots."
+      ],
+      "yt_title": "Gemini vs ChatGPT: Stop Asking Which Is Smarter 🤔 #Shorts",
+      "yt_desc_line1": "Gemini vs ChatGPT: which is better? It depends on the task. Both free plans include chat, image generation and limited deep research.",
+      "yt_desc_line2": "Test both on your real task with the same prompt, and pick the answer you would actually use, not a leaderboard winner.",
+      "yt_hashtags": [
+        "#Shorts",
+        "#AI",
+        "#ChatGPT",
+        "#Gemini",
+        "#Tech"
+      ],
+      "tt_caption": "Stop asking which AI is smarter 🤔 Gemini vs ChatGPT depends on the task #AI #chatgpt #gemini #techtok #learnontiktok",
+      "visuals": [
+        "Two neutral robot avatars (no logos) in a boxing ring; the referee holds up a task card instead of a winner.",
+        "Feature checklist animation: chat, images, deep research ticked for both.",
+        "Same prompt typed into two blank chat windows, answers sliding in side by side.",
+        "Calendar pages flipping to show 'yesterday's winner' going stale."
+      ],
+      "readiness": "ready",
+      "blocker": "none (feature facts only; re-check plan pages on lock day)",
+      "yt_title_chars": 57,
+      "script_target": "6 sentences (house format: hook, setup, First, Second, Third, payoff ending 'Follow for more AI myths, explained.'), about 85 to 115 words for 30 to 45 s at en-AU-WilliamNeural +0%",
+      "volume_source_note": "autocomplete shows presence only, not volume",
+      "previous_yt_title": "Gemini vs ChatGPT: Which Is Better? Wrong Question 🤔 #Shorts",
+      "previous_yt_title_chars": 60,
+      "title_candidates": [
+        {
+          "title": "Gemini vs ChatGPT: Stop Asking Which Is Smarter 🤔 #Shorts",
+          "note": "Exact comparison query, then a direct 'you're asking the wrong thing' challenge.",
+          "chars": 57,
+          "chosen": true
+        },
+        {
+          "title": "Gemini vs ChatGPT: Which Is Better Depends on You 🤔 #Shorts",
+          "note": "True but vague: 'depends on you' is easier to swipe past than a challenge.",
+          "chars": 59,
+          "chosen": false
+        },
+        {
+          "title": "Gemini vs ChatGPT Isn't One Winner for Everything 🤔 #Shorts",
+          "note": "Honest, a little flatter, and slightly softer on the 'which is better' wording people search.",
+          "chars": 59,
+          "chosen": false
+        }
+      ],
+      "chosen_why": "Keeps the saturated head query up front, then a sharper challenge than 'Wrong Question', which the script pays off with task, plan and app facts rather than a winner.",
+      "opening_line": "Stop asking which AI is smarter.",
+      "opening_line_word_count": 6,
+      "rendered": false,
+      "opening_line_note": "First sentence of the script, spoken in under 2 seconds. Use this as the hook beat."
+    },
+    {
+      "rank": 6,
+      "slug": "ai-notetaker-privacy",
+      "idea_no": 6,
+      "working_title_9nov": "AI Notetaker Privacy: Who Hears Your Meeting?",
+      "myth": "An AI notetaker just writes notes; your meeting audio goes nowhere.",
+      "reality": "Notetakers process your meeting audio or transcript, may send it to third-party AI models, and policies on training differ: Zoom says it doesn't train on your audio, while Otter says it trains on de-identified recordings and transcripts.",
+      "dup_check": "Nearest are ai-summaries-miss-details (accuracy of summaries) and pdf-to-podcast-ai. No privacy-of-meetings slug.",
+      "target_query": {
+        "query": "ai notetaker",
+        "confirmed_by": "Google + YouTube",
+        "note": "Google: app, for teams, free; YouTube: review, in teams, zoom, google meet"
+      },
+      "related_queries": [
+        {
+          "query": "ai note taker privacy",
+          "confirmed_by": "Google",
+          "note": "Google: privacy concerns, zoom ai notetaker privacy, fireflies; YouTube only generic 'ai meeting notes'"
+        },
+        {
+          "query": "zoom ai companion privacy",
+          "confirmed_by": "Google",
+          "note": "Google: concerns, policy, data privacy; YouTube 'zoom ai meeting summary'"
+        },
+        {
+          "query": "is otter ai safe",
+          "confirmed_by": "Google",
+          "note": "Google: safe and secure, reddit; YouTube 'how does otter.ai work'"
+        },
+        {
+          "query": "are ai notetakers safe",
+          "confirmed_by": "Google",
+          "note": "YouTube nothing relevant"
+        }
+      ],
+      "query_strength": "medium (head term strong on both; privacy angle Google only)",
+      "volume": "n/a (Google Trends explore returned HTTP 429 this run)",
+      "hooks": [
+        "That meeting bot may send your audio.",
+        "That AI notetaker in your meeting isn't just taking notes.",
+        "Who else hears your meeting when the AI notetaker joins?"
+      ],
+      "beats": [
+        {
+          "beat": "Hook (0 to 4s)",
+          "line": "That meeting bot may send your audio.",
+          "facts": []
+        },
+        {
+          "beat": "Setup (4 to 11s)",
+          "line": "To summarise a call it turns the audio into a transcript, and that transcript can be sent to an AI model to write the summary.",
+          "facts": [
+            0
+          ]
+        },
+        {
+          "beat": "First (11 to 19s)",
+          "line": "Zoom, for example, says it uses third-party models like OpenAI and Anthropic, but doesn't use your audio, video or chat to train them.",
+          "facts": [
+            0,
+            1
+          ]
+        },
+        {
+          "beat": "Second (19 to 27s)",
+          "line": "Otter says it trains its own AI on de-identified recordings and transcripts.",
+          "facts": [
+            2,
+            3
+          ]
+        },
+        {
+          "beat": "Third (27 to 36s)",
+          "line": "Same job, different rules. So before you let one join, check three things: is it trained on, where does it go, and can you delete it.",
+          "facts": []
+        },
+        {
+          "beat": "Payoff/CTA (36 to 42s)",
+          "line": "And tell everyone it's there, because it's their voice too. Follow for more AI myths, explained.",
+          "facts": [
+            4
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "claim": "Zoom: AI meeting features 'generate speech-to-text data that will be sent to the relevant model'; Zoom uses its own LLMs plus third-party models 'such as OpenAI and Anthropic'.",
+          "source": "Zoom Support, How Zoom AI features handle your data",
+          "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057861",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "Zoom: 'does not use any of your audio, video, chat, screen sharing, attachments, or other communications-like customer content ... to train Zoom's or its third-party artificial intelligence models'; third-party providers have zero data retention with limited trust-and-safety exceptions.",
+          "source": "Zoom Support, How Zoom AI features handle your data",
+          "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057861",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "Otter privacy policy lists 'training our proprietary AI technology on de-identified audio recordings and on transcriptions (which may contain Personal Information)' as a purpose.",
+          "source": "Otter.ai Privacy Policy",
+          "url": "https://otter.ai/privacy-policy",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "Otter: uses 'a proprietary method to de-identify user data before training our models'; training is automatic, recordings and transcripts not manually reviewed; human review requires explicit consent.",
+          "source": "Otter.ai Privacy & Security FAQ",
+          "url": "https://otter.ai/privacy-security",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "Otter privacy policy: audio recordings may contain third parties' personal information; users should have necessary permissions before sharing.",
+          "source": "Otter.ai Privacy Policy",
+          "url": "https://otter.ai/privacy-policy",
+          "checked": "2026-11-10"
+        }
+      ],
+      "avoid": [
+        "Do not imply Otter does anything improper; state its policy in its own words. Do not mention any litigation (legal sensitivity; not verified at a court source this run).",
+        "Do not say 'Zoom never shares your meeting'; it does send transcript data to model providers to provide the service.",
+        "Do not state recording-consent law (Australian or otherwise); not verified. 'Tell everyone' is advice, not a legal claim.",
+        "Microsoft Teams/Copilot policy NOT verified this run; do not mention Teams beyond the search query.",
+        "Feature and policy pages change; re-read Zoom and Otter pages on lock day."
+      ],
+      "yt_title": "AI Notetakers Can Send Your Meeting to Another AI 🎤 #Shorts",
+      "yt_desc_line1": "Are AI notetakers private? They turn your meeting into a transcript, which can be sent to an AI model to write the summary.",
+      "yt_desc_line2": "Rules differ: Zoom says it doesn't train on your audio, video or chat, while Otter says it trains on de-identified recordings and transcripts.",
+      "yt_hashtags": [
+        "#Shorts",
+        "#AI",
+        "#Privacy",
+        "#Meetings",
+        "#Tech"
+      ],
+      "tt_caption": "That meeting bot may send your audio 🎤 AI notetakers can pass it to another AI #AI #privacy #worktok #techtok #learnontiktok",
+      "visuals": [
+        "Generic video-call grid with a small robot tile labelled 'Notetaker'.",
+        "Audio waveform becoming transcript text, then flowing to a cloud box marked 'AI model'.",
+        "Two policy cards side by side quoting Zoom and Otter wording (text only, no logos).",
+        "Three-item checklist overlay: trained on? where does it go? can you delete it?"
+      ],
+      "readiness": "ready",
+      "blocker": "none (re-read Zoom/Otter pages on lock day; Teams not covered)",
+      "yt_title_chars": 59,
+      "script_target": "6 sentences (house format: hook, setup, First, Second, Third, payoff ending 'Follow for more AI myths, explained.'), about 85 to 115 words for 30 to 45 s at en-AU-WilliamNeural +0%",
+      "volume_source_note": "autocomplete shows presence only, not volume",
+      "previous_yt_title": "AI Notetaker Privacy: Where Does Your Meeting Go? 🎤 #Shorts",
+      "previous_yt_title_chars": 59,
+      "title_candidates": [
+        {
+          "title": "AI Notetakers Can Send Your Meeting to Another AI 🎤 #Shorts",
+          "note": "Head term first, then a specific, verifiable stake (third-party models). 'Can' not 'will'.",
+          "chars": 59,
+          "chosen": true
+        },
+        {
+          "title": "AI Notetaker Privacy: Your Audio May Leave the Call 🎤 #Shorts",
+          "note": "Keeps 'privacy' in the title, but 'leave the call' is slightly vaguer.",
+          "chars": 61,
+          "chosen": false
+        },
+        {
+          "title": "AI Notetakers: Where Does Your Meeting Audio Go? 🎤 #Shorts",
+          "note": "Tighter than the old title, but still a soft question without a stake.",
+          "chars": 58,
+          "chosen": false
+        }
+      ],
+      "chosen_why": "Leads with the searched head term and names the actual privacy stake (audio or transcript can go to another AI), without claiming every tool trains on your meeting.",
+      "opening_line": "That meeting bot may send your audio.",
+      "opening_line_word_count": 7,
+      "rendered": false,
+      "opening_line_note": "First sentence of the script, spoken in under 2 seconds. Use this as the hook beat."
+    },
+    {
+      "rank": 7,
+      "slug": "ai-image-text-spelling",
+      "idea_no": 7,
+      "working_title_9nov": "ChatGPT Images 2.6: Can AI Spell Now?",
+      "myth": "AI image generators always garble text.",
+      "reality": "Newer generators render short text much better (OpenAI claimed accurate text rendering for 4o image generation in 2025), but OpenAI still says to keep text short and review every word in dense layouts.",
+      "dup_check": "ai-hands-wrong ends with 'zoom in on the hands, the text'; this Short goes deeper on text only and how to prompt for it. Do not re-explain diffusion noise (already in ai-hands-wrong).",
+      "target_query": {
+        "query": "ai image generator with text",
+        "confirmed_by": "Google + YouTube",
+        "note": "YouTube: 'best ai image generator with text'; Google: with text prompt, free"
+      },
+      "related_queries": [
+        {
+          "query": "why do ai images spell words wrong",
+          "confirmed_by": "Google",
+          "note": "exact echo only, no YouTube: weak"
+        },
+        {
+          "query": "why can't ai spell in images",
+          "confirmed_by": "Google",
+          "note": "Google: 'in pictures', 'correctly in images'; YouTube nothing"
+        },
+        {
+          "query": "chatgpt images 2.5",
+          "confirmed_by": "Google + YouTube",
+          "note": "from 'chatgpt images'; note '2.6' is only an exact echo on Google, not yet a YouTube suggestion"
+        },
+        {
+          "query": "ai image text",
+          "confirmed_by": "YouTube",
+          "note": "YouTube echo plus editor variants; Google suggestions are about text editors/removers (different intent)"
+        }
+      ],
+      "query_strength": "weak to medium (head term fine; the 'spelling' question is Google echo only; news-led)",
+      "volume": "n/a (Google Trends explore returned HTTP 429 this run)",
+      "hooks": [
+        "AI pictures still misspell words.",
+        "AI image generators can't spell. Or can they, now?",
+        "Remember AI signs that said 'OPNE'? Here's what changed."
+      ],
+      "beats": [
+        {
+          "beat": "Hook (0 to 4s)",
+          "line": "AI pictures still misspell words.",
+          "facts": []
+        },
+        {
+          "beat": "Setup (4 to 11s)",
+          "line": "Older image models were known for garbled signs and labels. Even OpenAI said generators struggled with logos and diagrams.",
+          "facts": [
+            0
+          ]
+        },
+        {
+          "beat": "First (11 to 19s)",
+          "line": "OpenAI says newer models render text far better. Its latest update, Images 2.6, launched on 4 November, focused on speed, GIFs and poster layouts.",
+          "facts": [
+            0,
+            1
+          ]
+        },
+        {
+          "beat": "Second (19 to 27s)",
+          "line": "The trick: put the exact words in quotes, keep them short, and spell out unusual names letter by letter.",
+          "facts": [
+            2
+          ]
+        },
+        {
+          "beat": "Third (27 to 35s)",
+          "line": "For dense text like menus or infographics, OpenAI's own advice is to review every word and finish it in a design tool.",
+          "facts": [
+            2
+          ]
+        },
+        {
+          "beat": "Payoff/CTA (35 to 41s)",
+          "line": "Short words, usually fine. Small print, check it. Follow for more AI myths, explained.",
+          "facts": []
+        }
+      ],
+      "facts": [
+        {
+          "claim": "OpenAI (25 Mar 2025): earlier generative models 'struggle with the workhorse imagery' like logos and diagrams; 'GPT-4o image generation excels at accurately rendering text'. (Page now notes the current experience is ChatGPT Images 2.5.)",
+          "source": "OpenAI, Introducing 4o Image Generation",
+          "url": "https://openai.com/index/introducing-4o-image-generation/",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "OpenAI (4 Nov 2026): Images 2.6 is in ChatGPT, Codex and the API; 50% faster generation; GIF creation; GPT-Image-2.6 Flare and Sunburst in the API; 'Flare also improves layout quality for posters, product imagery, and other professional visuals'; available globally across all ChatGPT subscription tiers.",
+          "source": "OpenAI, Introducing Images 2.6",
+          "url": "https://openai.com/index/introducing-images-2-6/",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "OpenAI guide: keep in-image text short, put exact text in quotation marks, spell out uncommon names when accuracy matters; 'For dense copy or production-critical typography, review every word and finish the asset in a design tool when needed.'",
+          "source": "ChatGPT Learn, Image generation (read via headless browser)",
+          "url": "https://learn.chatgpt.com/docs/image-generation",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "OpenAI Images 2.6 System Card published 4 Nov 2026; safety stack based on Images 2.5 with added GIF safeguards.",
+          "source": "OpenAI Deployment Safety Hub, ChatGPT Images 2.6 System Card",
+          "url": "https://deploymentsafety.openai.com/chatgpt-images-2-6/introduction",
+          "checked": "2026-11-10"
+        }
+      ],
+      "avoid": [
+        "Images 2.6 is VERIFIED on OpenAI's own page (4 Nov 2026), but OpenAI does NOT claim improved text or typography for 2.6. The 9 Nov idea's 'denser typography' is not supported: drop it. Do not say '2.6 can spell now'.",
+        "Do not quote the '50% faster' or '4 billion images per week' as spelling evidence; unrelated.",
+        "Any demo of text quality must be our own generations, labelled as our test; no claimed accuracy rates.",
+        "GIF creation was described as still rolling out by third-party reports; if mentioned, say 'rolling out'. OpenAI's page says Images 2.6 is available globally today.",
+        "Do not reuse diffusion-noise explanation from ai-hands-wrong."
+      ],
+      "yt_title": "Can AI Image Generators Spell Now? Not Reliably 🔤 #Shorts",
+      "yt_desc_line1": "Can AI image generators spell now? Short text is much better than it was, but OpenAI still says to keep it short and quote the exact words.",
+      "yt_desc_line2": "For dense text like menus or infographics, OpenAI's own advice is to review every word and finish it in a design tool.",
+      "yt_hashtags": [
+        "#Shorts",
+        "#AI",
+        "#AIArt",
+        "#ChatGPT",
+        "#Tech"
+      ],
+      "tt_caption": "Can AI images spell now? Not reliably 🔤 Check every word #AI #aiart #chatgpt #techtok #learnontiktok",
+      "visuals": [
+        "Our own generated examples (made for this Short, labelled 'our test'): a shop sign with a short word, then a dense menu showing errors.",
+        "Prompt text on screen with the exact words in quotation marks, letters spelled out.",
+        "Magnifier sweeping small print on a generated poster.",
+        "Hand-off shot: image moving into a generic design tool to fix text.",
+        "No real brand names or logos in generated images."
+      ],
+      "readiness": "ready",
+      "blocker": "none for the generic framing; own test images must be generated before lock",
+      "yt_title_chars": 57,
+      "script_target": "6 sentences (house format: hook, setup, First, Second, Third, payoff ending 'Follow for more AI myths, explained.'), about 85 to 115 words for 30 to 45 s at en-AU-WilliamNeural +0%",
+      "volume_source_note": "autocomplete shows presence only, not volume",
+      "previous_yt_title": "Can AI Image Generators Spell Now? Check Every Word 🔤 #Shorts",
+      "previous_yt_title_chars": 61,
+      "title_candidates": [
+        {
+          "title": "Can AI Image Generators Spell Now? Not Reliably 🔤 #Shorts",
+          "note": "Keeps the brief's search question, swaps a soft CTA for a sting the script can pay off.",
+          "chars": 57,
+          "chosen": true
+        },
+        {
+          "title": "AI Image Generators Still Misspell Words on Signs 🔤 #Shorts",
+          "note": "Concrete, but 'still misspell' needs our own test images before lock, and it drops the 'can they spell now' query.",
+          "chars": 59,
+          "chosen": false
+        },
+        {
+          "title": "AI Image Text Can Still Come Out Misspelled 🔤 #Shorts",
+          "note": "Uses a related term, a bit flatter, and less clearly the 'spell now' question.",
+          "chars": 53,
+          "chosen": false
+        }
+      ],
+      "chosen_why": "Keeps the brief's searched question in the first five words, then replaces 'Check Every Word' (a CTA) with a truthful sting: short text is better, but not reliable enough to skip a check.",
+      "opening_line": "AI pictures still misspell words.",
+      "opening_line_word_count": 5,
+      "rendered": false,
+      "opening_line_note": "First sentence of the script, spoken in under 2 seconds. Use this as the hook beat."
+    },
+    {
+      "rank": 8,
+      "slug": "is-ai-art-stealing",
+      "idea_no": 5,
+      "working_title_9nov": "Is AI Art Stealing? What Training Data Really Means",
+      "myth": "AI image generators store your art and copy-paste pieces of it.",
+      "reality": "Diffusion models learn statistical patterns by learning to remove noise; a UK court found Stable Diffusion's weights do not store the copyright works, though research shows models can sometimes memorise and reproduce specific training images.",
+      "dup_check": "Nearest: ai-hands-wrong (diffusion noise mechanism), content-credentials (provenance), local-ai-voice-cloning. None covers training data or copyright.",
+      "target_query": {
+        "query": "is ai art stealing from artists",
+        "confirmed_by": "Google",
+        "note": "Google: 'does ai art steal from artists', reddit; YouTube returned nothing for 'is ai art stealing'"
+      },
+      "related_queries": [
+        {
+          "query": "ai art lawsuit",
+          "confirmed_by": "Google + YouTube",
+          "note": "Google: update, 2025, 2026, copyright; YouTube echo"
+        },
+        {
+          "query": "ai art copyright",
+          "confirmed_by": "Google + YouTube",
+          "note": "Google: law, lawsuit, ruling; YouTube: 'can you copyright ai art'"
+        },
+        {
+          "query": "how does ai art work",
+          "confirmed_by": "Google + YouTube",
+          "note": "Google: in simple terms, generator; YouTube: 'how does ai artwork work'"
+        },
+        {
+          "query": "is ai art theft",
+          "confirmed_by": "Google",
+          "note": "from 'is ai art stealing' expansions"
+        }
+      ],
+      "query_strength": "medium (Google strong; YouTube only on lawsuit/copyright/how-it-works variants)",
+      "volume": "n/a (Google Trends explore returned HTTP 429 this run)",
+      "hooks": [
+        "AI art isn't a copy-paste collage.",
+        "Does AI art copy and paste from real artists? Here's what's actually inside the model.",
+        "Is there a copy of your art inside an AI model? A court looked."
+      ],
+      "beats": [
+        {
+          "beat": "Hook (0 to 4s)",
+          "line": "AI art isn't a copy-paste collage.",
+          "facts": []
+        },
+        {
+          "beat": "Setup (4 to 11s)",
+          "line": "Diffusion models are trained on huge sets of images by learning to remove noise, step by step.",
+          "facts": [
+            0
+          ]
+        },
+        {
+          "beat": "First (11 to 19s)",
+          "line": "In a UK case, Getty Images v Stability AI, the High Court said Stable Diffusion's model weights don't store the copyright works. Getty is appealing.",
+          "facts": [
+            1,
+            2
+          ]
+        },
+        {
+          "beat": "Second (19 to 27s)",
+          "line": "But researchers have shown these models can sometimes memorise specific training images and reproduce them.",
+          "facts": [
+            3
+          ]
+        },
+        {
+          "beat": "Third (27 to 36s)",
+          "line": "And whether training on art without permission is legal is a separate question that courts and regulators are still working through.",
+          "facts": [
+            2,
+            4
+          ]
+        },
+        {
+          "beat": "Payoff/CTA (36 to 42s)",
+          "line": "Not a collage, not nothing. The training question is still open. Follow for more AI myths, explained.",
+          "facts": []
+        }
+      ],
+      "facts": [
+        {
+          "claim": "Ho, Jain, Abbeel (arXiv 2006.11239, 19 Jun 2020): Denoising Diffusion Probabilistic Models, trained via a denoising objective; image generation by progressive denoising.",
+          "source": "Ho et al. 2020, DDPM",
+          "url": "https://arxiv.org/abs/2006.11239",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "Getty Images v Stability AI [2025] EWHC 2863 (Ch), High Court of England and Wales, 4 Nov 2025: secondary copyright claim dismissed; 'an AI model such as Stable Diffusion which does not store or reproduce any Copyright Works (and has never done so) is not an \"infringing copy\"'; limited, historic trade mark infringement found; primary infringement claim abandoned at trial because training occurred outside the UK.",
+          "source": "National Archives Find Case Law (official), also https://www.judiciary.uk/judgments/getty-images-v-stability-ai/",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/2863/data.pdf",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "Getty has appealed to the Court of Appeal (ref CA-2026-000007) on the secondary infringement point; permission was granted by the judge; appellants' replacement skeleton filed 21 Oct 2026. No appeal judgment as of 10 Nov 2026.",
+          "source": "Courts and Tribunals Judiciary, appellants' replacement skeleton argument",
+          "url": "https://www.judiciary.uk/wp-content/uploads/2026/11/Appellants-Replacement-Appeal-Skeleton--CA-2026-000007-144861071_1.pdf",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "Carlini et al. (arXiv 2301.13188, 30 Jan 2023): diffusion models 'memorize individual images from their training data and emit them at generation time'; over a thousand training examples extracted from state-of-the-art models.",
+          "source": "Carlini et al. 2023, Extracting Training Data from Diffusion Models",
+          "url": "https://arxiv.org/abs/2301.13188",
+          "checked": "2026-11-10"
+        },
+        {
+          "claim": "US Copyright Office: Part 3 of its AI report (Generative AI Training) released as a pre-publication version on 9 May 2025; final version to be published in the future.",
+          "source": "US Copyright Office, Copyright and Artificial Intelligence",
+          "url": "https://www.copyright.gov/ai/",
+          "checked": "2026-11-10"
+        }
+      ],
+      "avoid": [
+        "LEGAL SENSITIVITY: mechanism-focused. Do not say 'AI art is legal' or 'AI art is stealing'. The Getty ruling is UK only, on secondary infringement, and is under appeal.",
+        "Court of Appeal hearing date: a law-firm article (Pinsent Masons) says Wed 11 Nov 2026; n/a (unverified at an official court source this run). Do not state the date. Re-check judiciary.uk after the hearing; if an appeal judgment issues, re-brief beat First.",
+        "Do not name or characterise US cases (Andersen v Stability etc.); status not verified at a court source this run.",
+        "Do not summarise the Copyright Office report's conclusions; only its existence and status were verified.",
+        "Memorisation is real but the abstract does not say how common it is; do not say 'often' or give a rate.",
+        "Do not show any real artist's work or style imitation; no named artists."
+      ],
+      "yt_title": "Is AI Art Stealing? Copy and Paste Is the Myth 🎨 #Shorts",
+      "yt_desc_line1": "Is AI art stealing from artists? Image models learn patterns by learning to remove noise, and a UK court found Stable Diffusion's weights don't store the works.",
+      "yt_desc_line2": "But research shows models can sometimes memorise specific images, and whether training without permission is legal is still being decided.",
+      "yt_hashtags": [
+        "#Shorts",
+        "#AI",
+        "#AIArt",
+        "#Copyright",
+        "#Tech"
+      ],
+      "tt_caption": "AI art isn't a copy-paste collage 🎨 What's actually inside the model #AI #aiart #artist #techtok #learnontiktok",
+      "visuals": [
+        "Abstract procedural images (our own) dissolving to noise and reforming: no real artworks.",
+        "Locked vault labelled 'model weights' opened to reveal a grid of numbers, not pictures.",
+        "Gavel and a UK court silhouette with on-screen citation '[2025] EWHC 2863 (Ch), under appeal'.",
+        "Near-duplicate warning: two identical abstract tiles side by side for the memorisation beat (illustrative).",
+        "Question mark over a scale for 'still being decided'."
+      ],
+      "readiness": "needs-check",
+      "blocker": "Getty v Stability appeal pending (hearing reportedly 11 Nov 2026, unverified officially); re-check judiciary.uk and Find Case Law on lock day",
+      "yt_title_chars": 56,
+      "script_target": "6 sentences (house format: hook, setup, First, Second, Third, payoff ending 'Follow for more AI myths, explained.'), about 85 to 115 words for 30 to 45 s at en-AU-WilliamNeural +0%",
+      "volume_source_note": "autocomplete shows presence only, not volume",
+      "previous_yt_title": "Is AI Art Stealing? What's Inside the Model 🎨 #Shorts",
+      "previous_yt_title_chars": 53,
+      "title_candidates": [
+        {
+          "title": "Is AI Art Stealing? Copy and Paste Is the Myth 🎨 #Shorts",
+          "note": "Exact search question, then names the specific myth without a legal verdict.",
+          "chars": 56,
+          "chosen": true
+        },
+        {
+          "title": "Is AI Art Stealing? The Model Isn't a Collage 🎨 #Shorts",
+          "note": "Vivid, but can sound like a full acquittal if someone only reads the title.",
+          "chars": 55,
+          "chosen": false
+        },
+        {
+          "title": "Is AI Art Stealing From Artists? A Court Looked 🎨 #Shorts",
+          "note": "Closest to the long-tail query, but teases a court answer while the Getty appeal is still pending.",
+          "chars": 57,
+          "chosen": false
+        }
+      ],
+      "chosen_why": "Keeps the exact search question, busts the copy-and-paste myth the script can support, and avoids declaring AI art legal or illegal while the Getty v Stability appeal still needs a lock-day check.",
+      "opening_line": "AI art isn't a copy-paste collage.",
+      "opening_line_word_count": 6,
+      "rendered": false,
+      "opening_line_note": "First sentence of the script, spoken in under 2 seconds. Use this as the hook beat."
+    }
+  ],
+  "source_briefs": "content/shorts-topic-briefs-2026-11-10.json",
+  "source_handoff": "content/shorts-seo-handoff-2026-11-13.md",
+  "hook_pass": {
+    "date": "2026-11-13",
+    "standard": "standards/HOOK-TITLES.md",
+    "autocomplete_evidence": "evidence/hook-titles-2026-11-13/autocomplete-2026-11-13.json",
+    "google_trends": "n/a (not re-probed this pass; explore returned HTTP 429 on 10 Nov and 13 Nov daily check)",
+    "note": "Hook-title pass on the 8 topic briefs (the already-rendered chatgpt-temporary-chat-private is included, not a ninth distinct Short). Title and description may change for the rendered Short; the spoken opening is optional for a recut only. Buffer was not touched and nobody was messaged."
+  }
+}

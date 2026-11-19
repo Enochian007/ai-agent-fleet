@@ -1,0 +1,44 @@
+# Properties
+
+Written by seo-intake-and-map on its first run, 2026-10-22 (Australia/Sydney). Properties established this run: none. The member has not named a site, and no home page, blog, or business site was found on the member's own public surfaces (GitHub profile `https://api.github.com/users/Enochian007` has an empty blog field, the DEV Community profile `https://dev.to/api/users/by_username?url=enochian007` has an empty website field, both read 2026-10-22). The one project named during install, `https://github.com/Enochian007/QuantumApp`, is a repository with no commits (GitHub API, read 2026-10-22). A property block is added here the day the member names a site. Until then this file carries no property block, which every routine reads as "no property yet" rather than as a broken file.
+
+Candidate surfaces read and not adopted as properties, with the reason:
+- DEV Community profile `https://dev.to/enochian007`: the member's own posts, each a CodePen embed with a one line caption (DEV API `https://dev.to/api/articles?username=enochian007`, read 2026-10-22). Not adopted: it is a third party platform, publishing there is a surface route that needs the member's own signed in session, and nothing on it names a business to grow.
+- CodePen profile `https://codepen.io/Enochian007`: refused a plain fetch with status 403 on 2026-10-22. Not adopted for the same reason.
+
+Monthly pass, 2026-11-02 (Australia/Brisbane): three live web apps of the member's were found and read, each returning its home page with status 200. None is adopted, because the member has not named which one, if any, this Employee should grow, and none is a business or blog site with articles. None serves a `robots.txt` or a `/sitemap.xml` (both status 404, read 2026-11-02), so whichever is chosen needs a sitemap before indexing work can start.
+- `https://atlas-game-studio-lake.vercel.app`, title Atlas Game Design Studio.
+- `https://astrology-pro-ten.vercel.app`, title AstrologyPro.
+- `https://iching-oracle-kappa.vercel.app`, title I Ching Oracle.
+The GitHub profile `https://api.github.com/users/Enochian007` still has an empty blog field and the DEV Community profile still names no website (both read 2026-11-02).
+
+## Working days and hours
+Monday to Friday, three cards a day. Pushes only between 09:00 and 18:00 local time. Assumption, not read from the member. Correct it with one line in `## Corrections` below.
+
+## Thresholds
+runway_threshold: 15
+judgement_window: 14
+stall_window: 21
+sitemap_staleness_window: 14
+archive_window_days: 90
+refresh_share: 2
+request_allowance: 12
+per_property_request_cap: 10
+second_request_cap: 5
+data_lag_days: 3
+min_compare_days: 7
+win_position: 5.0
+distance_position: 20.0
+impression_floor: 50
+rate_floor: 100
+path_match_floor: 0.66
+scoreboard_max_lines: 80
+rank_latest_max_lines: 30
+refill_block: 30
+
+## Search endpoint
+n/a (the member has named no search endpoint. `web.search` takes the harness route, which on this harness is the bot's built in web search)
+
+Native Generative AI report: n/a (no property, and no Search Console route on this harness yet. Read route to record once a property exists: Search Console, Performance, Generative AI, through a signed in browser or a read only connector)
+
+## Corrections

@@ -1,0 +1,72 @@
+{
+ "last_period": "2026-11-16",
+ "started": "2026-11-16T06:49:54+10:00",
+ "progress": [
+  "preflight",
+  "ledgers-folded",
+  "marks-reconciled",
+  "calendar-written",
+  "brief-written",
+  "digest-written",
+  "archive-skipped"
+ ],
+ "assumptions": [
+  "2026-11-03: slot ids S-001 to S-020 assigned in inbox order, matching the ids soc-draft-queue already used",
+  "2026-11-03: a tick is dated by the day it is observed; the archive window bounds how far back queue files are read",
+  "2026-11-13: S-012 to S-014 marked missed because dates passed and DEV is not on the allow list",
+  "2026-11-16: tonight's Buffer posts will fail unless the media host is fixed or the asset is swapped before 19:00"
+ ],
+ "budget_minutes_used": 8,
+ "inbox_cursor": 20,
+ "runlog_lines_read": 57,
+ "holds_reconciled": [],
+ "replies_reconciled": [],
+ "next_slot_id": "S-021",
+ "blocker_ages": {
+  "soc-engagement-sweep|dev: notifications and mentions not read, no signed in DEV session on this computer": {
+   "first_seen": "2026-11-03",
+   "last_seen": "2026-11-09",
+   "routine": "soc-engagement-sweep"
+  },
+  "soc-engagement-sweep|youtube and tiktok notification or DM session absent": {
+   "first_seen": "2026-11-06",
+   "last_seen": "2026-11-06",
+   "routine": "soc-engagement-sweep"
+  },
+  "soc-engagement-sweep|tiktok: comment text not read, public comments panel asked to log in": {
+   "first_seen": "2026-11-09",
+   "routine": "soc-engagement-sweep",
+   "last_seen": "2026-11-09"
+  },
+  "soc-engagement-sweep|tiktok: slider captcha blocked comment reads": {
+   "first_seen": "2026-11-10",
+   "last_seen": "2026-11-10",
+   "routine": "soc-engagement-sweep"
+  },
+  "soc-engagement-sweep|tiktok: box browser signed out; captcha on public grid": {
+   "first_seen": "2026-11-13",
+   "last_seen": "2026-11-16",
+   "routine": "soc-engagement-sweep"
+  },
+  "soc-engagement-sweep|media host vercel 402 DEPLOYMENT_DISABLED: 15 Nov YT+TT posts errored, scheduled queue at risk": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "routine": "soc-engagement-sweep"
+  },
+  "soc-engagement-sweep|browser: box out of memory, Studio/TikTok tabs crashed, inbound not read": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "routine": "soc-engagement-sweep"
+  }
+ },
+ "assumptions_seen": [
+  "slot ids in inbox order",
+  "tick dated by observation"
+ ],
+ "improvements_seen": [],
+ "archive_last_run": "2026-11-03",
+ "last_run_end": "2026-11-16T06:57:20+10:00",
+ "capacity_default_recorded": true,
+ "pause_seen_on": null,
+ "kit_news_seen_on": "2026-11-02"
+}

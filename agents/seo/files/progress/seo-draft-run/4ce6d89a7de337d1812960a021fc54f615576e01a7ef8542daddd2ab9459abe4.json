@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "seo-draft-run",
+  "period": "2026-11-10",
+  "observed_at": "2026-11-10T08:18:00+10:00",
+  "work_id": "draft-queue",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "Standup marked no next card; calendar promotion held by Dan's route rejection and I Ching hold. Nothing to draft.",
+  "artifacts": [
+    "board/board.json"
+  ],
+  "blockers": [],
+  "next_action": "Draft when the standup marks a next card",
+  "next_check": "2026-11-11",
+  "verified_artifacts": [
+    {
+      "path": "board/board.json",
+      "sha256": "93bfc7d59ad95be73e9d40cb905865f99e485b7d37b064e0d87d2a6d5550cbc2"
+    }
+  ]
+}

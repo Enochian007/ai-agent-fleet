@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "routine": "ads-desk-standup",
+ "period": "2026-11-13",
+ "observed_at": "2026-11-13T07:52:38+10:00",
+ "work_id": "daily-de<ask the user for …>",
+ "expected": true,
+ "delivery": "quiet",
+ "business": "unmeasured",
+ "summary": "Board and brief reconciled; no ticks, no new inbox cards and no metrics row for 2026-11-12; waiting on offer, account, ceiling and cap. runlog.jsonl has no weekday desk records for 2026-11-11 or 2026-11-12.",
+ "artifacts": [
+  "brief-latest.md",
+  "board/board.json",
+  "ads-latest.md",
+  "operating-summary.md"
+ ],
+ "blockers": [
+  {
+   "key": "no-ad-account",
+   "step": "account read",
+   "kind": "input",
+   "owner": "member",
+   "evidence": "runlog.jsonl line 35",
+   "verified_at": "2026-11-13T07:52:38+10:00",
+   "next_action": "Member names the offer, landing page and ad account, and sets ceiling and cap",
+   "next_check": "2026-11-16"
+  }
+ ],
+ "next_action": "Fold ticks and new run records on the next weekday",
+ "next_check": "2026-11-16"
+}

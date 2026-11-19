@@ -1,0 +1,79 @@
+{
+  "last_period": "2026-11-06",
+  "started": "2026-11-06T09:32:49+10:00",
+  "progress": [
+    "file side fold: 0 tickets, 0 risk lines; no accounts to test",
+    "Step 2: csat-inbox-sweep 5 of 11 scheduled weekday fires since 2026-10-23; raise no new flags"
+  ],
+  "recipes": [
+    "account-billing-read"
+  ],
+  "assumptions": [
+    "2026-11-03: first run; tickets/tickets.jsonl holds 0 lines and csat-inbox-sweep recorded 2 of 8 scheduled weekday fires since install (2026-10-23 to 2026-11-03), so Step 2 applies: no new flag raised.",
+    "2026-11-03: strategy/channels.md names no billing or usage surface, so billing_signal and usage_collapse are n/a (no surface named) permanently until csat-desk-intake records one.",
+    "2026-11-03: strategy/policy-limits.md records no response target, so unanswered_past_target cannot fire until one is recorded.",
+    "2026-11-04: tickets/tickets.jsonl still 0 lines; csat-inbox-sweep recorded 3 of 9 scheduled weekday fires since 2026-10-23, so Step 2 applies again: no new flag raised.",
+    "2026-11-05: tickets/tickets.jsonl still 0 lines; csat-inbox-sweep recorded 4 of 10 scheduled weekday fires since 2026-10-23, so Step 2 applies again: no new flag raised.",
+    "2026-11-06: tickets/tickets.jsonl still 0 lines; csat-inbox-sweep recorded 5 of 11 scheduled weekday fires since 2026-10-23, so Step 2 applies again: no new flag raised."
+  ],
+  "budget_minutes_used": 2,
+  "account_cursor": 0,
+  "wires": {
+    "repeat_contact": {
+      "tickets": 3,
+      "window_days": 30
+    },
+    "escalating_severity": {
+      "steps": 2,
+      "window_days": 30
+    },
+    "unanswered_past_target": {
+      "enabled": true
+    },
+    "public_negative": {
+      "enabled": true
+    },
+    "cancellation_language": {
+      "phrases": [
+        "cancel",
+        "cancelling",
+        "refund",
+        "switching to",
+        "moving to",
+        "last straw",
+        "had enough",
+        "not renewing",
+        "close my account",
+        "delete my account",
+        "charge back"
+      ]
+    },
+    "billing_signal": {
+      "enabled": true
+    },
+    "usage_collapse": {
+      "floor_fraction": 0.2,
+      "window_days": 30
+    },
+    "remedy_named": {
+      "enabled": true
+    },
+    "promise_open": {
+      "days": 5
+    }
+  },
+  "min_wires": 2,
+  "single_wire_flags": [
+    "cancellation_language",
+    "billing_signal",
+    "remedy_named"
+  ],
+  "clear_window_days": 21,
+  "caps": {
+    "accounts_browser_checked": 6,
+    "page_loads": 12,
+    "new_flags": 4
+  },
+  "accounts": {},
+  "cards_filed": []
+}

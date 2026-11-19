@@ -1,0 +1,1149 @@
+{
+  "fetched_at": "2026-11-13T09:35:15+10:00",
+  "timezone": "Australia/Brisbane",
+  "endpoint": "https://suggestqueries.google.com/complete/search",
+  "clients": {
+    "google": "client=firefox",
+    "youtube": "client=firefox&ds=yt"
+  },
+  "results": {
+    "google:chatgpt temporary chat": {
+      "query": "chatgpt temporary chat",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "chatgpt temporary chat",
+        "chatgpt temporary chat privacy",
+        "chatgpt temporary chat history",
+        "chatgpt temporary chat gone",
+        "chatgpt temporary chat link",
+        "chatgpt temporary chat to permanent",
+        "chatgpt temporary chat to normal",
+        "chatgpt temporary chat shortcut",
+        "chatgpt temporary chat not working",
+        "chatgpt temporary chat reddit"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=chatgpt+temporary+chat"
+    },
+    "youtube:chatgpt temporary chat": {
+      "query": "chatgpt temporary chat",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "chatgpt temporary chat",
+        "chatgpt temporary chat problem",
+        "chatgpt temporary chat settings",
+        "chatgpt temporary chat not working",
+        "chatgpt texting",
+        "chatting to chatgpt",
+        "chat with gpt"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=chatgpt+temporary+chat&ds=yt"
+    },
+    "google:is chatgpt temporary chat private": {
+      "query": "is chatgpt temporary chat private",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "is chatgpt temporary chat private",
+        "is chatgpt temporary chat private reddit",
+        "is chatgpt temporary chat really private",
+        "is chatgpt temporary chat actually private",
+        "is chatgpt temporary chat really private reddit",
+        "is teams chat private"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=is+chatgpt+temporary+chat+private"
+    },
+    "youtube:is chatgpt temporary chat private": {
+      "query": "is chatgpt temporary chat private",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=is+chatgpt+temporary+chat+private&ds=yt"
+    },
+    "google:does chatgpt temporary chat save": {
+      "query": "does chatgpt temporary chat save",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "does chatgpt temporary chat save data",
+        "does chatgpt temporary chat save memory",
+        "is chatgpt temporary chat saved",
+        "does chatgpt temporary chat get saved",
+        "does chatgpt save temporary chats about topics that are personal",
+        "does wechat save chat history",
+        "does roblox save chat logs",
+        "how long are teams chats saved"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=does+chatgpt+temporary+chat+save"
+    },
+    "youtube:does chatgpt temporary chat save": {
+      "query": "does chatgpt temporary chat save",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "how to save chats in chatgpt"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=does+chatgpt+temporary+chat+save&ds=yt"
+    },
+    "google:chatgpt temporary chat 30 days": {
+      "query": "chatgpt temporary chat 30 days",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "chatgpt temporary chat 30 days",
+        "why is my twitch chat delayed",
+        "how to fix chat delay on twitch"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=chatgpt+temporary+chat+30+days"
+    },
+    "youtube:chatgpt temporary chat 30 days": {
+      "query": "chatgpt temporary chat 30 days",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "chatgpt daily limit",
+        "chatgpt texting",
+        "chatting to chatgpt"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=chatgpt+temporary+chat+30+days&ds=yt"
+    },
+    "google:chatgpt fake citations": {
+      "query": "chatgpt fake citations",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "chatgpt fake citations",
+        "chatgpt fake citations reddit",
+        "chatgpt fake references",
+        "chatgpt fake quotes",
+        "chatgpt fake references reddit",
+        "chatgpt gives fake citations",
+        "chatgpt citing fake sources",
+        "does chatgpt give fake citations"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=chatgpt+fake+citations"
+    },
+    "youtube:chatgpt fake citations": {
+      "query": "chatgpt fake citations",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "chatgpt citation",
+        "chatgpt references"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=chatgpt+fake+citations&ds=yt"
+    },
+    "google:does chatgpt make up sources": {
+      "query": "does chatgpt make up sources",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "does chatgpt make up sources",
+        "is chatgpt making up sources",
+        "does chatgpt make up fake sources",
+        "does chatgpt still make up sources",
+        "chatgpt making up sources reddit",
+        "does makeup contain animal products",
+        "what ingredients in makeup are bad for you"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=does+chatgpt+make+up+sources"
+    },
+    "youtube:does chatgpt make up sources": {
+      "query": "does chatgpt make up sources",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=does+chatgpt+make+up+sources&ds=yt"
+    },
+    "google:chatgpt fake references": {
+      "query": "chatgpt fake references",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "chatgpt fake references",
+        "chatgpt fake references reddit",
+        "chatgpt giving fake references",
+        "chatgpt generates fake references",
+        "does chatgpt fake references",
+        "does chatgpt generate fake references",
+        "why chatgpt give fake references",
+        "can you get in trouble for being a fake reference"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=chatgpt+fake+references"
+    },
+    "youtube:chatgpt fake references": {
+      "query": "chatgpt fake references",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=chatgpt+fake+references&ds=yt"
+    },
+    "google:are chatgpt citations accurate": {
+      "query": "are chatgpt citations accurate",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "are chatgpt citations accurate",
+        "are chatgpt references accurate",
+        "are chatgpt quotes accurate",
+        "are chatgpt citations reliable",
+        "are chatgpt citations correct",
+        "are chatgpt mla citations accurate",
+        "is chatgpt apa citation accurate",
+        "how accurate is citation machine",
+        "are google scholar citations accurate",
+        "are citations worse than tickets"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=are+chatgpt+citations+accurate"
+    },
+    "youtube:are chatgpt citations accurate": {
+      "query": "are chatgpt citations accurate",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "chatgpt citation",
+        "chatgpt references"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=are+chatgpt+citations+accurate&ds=yt"
+    },
+    "google:chatgpt citation": {
+      "query": "chatgpt citation",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "chatgpt citation",
+        "chatgpt citation generator",
+        "chatgpt citation apa",
+        "chatgpt citation apa 7",
+        "chatgpt citation mla",
+        "chatgpt citation overlay",
+        "chatgpt citation machine",
+        "chatgpt citation finder",
+        "chatgpt citation checker",
+        "chatgpt citation bibtex"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=chatgpt+citation"
+    },
+    "youtube:chatgpt citation": {
+      "query": "chatgpt citation",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "chatgpt citation",
+        "chatgpt references"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=chatgpt+citation&ds=yt"
+    },
+    "google:does ai use a lot of water": {
+      "query": "does ai use a lot of water",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "does ai use a lot of water",
+        "does ai use a lot of water compared to other things",
+        "does ai use a lot of water and energy",
+        "does ai use a lot of water and how much",
+        "does ai use a lot of water and kill polar bears",
+        "does ai use a lot of water and electricity",
+        "does ai use a lot of water to cool down",
+        "does ai use a lot of water and why",
+        "does ai use a lot of water reddit",
+        "does ai use a lot of water to run"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=does+ai+use+a+lot+of+water"
+    },
+    "youtube:does ai use a lot of water": {
+      "query": "does ai use a lot of water",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "does ai use a lot of water"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=does+ai+use+a+lot+of+water&ds=yt"
+    },
+    "google:ai water usage": {
+      "query": "ai water usage",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "ai water usage",
+        "ai water usage compared to other industries",
+        "ai water usage statistics",
+        "ai water usage australia",
+        "ai water usage vs nestle",
+        "ai water usage vs other things",
+        "ai water usage per prompt",
+        "ai water usage per day",
+        "ai water usage debunked",
+        "ai water usage chart"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=ai+water+usage"
+    },
+    "youtube:ai water usage": {
+      "query": "ai water usage",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "ai water usage",
+        "ai water usage meme",
+        "ai water usage hank green",
+        "ai water usage explained",
+        "ai water usage tamil",
+        "ai water usage video",
+        "ai water usage malayalam",
+        "ai water usage debunked",
+        "ai water usage song",
+        "ai water usage news"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=ai+water+usage&ds=yt"
+    },
+    "google:how much water does chatgpt use": {
+      "query": "how much water does chatgpt use",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "how much water does chatgpt use",
+        "how much water does chatgpt use per day",
+        "how much water does chatgpt use per year",
+        "how much water does chatgpt use a day",
+        "how much water does chatgpt use per question",
+        "how much water does chatgpt use to generate an image",
+        "how much water does chatgpt use per day in litres",
+        "how much water does chatgpt use per hour",
+        "how much water does chatgpt use per prompt",
+        "how much water does chatgpt use every day"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=how+much+water+does+chatgpt+use"
+    },
+    "youtube:how much water does chatgpt use": {
+      "query": "how much water does chatgpt use",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "how much water does chatgpt use",
+        "how chatgpt use water",
+        "how best to use chatgpt",
+        "how i use chatgpt"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=how+much+water+does+chatgpt+use&ds=yt"
+    },
+    "google:does chatgpt use water": {
+      "query": "does chatgpt use water",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "does chatgpt use water",
+        "does chatgpt use watermarks",
+        "does chatgpt use watermarks in text",
+        "does chatgpt use water to function",
+        "does chatgpt use water to generate answers",
+        "does chatgpt use water to cool down",
+        "does chatgpt use water to run",
+        "does chatgpt use water how much",
+        "does chatgpt use watermarks on images",
+        "does chatgpt use water to answer questions"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=does+chatgpt+use+water"
+    },
+    "youtube:does chatgpt use water": {
+      "query": "does chatgpt use water",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "does chatgpt use water",
+        "is chatgpt using water",
+        "does chatgpt actually use water"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=does+chatgpt+use+water&ds=yt"
+    },
+    "google:ai data center water usage": {
+      "query": "ai data center water usage",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "ai data center water usage",
+        "ai data center water usage compared to other industries",
+        "ai data center water usage per day",
+        "ai data center water usage vs golf course",
+        "ai data center water usage compared to golf courses",
+        "ai data center water usage in india",
+        "ai data center water usage and pollution",
+        "ai data center water usage per year",
+        "ai data center water usage uk",
+        "ai data center water usage in hindi"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=ai+data+center+water+usage"
+    },
+    "youtube:ai data center water usage": {
+      "query": "ai data center water usage",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "ai data center water usage",
+        "ai data center water usage tamil",
+        "ai data center water usage hindi",
+        "ai data center water usage video",
+        "ai data center water usage india",
+        "ai data center water usage malayalam",
+        "ai data center water usage explained",
+        "ai data center water usage georgia",
+        "ai data center water usage kannada",
+        "ai data center water usage usa"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=ai+data+center+water+usage&ds=yt"
+    },
+    "google:perplexity vs google": {
+      "query": "perplexity vs google",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "perplexity vs google",
+        "perplexity vs google ai",
+        "perplexity vs google search",
+        "perplexity vs google ai mode",
+        "perplexity vs google gemini",
+        "perplexity vs google search ai mode",
+        "perplexity vs google ai search",
+        "perplexity vs google assistant",
+        "perplexity vs google ai overview",
+        "perplexity vs google vs chatgpt"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=perplexity+vs+google"
+    },
+    "youtube:perplexity vs google": {
+      "query": "perplexity vs google",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "perplexity vs google search",
+        "perplexity vs google",
+        "perplexity vs google ai mode",
+        "perplexity vs google gemini",
+        "perplexity ai vs google",
+        "perplexity assistant vs google assistant",
+        "perplexity vs",
+        "perplexity vs chatgpt",
+        "perplexity.ai"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=perplexity+vs+google&ds=yt"
+    },
+    "google:perplexity vs google ai mode": {
+      "query": "perplexity vs google ai mode",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "perplexity vs google ai mode",
+        "perplexity vs google ai mode reddit",
+        "perplexity vs google search ai mode",
+        "perplexity pro vs google.ai mode",
+        "perplexity google ai mode",
+        "google ai mode vs perplexity comet",
+        "ai vs machine learning vs deep learning"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=perplexity+vs+google+ai+mode"
+    },
+    "youtube:perplexity vs google ai mode": {
+      "query": "perplexity vs google ai mode",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "perplexity vs google ai mode",
+        "perplexity ai vs chatgpt",
+        "perplexity vs chatgpt"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=perplexity+vs+google+ai+mode&ds=yt"
+    },
+    "google:is perplexity better than google": {
+      "query": "is perplexity better than google",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "is perplexity better than google",
+        "is perplexity better than google search",
+        "is perplexity better than google gemini",
+        "is perplexity better than google ai",
+        "is perplexity better than google assistant",
+        "is perplexity better than google ai mode",
+        "is perplexity ai better than google gemini",
+        "is perplexity ai better than google search",
+        "is perplexity pro better than google",
+        "is perplexity more accurate than google"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=is+perplexity+better+than+google"
+    },
+    "youtube:is perplexity better than google": {
+      "query": "is perplexity better than google",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "what is perplexity ai",
+        "perplexity ai vs chatgpt",
+        "is chatgpt better than google"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=is+perplexity+better+than+google&ds=yt"
+    },
+    "google:google ai mode": {
+      "query": "google ai mode",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "google ai mode",
+        "google ai models",
+        "google ai mode history",
+        "google ai mode search",
+        "google ai mode chat history",
+        "google ai mode vs gemini",
+        "google ai mode iphone",
+        "google ai mode deep search",
+        "google ai mode app",
+        "google ai mode not working"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=google+ai+mode"
+    },
+    "youtube:google ai mode": {
+      "query": "google ai mode",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "google ai mode",
+        "google ai model",
+        "google ai mode ad",
+        "google ai mode search",
+        "google ai mode commercial",
+        "google ai mode vs gemini",
+        "google ai mode not showing",
+        "google ai mode vs chatgpt",
+        "google ai mode search tutorial",
+        "google ai mode not working"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=google+ai+mode&ds=yt"
+    },
+    "google:gemini vs chatgpt": {
+      "query": "gemini vs chatgpt",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "gemini vs chatgpt",
+        "gemini vs chatgpt vs claude",
+        "gemini vs chatgpt vs copilot",
+        "gemini vs chatgpt reddit",
+        "gemini vs chatgpt for image generation",
+        "gemini vs chatgpt vs copilot vs claude",
+        "gemini vs chatgpt vs claude vs grok",
+        "gemini vs chatgpt vs grok",
+        "gemini vs chatgpt for studying",
+        "gemini vs chatgpt which is better"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=gemini+vs+chatgpt"
+    },
+    "youtube:gemini vs chatgpt": {
+      "query": "gemini vs chatgpt",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "gemini vs chatgpt",
+        "gemini vs chatgpt vs claude",
+        "gemini vs chatgpt chess",
+        "gemini vs chatgpt vs grok",
+        "gemini vs chatgpt edit",
+        "gemini vs chatgpt video",
+        "gemini vs chatgpt vs copilot",
+        "gemini vs chatgpt which is better",
+        "gemini vs chatgpt roblox",
+        "gemini vs chatgpt minecraft"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=gemini+vs+chatgpt&ds=yt"
+    },
+    "google:gemini vs chatgpt which is better": {
+      "query": "gemini vs chatgpt which is better",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "gemini vs chatgpt which is better",
+        "gemini vs chatgpt which is better for image generation",
+        "gemini vs chatgpt which is better for studying",
+        "gemini vs chatgpt which is better in hindi",
+        "gemini vs chatgpt which is better for coding",
+        "gemini vs chatgpt which is better for research",
+        "gemini vs chatgpt which is better reddit",
+        "gemini or chatgpt which is better",
+        "gemini or chatgpt which is better for study",
+        "gemini or chatgpt which is better for photo editing"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=gemini+vs+chatgpt+which+is+better"
+    },
+    "youtube:gemini vs chatgpt which is better": {
+      "query": "gemini vs chatgpt which is better",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "gemini vs chatgpt which is better",
+        "gemini vs chatgpt which is better tamil",
+        "gemini or chatgpt which is better",
+        "chatgpt vs gemini which is better for students",
+        "chatgpt vs gemini vs copilot which is better",
+        "gemini vs chatgpt"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=gemini+vs+chatgpt+which+is+better&ds=yt"
+    },
+    "google:is gemini better than chatgpt": {
+      "query": "is gemini better than chatgpt",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "is gemini better than chatgpt",
+        "is gemini better than chatgpt for studying",
+        "is gemini better than chatgpt reddit",
+        "is gemini better than chatgpt for image generation",
+        "is gemini better than chatgpt for the environment",
+        "is gemini better than chatgpt for coding",
+        "is gemini better than chatgpt now",
+        "is gemini better than chatgpt for research",
+        "is gemini better than chatgpt for math",
+        "is gemini better than chatgpt and claude"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=is+gemini+better+than+chatgpt"
+    },
+    "youtube:is gemini better than chatgpt": {
+      "query": "is gemini better than chatgpt",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "is gemini better than chatgpt",
+        "which is better gemini or chatgpt",
+        "is claude better than chatgpt and gemini",
+        "is gemini the most powerful sign",
+        "gemini vs chatgpt",
+        "is gemini the best zodiac sign",
+        "why i hate gemini"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=is+gemini+better+than+chatgpt&ds=yt"
+    },
+    "google:gemini vs chatgpt for studying": {
+      "query": "gemini vs chatgpt for studying",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "gemini vs chatgpt for studying",
+        "gemini vs chatgpt for studying reddit",
+        "gemini vs chatgpt for studying medicine",
+        "gemini or chatgpt for studying reddit",
+        "gemini vs chatgpt for study guides",
+        "gemini vs chatgpt for learning",
+        "gemini vs chatgpt for learning reddit",
+        "gemini vs chatgpt for learning languages",
+        "gemini vs chatgpt for learning coding",
+        "gemini vs chatgpt for learning japanese"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=gemini+vs+chatgpt+for+studying"
+    },
+    "youtube:gemini vs chatgpt for studying": {
+      "query": "gemini vs chatgpt for studying",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "gemini vs chatgpt for studying",
+        "chatgpt vs claude vs gemini for studying",
+        "gemini vs chatgpt"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=gemini+vs+chatgpt+for+studying&ds=yt"
+    },
+    "google:ai notetaker": {
+      "query": "ai notetaker",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "ai notetaker",
+        "ai notetaker app",
+        "ai notetaker device",
+        "ai notetaker free",
+        "ai notetaker for teams",
+        "ai notetaker for phone calls",
+        "ai notetaker reviews",
+        "ai notetaker hardware",
+        "ai notetaker for google meet",
+        "ai notetaker for zoom"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=ai+notetaker"
+    },
+    "youtube:ai notetaker": {
+      "query": "ai notetaker",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "ai note taker",
+        "ai notetaker review",
+        "ai note taker app",
+        "ai notetaker in teams",
+        "ai notetaker zoom",
+        "ai note taker google meet",
+        "ai note taker clickup",
+        "best ai note taker",
+        "raycon ai notetaker",
+        "pocket ai note taker"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=ai+notetaker&ds=yt"
+    },
+    "google:ai note taker privacy": {
+      "query": "ai note taker privacy",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "ai note taker privacy concerns",
+        "ai note taker privacy",
+        "ai note taking privacy",
+        "ai note taker confidentiality",
+        "fireflies ai note taker privacy",
+        "ai meeting note taker privacy",
+        "pocket ai note taker privacy",
+        "fathom ai note taker privacy",
+        "zoom ai note taker privacy",
+        "summary ai note taker privacy"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=ai+note+taker+privacy"
+    },
+    "youtube:ai note taker privacy": {
+      "query": "ai note taker privacy",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "ai note taker",
+        "ai meeting note taker",
+        "ai meeting notes",
+        "best ai meeting note taker",
+        "ai note taker for teams"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=ai+note+taker+privacy&ds=yt"
+    },
+    "google:ai notetaker privacy": {
+      "query": "ai notetaker privacy",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "ai note taker privacy",
+        "ai note taker privacy concerns",
+        "ai note taking privacy",
+        "zoom ai notetaker privacy",
+        "fireflies ai notetaker privacy",
+        "ai meeting note taker privacy",
+        "pocket ai note taker privacy",
+        "fathom ai note taker privacy",
+        "summary ai note taker privacy",
+        "ai privacy issues"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=ai+notetaker+privacy"
+    },
+    "youtube:ai notetaker privacy": {
+      "query": "ai notetaker privacy",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "ai meeting notes",
+        "ai notes",
+        "ai meeting note taker"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=ai+notetaker+privacy&ds=yt"
+    },
+    "google:zoom ai companion privacy": {
+      "query": "zoom ai companion privacy",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "zoom ai companion privacy",
+        "zoom ai companion privacy concerns",
+        "zoom ai companion privacy policy",
+        "zoom ai companion confidentiality",
+        "zoom ai companion data privacy",
+        "zoom ai companion security and privacy whitepaper",
+        "zoom ai companion security and privacy"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=zoom+ai+companion+privacy"
+    },
+    "youtube:zoom ai companion privacy": {
+      "query": "zoom ai companion privacy",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=zoom+ai+companion+privacy&ds=yt"
+    },
+    "google:is otter ai safe": {
+      "query": "is otter ai safe",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "is otter ai safe",
+        "is otter ai safe and secure",
+        "is otter ai safe reddit",
+        "is otter ai safe and free",
+        "is otter ai secure",
+        "is otter ai reliable",
+        "is otter ai secure and private",
+        "is otter ai secure reddit",
+        "is otter ai data safe",
+        "is otter ai transcription secure"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=is+otter+ai+safe"
+    },
+    "youtube:is otter ai safe": {
+      "query": "is otter ai safe",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "otter ai interview",
+        "how does otter.ai work"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=is+otter+ai+safe&ds=yt"
+    },
+    "google:are ai notetakers safe": {
+      "query": "are ai notetakers safe",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "are ai notetakers safe",
+        "are ai notetakers secure",
+        "is fireflies ai notetaker safe",
+        "is fathom ai notetaker safe",
+        "is ai safe",
+        "is ai trustworthy",
+        "are ai apps safe"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=are+ai+notetakers+safe"
+    },
+    "youtube:are ai notetakers safe": {
+      "query": "are ai notetakers safe",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "ai for safety",
+        "are ai detectors accurate",
+        "ai powered malware",
+        "artificial intelligence scams",
+        "ai data privacy"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=are+ai+notetakers+safe&ds=yt"
+    },
+    "google:ai image generator with text": {
+      "query": "ai image generator with text",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "ai image generator with text",
+        "ai image generator with text prompt",
+        "ai image generator with text free",
+        "ai image generator with text prompt free",
+        "ai image generator with text free online",
+        "ai image generator with text overlay",
+        "ai image generator with text input",
+        "ai photo generator with text",
+        "ai image creator with text",
+        "ai picture generator with text"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=ai+image+generator+with+text"
+    },
+    "youtube:ai image generator with text": {
+      "query": "ai image generator with text",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "ai image generator with text",
+        "best ai image generator with text",
+        "ai image generator text copy",
+        "ai image generator prompt text",
+        "ai photo generator text"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=ai+image+generator+with+text&ds=yt"
+    },
+    "google:ai image generator text": {
+      "query": "ai image generator text",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "ai image generator text to image",
+        "ai image generator text to image free",
+        "ai image generator text prompt",
+        "ai image generator text copy",
+        "ai image generator text ideas",
+        "ai image generator text to image free no sign up",
+        "ai image generator text copy and paste",
+        "ai image generator text examples",
+        "ai image generator text copy and paste free",
+        "ai image generator text to video free"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=ai+image+generator+text"
+    },
+    "youtube:ai image generator text": {
+      "query": "ai image generator text",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "ai image generator text copy",
+        "ai image generator text",
+        "ai photo generator text",
+        "ai image generator prompt text",
+        "best ai image generator with text",
+        "ai text to image generator pro",
+        "ai text to image generator pro tutorial",
+        "ai text to image generator pro v1.1.6",
+        "ai text to image generator project",
+        "ai text to image generator pro 2025 free download"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=ai+image+generator+text&ds=yt"
+    },
+    "google:why do ai images spell words wrong": {
+      "query": "why do ai images spell words wrong",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "why do ai images spell words wrong",
+        "does illustrator have spell check",
+        "why do i keep spelling words wrong",
+        "why do i keep spelling things wrong"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=why+do+ai+images+spell+words+wrong"
+    },
+    "youtube:why do ai images spell words wrong": {
+      "query": "why do ai images spell words wrong",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=why+do+ai+images+spell+words+wrong&ds=yt"
+    },
+    "google:why can't ai spell in images": {
+      "query": "why can't ai spell in images",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "why can t ai spell in images",
+        "why can t ai spell in pictures",
+        "why can t ai spell correctly in images",
+        "can ai imagine",
+        "when ai becomes aware",
+        "when ai goes wrong",
+        "when ai becomes self aware"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=why+can%27t+ai+spell+in+images"
+    },
+    "youtube:why can't ai spell in images": {
+      "query": "why can't ai spell in images",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=why+can%27t+ai+spell+in+images&ds=yt"
+    },
+    "google:can ai images spell": {
+      "query": "can ai images spell",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "why do ai images spell words wrong",
+        "can ai imagine",
+        "can ai become self aware reddit"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=can+ai+images+spell"
+    },
+    "youtube:can ai images spell": {
+      "query": "can ai images spell",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "can ai draw",
+        "can you copyright ai art"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=can+ai+images+spell&ds=yt"
+    },
+    "google:ai image text": {
+      "query": "ai image text",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "ai image text editor",
+        "ai image text enhancer",
+        "ai image text remover",
+        "ai image text",
+        "ai image text editor free",
+        "ai image text editor online",
+        "ai image text changer",
+        "ai image text editor online free",
+        "ai image text generator",
+        "ai image text edit"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=ai+image+text"
+    },
+    "youtube:ai image text": {
+      "query": "ai image text",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "ai image text",
+        "ai image text editor",
+        "ai text & image to 3d generator pro",
+        "ai text image generator",
+        "ai text image generator free",
+        "ai text & image to 3d generator pro v3.0.2",
+        "ai photo text",
+        "ai photo text copy",
+        "ai photo text editor",
+        "ai photo text editing"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=ai+image+text&ds=yt"
+    },
+    "google:is ai art stealing from artists": {
+      "query": "is ai art stealing from artists",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "is ai art stealing from artists",
+        "does ai art steal from artists",
+        "ai art stealing from artists reddit",
+        "is ai art really art",
+        "where to buy art from artists"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=is+ai+art+stealing+from+artists"
+    },
+    "youtube:is ai art stealing from artists": {
+      "query": "is ai art stealing from artists",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=is+ai+art+stealing+from+artists&ds=yt"
+    },
+    "google:is ai art stealing": {
+      "query": "is ai art stealing",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "is ai art stealing from artists",
+        "is ai stealing art jobs",
+        "is ai art theft",
+        "is tracing ai art stealing",
+        "is ai art really stealing",
+        "does ai art steal",
+        "does ai steal art styles",
+        "does ai steal art reddit",
+        "does ai steal art from instagram",
+        "is all ai art stolen"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=is+ai+art+stealing"
+    },
+    "youtube:is ai art stealing": {
+      "query": "is ai art stealing",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=is+ai+art+stealing&ds=yt"
+    },
+    "google:is ai art theft": {
+      "query": "is ai art theft",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "is ai art theft",
+        "is ai art theft the moral foundations of copyright law in the context of ai image generation",
+        "is ai art theft reddit",
+        "is ai art stealing from artists",
+        "is ai art considered theft",
+        "is using ai art theft",
+        "does ai art steal from artists",
+        "does ai art steal",
+        "is ai stealing art jobs",
+        "is tracing ai art stealing"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=is+ai+art+theft"
+    },
+    "youtube:is ai art theft": {
+      "query": "is ai art theft",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "is ai art theft",
+        "ai art is not theft"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=is+ai+art+theft&ds=yt"
+    },
+    "google:ai art lawsuit": {
+      "query": "ai art lawsuit",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "ai art lawsuit",
+        "ai art lawsuit update",
+        "ai art lawsuit 2025",
+        "ai art lawsuit copyright",
+        "ai art lawsuit 2026",
+        "ai art sued",
+        "disney ai art lawsuit",
+        "ai art plagiarism lawsuit",
+        "ai art class action lawsuit",
+        "ghibli ai art lawsuit"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=ai+art+lawsuit"
+    },
+    "youtube:ai art lawsuit": {
+      "query": "ai art lawsuit",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "ai art lawsuit"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=ai+art+lawsuit&ds=yt"
+    },
+    "google:ai art copyright": {
+      "query": "ai art copyright",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "ai art copyright",
+        "ai art copyright law",
+        "ai art copyright issues",
+        "ai art copyright usage",
+        "ai art copyright reddit",
+        "ai art copyright protection",
+        "ai art copyright uk",
+        "ai art copyright concerns",
+        "ai art copyright australia",
+        "ai art copyright free"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=ai+art+copyright"
+    },
+    "youtube:ai art copyright": {
+      "query": "ai art copyright",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "ai art copyright",
+        "can you copyright ai art"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=ai+art+copyright&ds=yt"
+    },
+    "google:how does ai art work": {
+      "query": "how does ai art work",
+      "source": "google",
+      "http_status": 200,
+      "suggestions": [
+        "how does ai art work",
+        "how does ai art work in simple terms",
+        "how does ai artists work",
+        "how do ai artists work",
+        "how does ai art generator work",
+        "how does ai assisted art work",
+        "what is ai art work",
+        "how does ai art training work",
+        "how does ai art actually work",
+        "how does ai art even work"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=how+does+ai+art+work"
+    },
+    "youtube:how does ai art work": {
+      "query": "how does ai art work",
+      "source": "youtube",
+      "http_status": 200,
+      "suggestions": [
+        "how does ai artwork work",
+        "how does openart ai work"
+      ],
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&q=how+does+ai+art+work&ds=yt"
+    }
+  },
+  "errors": []
+}

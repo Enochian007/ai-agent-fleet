@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ad Manager</title>
+<style>
+:root { --ink: #1b1f24; --muted: #5b6470; --line: #d9dee4; --bg: #f7f8fa; --card: #ffffff; --accent: #2457c5; --warn: #9a5b00; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); background: var(--bg); }
+.top { display: flex; align-items: center; gap: 10px; padding: 14px 20px; background: var(--card); border-bottom: 1px solid var(--line); }
+.top svg { fill: var(--accent); }
+.top h1 { font-size: 18px; margin: 0; }
+.mode { margin-left: auto; color: var(--muted); font-size: 13px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 4px; padding: 8px 20px; background: var(--card); border-bottom: 1px solid var(--line); }
+.tabs button { border: 1px solid var(--line); background: var(--bg); padding: 6px 12px; border-radius: 6px; cursor: pointer; font: inherit; }
+.tabs button[aria-selected="true"] { background: var(--accent); color: #fff; border-color: var(--accent); }
+main { padding: 20px; max-width: 1000px; }
+section.page { display: none; }
+section.page.active { display: block; }
+.card { display: grid; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; margin: 10px 0; }
+.card h3 { margin: 0 0 6px; font-size: 15px; }
+.meta { color: var(--muted); font-size: 13px; }
+.src { color: var(--muted); font-size: 12px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.blocked { color: var(--warn); }
+.note { background: #fff8e6; border: 1px solid #f0d9a0; border-radius: 8px; padding: 10px 14px; }
+pre { white-space: pre-wrap; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px; font-size: 13px; }
+button.copy { margin-left: 8px; font-size: 12px; padding: 2px 8px; border: 1px solid var(--line); border-radius: 4px; background: var(--bg); cursor: pointer; }
+textarea { min-height: 60px; font: inherit; margin-top: 6px; }
+.foot { display: flex; gap: 12px; align-items: center; padding: 14px 20px; color: var(--muted); font-size: 13px; }
+.import input { display: none; }
+.import, #export { border: 1px solid var(--line); background: var(--card); padding: 4px 10px; border-radius: 6px; cursor: pointer; font: inherit; }
+
+</style>
+</head>
+<body>
+<header class="top">
+  <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="12" width="4" height="9" rx="1"/><rect x="10" y="7" width="4" height="14" rx="1"/><rect x="17" y="3" width="4" height="18" rx="1"/></svg>
+  <h1>Ad Manager</h1>
+  <span class="mode">mode: advise, nothing is created in any account</span>
+</header>
+<nav class="tabs" id="tabs"></nav>
+<main id="pages">
+<section class="page" data-tab="Plan" id="page-plan">
+<h2>Plan</h2>
+<p class="meta">Board cards and the plan folder. Before the first standup the cards come from the inbox, each queued for that standup to fold into the board.</p>
+<div id="plan-cards"></div>
+<h3>Plan folder</h3>
+<div id="plan-files"></div>
+</section>
+
+<section class="page" data-tab="Live and cost" id="page-live">
+<h2>Live and cost</h2>
+<p class="note" id="live-empty">The first account read has not run yet, so there is no spend, delivery or result figure to show. Nothing here is broken: no ad account is reachable on this computer yet.</p>
+<div id="live-body"></div>
+</section>
+
+<section class="page" data-tab="Waiting on you" id="page-waiting">
+<h2>Waiting on you</h2>
+<p class="meta">Only your hand closes these. Your notes stay in this browser and move with Export and Import.</p>
+<div class="card"><h3>One question from intake</h3><p>What is the home page of the business these ads will advertise?</p></div>
+<div id="waiting-body"></div>
+</section>
+
+<section class="page" data-tab="Changes" id="page-changes">
+<h2>Changes</h2>
+<p class="meta">The weekly change list lands here on Fridays, ranked, one line per change, each with its evidence row.</p>
+<div id="changes-body"></div>
+</section>
+
+<section class="page" data-tab="Build sheets" id="page-build">
+<h2>Build sheets</h2>
+<p class="meta">Every campaign, negatives file, conversion spec, audience and upload packet is a file you paste from. None of it exists in any account until you make it.</p>
+<div id="build-body"></div>
+</section>
+
+<section class="page" data-tab="Doctrine" id="page-doctrine">
+<h2>Doctrine</h2>
+<p class="meta">The rules the creative studio produces against. Every rule starts as not tested.</p>
+<div id="doctrine-body"></div>
+</section>
+
+</main>
+<footer class="foot">
+  <span id="built"></span>
+  <button type="button" id="export">Export notes</button>
+  <label class="import">Import notes <input type="file" id="import" accept="application/json"></label>
+</footer>
+<script>
+const DASH_DATA = {"built_on":"2026-10-23","board":null,"inbox":{"path":"board/inbox.jsonl","cards":[{"title":"Confirm the primary conversion event fires","type":"verify","done_kind":"local-artifact","phase":"account","owner":"ads-account-read","depends_on":[],"needs":["plan/measurement.md"],"due":null,"not_before":null,"definition_of_done":"A run record naming the event and the screen it was read on","artifact":"runlog.jsonl","status":"blocked","blocker":"no primary conversion event named yet (no business site found) and no ad account reachable: no ads connection on this harness and no signed in ad account session in its browser, nothing entered","done":false,"done_on":null,"next":false,"worked":[],"notes":[],"url":null,"field_spec":{},"proposed_by":"ads-account-intake","proposed_on":"2026-10-22"},{"title":"Read the account at all four levels for the first time","type":"verify","done_kind":"local-artifact","phase":"account","owner":"ads-account-read","depends_on":[],"needs":["plan/account-map.md"],"due":null,"not_before":null,"definition_of_done":"metrics/daily.jsonl holds rows at account, campaign, ad set, and creative level","artifact":"metrics/daily.jsonl","status":"blocked","blocker":"no ad account reachable: no ads connection on this harness and no signed in ad account session in its browser, nothing entered","done":false,"done_on":null,"next":false,"worked":[],"notes":["includes the one structural read intake could not do: account list, object tree, conversion list, read screens, guardrail values"],"url":null,"field_spec":{},"proposed_by":"ads-account-intake","proposed_on":"2026-10-22"},{"title":"Produce the first creative set","type":"upload","done_kind":"local-artifact","phase":"creative","owner":"ads-creative-studio","depends_on":[],"needs":["plan/positioning.md","creative/doctrine.md"],"due":null,"not_before":null,"definition_of_done":"A dated folder under creative/set-* holds a set.md with every slot filled","artifact":"creative/set-*/set.md","status":"blocked","blocker":"no angle in plan/positioning.md#Angles and no offer in plan/offer.md, because no business site was found","done":false,"done_on":null,"next":false,"worked":[],"notes":[],"url":null,"field_spec":{},"proposed_by":"ads-account-intake","proposed_on":"2026-10-22"},{"title":"Confirm the link convention appears on the landing page","type":"verify","done_kind":"local-artifact","phase":"account","owner":"ads-account-read","depends_on":[],"needs":["plan/measurement.md"],"due":null,"not_before":null,"definition_of_done":"A run record naming the observed link and the convention it was checked against","artifact":"runlog.jsonl","status":"blocked","blocker":"no landing URL and no link convention recorded","done":false,"done_on":null,"next":false,"worked":[],"notes":[],"url":null,"field_spec":{},"proposed_by":"ads-account-intake","proposed_on":"2026-10-22"},{"title":"Move any claim from ## Sources read into ## Member claims","type":"research","done_kind":"member-action","phase":"plan","owner":"member","depends_on":[],"needs":[],"due":null,"not_before":null,"definition_of_done":"plan/proof-inventory.md#Member claims holds at least one line, or the member decides it stays empty","artifact":"plan/proof-inventory.md","status":"todo","blocker":"","done":false,"done_on":null,"next":false,"worked":[],"notes":["no claim shaped string was found on any page read at intake"],"url":null,"field_spec":{},"proposed_by":"ads-account-intake","proposed_on":"2026-10-22"},{"title":"Set the monthly ceiling and the daily cap","type":"research","done_kind":"member-action","phase":"plan","owner":"member","depends_on":[],"needs":[],"due":null,"not_before":null,"definition_of_done":"plan/offer.md carries both figures","artifact":"plan/offer.md","status":"todo","blocker":"","done":false,"done_on":null,"next":false,"worked":[],"notes":["both read unresolved, which no build sheet or release row treats as an authorised figure"],"url":null,"field_spec":{},"proposed_by":"ads-account-intake","proposed_on":"2026-10-22"}],"bad":0},"metrics":{"path":"metrics/daily.jsonl","present":false,"rows":0,"bad":0,"dates":[]},"changes":{"path":"changes/ledger.jsonl","present":false,"rows":0},"change_lists":[],"build_sheets":[],"creative_sets":[],"creative_ledger":{"path":"creative/ledger.jsonl","rows":0},"runlog":{"path":"runlog.jsonl","rows":0,"last":[]},"plan":{"offer":{"path":"plan/offer.md","present":true,"sections":{"What is sold":"unresolved. Member context, 2026-10-23: the work is the Pegasus OS and Quantum AI demos, including the Imperial-Theurgic Engine Evolution app. No paid offer, price or buy path for any of them is published yet. No business site, product page, or buy page was found. The only public surfaces read were the GitHub account Enochian007 (repositories AIM-20, antigravity-sdk-python and sl4a are forks of other projects; QuantumApp and AXIS are empty) and its public gists, which are CodePen demo pages (Pegasus OS, AEON PEGASUS, an I Ching oracle) with no price, offer, or buy path. Read on 2026-10-22.","Price and billing shape":"unresolved (no pricing or checkout page found)","Buy URL":"unresolved (no buy path found)","Landing URL":"unresolved (no landing page found; the default would be the buy page's parent, and there is no buy page)","Countries sold into":"n/a (no country list)","Currency":"unresolved (no checkout and no ad account read)","Monthly ceiling":"unresolved","Daily cap":"unresolved","Campaign allocations":"none","Account timezone":"unresolved (no ad account read; this is read off the account, never assumed from the machine)","Working days and hours":"Monday to Friday, three cards a day. Assumption, recorded at intake on 2026-10-22. Working hours are not set, so no push is sent outside the hours the member names here.","Values this sheet could not resolve":"What is sold, price and billing shape, buy URL, landing URL, currency, account timezone, monthly ceiling, daily cap. The first six need the business home page. The last two are the member's money and are only ever typed by the member."}},"measurement":{"path":"plan/measurement.md","present":true,"sections":{"Primary conversion event":"unresolved. No landing page or buy URL was found, so there was no page source to read a tag from and no buy path shape to infer from, and no account conversion list was read. Clicks, sessions, page views and form views are never substituted for a conversion event. Measured on: unresolved.","Conversion source":"unresolved (no site and no account read)","Signal states":"browser events received: n/a (no site found and no account read)\nserver events received: n/a (no site found and no account read)\npurchase received: n/a (no site found and no account read)\ndeduplication verified: n/a (no site found and no account read)\nattribution available: n/a (no site found and no account read)","Read window":"One reporting day. Assumption, 2026-10-22: the ad platform is not known, so no published reporting delay could be read.","Link convention":"n/a (no convention recorded). No landing page URL carrying tracking parameters was found. A convention is never invented.","What is not measured":"Everything below reads n/a on a change list until a site and an ad account exist and are reachable:\n- spend, delivery, results and cost per result at every level, because no account is reachable\n- whether the primary conversion event fires, because no event is named\n- revenue, refunds and lifetime value, because no checkout or billing source is wired\n- landing page behaviour after the click, because no analytics source is connected\n- creative performance by angle, because no creative has run"}},"positioning":{"path":"plan/positioning.md","present":true,"sections":{"One liner":"unresolved (no business site found)","Long version":"unresolved as an offer. Member context, given in the install session on 2026-10-23: Dan's work is the Pegasus OS and Quantum AI demos, including an app called Imperial-Theurgic Engine Evolution, and there is still no live site URL. The public demo pages read at intake match that: a browser based desktop titled Pegasus OS Quantum, Advanced AI Desktop, with a Quantum AI panel, a Theurgic Code Engine panel and an assistant chat; and AEONPEGASUS OS Cloud Builder, a page for assembling operating system components with AI model helpers. None of these names a buyer, a price, a buy path or a call to action, so there is still no offer to advertise and no angle is written from them.","Objection map":"n/a (no offer identified, and plan/proof-inventory.md holds no member claims to answer with)","Angles":"none yet. Angles are written only from the member's own published pages, and no business page was found. The market scan was not run because there is no category to scan. Once the home page is known, the scan runs these queries: what buyers call the category; the closest alternatives and the line each leads with; the objections buyers raise in reviews and forums; the angles competitors run.","Sources read":"Each line: what was read, the URL, the date. No claim shaped string was found on any of them.\n- GitHub profile, no name, company, site, or bio set. https://github.com/Enochian007 read 2026-10-22\n- Repository QuantumApp, empty, no description or homepage. https://github.com/Enochian007/QuantumApp read 2026-10-22\n- Repository AXIS, empty, no description or homepage. https://github.com/Enochian007/AXIS read 2026-10-22\n- Repositories AIM-20, antigravity-sdk-python, sl4a, all forks of other projects, so their descriptions are not the owner's claims. https://github.com/Enochian007?tab=repositories read 2026-10-22\n- Public gists, five CodePen exports: AEON PEGASUS plus Hermes, POS, two Untitled, I Ching oracle. https://gist.github.com/Enochian007 read 2026-10-22\n- Pegasus OS Quantum, Advanced AI Desktop, demo page text read. It shows simulated system readouts (an agent count, qubits, processing power, stability). Those are display values in a demo, not claims, so none is staged here. https://gist.github.com/Enochian007/4e4209e18a4c422b4ecf20814d590abb read 2026-10-23\n- AEONPEGASUS OS Cloud Builder, demo page text read, no claim shaped string. https://gist.github.com/Enochian007/a08e4fa111fb9a7de79ce15ec41c4be8 read 2026-10-23\n- Search for Imperial-Theurgic Engine Evolution found no public page for it, 2026-10-23\n- CodePen profile, no readable content without a browser. https://codepen.io/Enochian007 read 2026-10-22"}},"account-map":{"path":"plan/account-map.md","present":true,"sections":{"Accounts":"none read. No ad account is connected to this harness and its browser holds no signed in ad account session, so the one structural read at intake did not happen (recorded as blocked, nothing opened, nothing entered, 2026-10-22). Which ad platforms the business uses is unresolved.","Platform identity":"n/a (no connected route)\nscheduled_connection_verified_on: unverified (no connected route)","Read screens":"unresolved. ads-account-read learns these on its first morning with a reachable account: account overview, campaign list, creative list, conversion list, and the billing or spend view.","Objects not ours":"","Screens never opened":""}},"guardrails":{"path":"plan/guardrails.md","present":true,"sections":{"Networks and placements":"n/a (control not found). Account not read, 2026-10-22, no ads connection and no signed in session.","Expansion settings":"n/a (control not found). Account not read, 2026-10-22, no ads connection and no signed in session.","Audience application":"n/a (control not found). Account not read, 2026-10-22, no ads connection and no signed in session.","Locations":"n/a (control not found). Account not read, 2026-10-22. There is also no country list in plan/offer.md to compare against.","Automatic recommendations":"n/a (control not found). Account not read, 2026-10-22. Standing rule: never accept and never dismiss a recommendation.","Change list settings":""}},"voice":{"path":"plan/voice.md","present":true,"sections":{"Samples":"n/a (no business site found). The only public surfaces found for the owner handle Enochian007 are GitHub repositories and CodePen demo pages, none of which carries marketing copy written about an offer. Read on 2026-10-22: https://github.com/Enochian007 and https://api.github.com/users/Enochian007/gists\nUntil samples exist, write plain, concrete, second person sentences. Name the thing, say what it does, and stop.","Banned words":"- revolutionary\n- unlock\n- unlocks\n- unlocking\n- supercharge\n- supercharges\n- supercharging\n- game-changing\n- game changing\n- game-changer\n- game changer\n- seamless\n- seamlessly\n- effortless\n- effortlessly\n- frictionless\n- robust\n- powerful\n- elevate\n- elevates\n- elevating\n- transform\n- transforms\n- transforming\n- transformative\n- cutting-edge\n- cutting edge\n- best-in-class\n- world-class\n- skyrocket\n- turbocharge\n- revolutionize\n- revolutionise\n- leverage\n- leveraging\n- delve\n- harnessing","Banned openers":"- Most people\n- Most founders\n- Most operators\n- Most companies\n- Most teams\n- Most of us\n- Everyone is\n- Everyone's\n- In today's\n- In a world\n- Let's face it\n- Picture this\n- Imagine a world\n- It's no secret\n- We've all been\n- Here's the thing\n- The truth is","Banned closers":"- That shift feels less\n- The real shift is this\n- The real shift is\n- And that changes everything\n- The bottom line is this\n- At the end of the day\n- That's the whole game","Hashtag policy":"none","Dash policy":"No dashes of any kind, em or en, anywhere, including inside a code comment. Use a period, a comma, or split the sentence."}},"proof-inventory":{"path":"plan/proof-inventory.md","present":true,"sections":{"Member claims":"Written only by the member. Every line is something they can defend in public.","Agent sourced":"Append only. Written by ads-change-list and ads-creative-retro.\nA line with no ledger path is invalid and copy-check rejects the file."}}},"doctrine":{"path":"creative/doctrine.md","text":"# Creative doctrine\n\nRewritten monthly from measured evidence. Every rule carries the evidence it\ncame from. A rule with no evidence path is not a rule.\n\nCreated 2026-10-22 from plan/positioning.md#Angles. Nothing here has been\nmeasured yet. plan/positioning.md#Angles holds no angle yet, because no\nbusiness page was found at intake, so this doctrine holds no rule yet and no\nrule id has been issued. The first rule created takes the id A1.\n\n## Angles currently earning\nnone yet (no angle in plan/positioning.md#Angles, 2026-10-22)\n\n## Angles retired\n## Formats\n## Hooks\n## Offer framing\n## Fatigue curve\n## Rules with too little evidence\nEvery rule in this file, until the first monthly retrospective has a month of\nmeasured rows to score them against.\n"},"brief":{"path":"brief-latest.md","text":null}};
+// Dashboard script. No network call of any kind. Every figure shown is read
+// from DASH_DATA, which the build filled from the ledgers, and carries its path.
+(function () {
+  var D = DASH_DATA;
+  var KEY = "ad-manager-dashboard";
+  var store = {};
+  try { store = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { store = {}; }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
+
+  function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+  function src(p) { return el("div", "src", "source: " + p); }
+  function copyBtn(value) {
+    var b = el("button", "copy", "Copy");
+    b.type = "button";
+    b.addEventListener("click", function () {
+      var done = function () { b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy"; }, 1200); };
+      if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(value).then(done, done); }
+      else { var t = document.createElement("textarea"); t.value = value; document.body.appendChild(t); t.select(); try { document.execCommand("copy"); } catch (e) {} document.body.removeChild(t); done(); }
+    });
+    return b;
+  }
+
+  // Tabs
+  var pages = Array.prototype.slice.call(document.querySelectorAll("section.page"));
+  var nav = document.getElementById("tabs");
+  function show(id) {
+    pages.forEach(function (p) { p.classList.toggle("active", p.id === id); });
+    Array.prototype.forEach.call(nav.children, function (b) { b.setAttribute("aria-selected", b.dataset.id === id ? "true" : "false"); });
+    store.tab = id; save();
+  }
+  pages.forEach(function (p) {
+    var b = el("button", null, p.dataset.tab); b.type = "button"; b.dataset.id = p.id;
+    b.addEventListener("click", function () { show(p.id); }); nav.appendChild(b);
+  });
+  show(store.tab && document.getElementById(store.tab) ? store.tab : pages[0].id);
+
+  function cardBox(c, queued) {
+    var box = el("div", "card");
+    var h = el("h3", null, c.title); h.appendChild(copyBtn(c.title)); box.appendChild(h);
+    box.appendChild(el("div", "meta", "type " + c.type + ", owner " + c.owner + ", done kind " + c.done_kind + ", status " + c.status + (queued ? ", queued for the first standup" : "")));
+    if (c.blocker) box.appendChild(el("div", "meta blocked", "blocked: " + c.blocker));
+    if (c.definition_of_done) box.appendChild(el("div", "meta", "done when: " + c.definition_of_done));
+    return box;
+  }
+
+  // Plan
+  var cards = D.board ? D.board.cards : D.inbox.cards;
+  var cardSrc = D.board ? D.board.path : D.inbox.path;
+  var pc = document.getElementById("plan-cards");
+  pc.appendChild(src(cardSrc + " (" + cards.length + " cards)"));
+  cards.forEach(function (c) { pc.appendChild(cardBox(c, !D.board)); });
+  var pf = document.getElementById("plan-files");
+  Object.keys(D.plan).forEach(function (name) {
+    var f = D.plan[name]; var box = el("div", "card");
+    box.appendChild(el("h3", null, "plan/" + name + ".md"));
+    if (!f.present) { box.appendChild(el("div", "meta", "not written yet")); pf.appendChild(box); return; }
+    Object.keys(f.sections).forEach(function (s) {
+      var v = f.sections[s] || "(empty)";
+      var row = el("div", null); row.appendChild(el("strong", null, s + ": "));
+      row.appendChild(el("span", null, v.length > 300 ? v.slice(0, 300) + " ..." : v));
+      if (f.sections[s]) row.appendChild(copyBtn(f.sections[s]));
+      box.appendChild(row);
+    });
+    box.appendChild(src(f.path)); pf.appendChild(box);
+  });
+
+  // Live and cost
+  var lb = document.getElementById("live-body");
+  if (D.metrics.rows > 0) {
+    document.getElementById("live-empty").style.display = "none";
+    lb.appendChild(el("p", null, D.metrics.rows + " metrics rows, latest reporting date " + (D.metrics.dates[0] || "n/a")));
+  }
+  lb.appendChild(src(D.metrics.path + (D.metrics.present ? " (" + D.metrics.rows + " rows)" : " (not written yet)")));
+  var rl = el("div", "card"); rl.appendChild(el("h3", null, "Latest run records"));
+  if (D.runlog.last.length === 0) rl.appendChild(el("div", "meta", "no run record yet"));
+  D.runlog.last.forEach(function (r) { rl.appendChild(el("div", null, r.routine + ", " + r.period + ", " + r.status)); });
+  rl.appendChild(src(D.runlog.path + " (" + D.runlog.rows + " records)")); lb.appendChild(rl);
+
+  // Waiting on you
+  var wb = document.getElementById("waiting-body");
+  store.notes = store.notes || {};
+  cards.filter(function (c) { return c.done_kind === "member-action" && !c.done; }).forEach(function (c) {
+    var box = cardBox(c, !D.board);
+    var ta = el("textarea"); ta.placeholder = "Your note"; ta.value = store.notes[c.title] || "";
+    ta.addEventListener("input", function () { store.notes[c.title] = ta.value; save(); });
+    box.appendChild(ta); wb.appendChild(box);
+  });
+  wb.appendChild(src(cardSrc));
+
+  // Changes
+  var cb = document.getElementById("changes-body");
+  if (D.change_lists.length === 0) cb.appendChild(el("p", "meta", "No change list yet. The first one is written on a Friday once the metrics ledger holds a week of rows."));
+  D.change_lists.forEach(function (p) { var r = el("div", "card", p); r.appendChild(copyBtn(p)); cb.appendChild(r); });
+  cb.appendChild(src(D.changes.path + (D.changes.present ? " (" + D.changes.rows + " rows)" : " (not written yet)")));
+
+  // Build sheets
+  var bb = document.getElementById("build-body");
+  if (D.build_sheets.length === 0) bb.appendChild(el("p", "meta", "No build sheet yet."));
+  D.build_sheets.forEach(function (p) { var r = el("div", "card", p); r.appendChild(copyBtn(p)); bb.appendChild(r); });
+  bb.appendChild(src("build/ (" + D.build_sheets.length + " files)"));
+
+  // Doctrine
+  var db = document.getElementById("doctrine-body");
+  db.appendChild(el("pre", null, D.doctrine.text || "not written yet"));
+  db.appendChild(src(D.doctrine.path));
+
+  // Footer
+  document.getElementById("built").textContent = "built " + D.built_on + " from the kit ledgers";
+  document.getElementById("export").addEventListener("click", function () {
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(store, null, 2)], { type: "application/json" }));
+    a.download = "ad-manager-dashboard-notes.json"; a.click();
+  });
+  document.getElementById("import").addEventListener("change", function (ev) {
+    var f = ev.target.files[0]; if (!f) return;
+    var r = new FileReader();
+    r.onload = function () { try { store = JSON.parse(r.result); save(); location.reload(); } catch (e) {} };
+    r.readAsText(f);
+  });
+})();
+
+</script>
+</body>
+</html>

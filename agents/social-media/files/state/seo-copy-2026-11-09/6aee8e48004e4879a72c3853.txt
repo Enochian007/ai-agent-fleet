@@ -1,0 +1,18 @@
+Why does ChatGPT give different answers to the same question? A chatbot picks each next word from likely options, and many apps add a little randomness on purpose.
+
+A setting called temperature often controls it (higher is more varied), but consumer apps don't always expose it. For exact facts, check a trusted source.
+
+Ask an AI the exact same question twice and you can get two different answers. It's not broken.
+
+A chatbot picks each next word from a list of likely options, and many apps add a little randomness on purpose. So the same prompt can take a slightly different path each time. 
+
+1) that randomness is often controlled by a setting called temperature. Higher means more varied, lower means more predictable.
+2) getting a fresh answer each time is great for brainstorming, but risky when you need one exact fact.
+3) if two answers to the same question disagree, treat that as a warning sign and check a trusted source. Asking it to explain its reasoning can also help you spot the weaker answer.
+
+Variety is a feature for ideas, not for facts.
+
+Sources:
+• OpenAI API reference, temperature parameter: https://platform.openai.com/docs/api-reference/chat/create
+
+#Shorts #AI #ChatGPT #Tech #AIMyths

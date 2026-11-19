@@ -1,0 +1,19 @@
+Are bigger AI models always better? Not quite: a well-trained smaller model can beat an older, bigger one on many tasks.
+
+Smaller models can be faster, cheaper and sometimes run privately on your own device, but the largest models still tend to do best on hard reasoning.
+
+Bigger AI models are always better, right? Not quite.
+
+Models are often described by their number of parameters, the internal settings they learn during training. Bigger numbers grab headlines, but they're only part of the story. 
+
+1) a well trained smaller model can beat an older, bigger one on many tasks, thanks to better data and better training methods.
+2) smaller models can be faster, cheaper to run, and sometimes small enough to run privately on your own laptop or phone. That can also mean your data never has to leave your device.
+3) the largest models still tend to do best on hard reasoning, so the right choice depends on the job you need done.
+
+Pick the model for the task, not for the size of the number.
+
+Sources:
+• Hoffmann et al., Training Compute-Optimal Large Language Models (Chinchilla, 2022): https://arxiv.org/abs/2203.15556
+• Microsoft Phi small language models: https://azure.microsoft.com/en-us/products/phi
+
+#Shorts #AI #LLM #SmallLanguageModels #Tech

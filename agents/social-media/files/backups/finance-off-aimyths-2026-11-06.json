@@ -1,0 +1,1811 @@
+{
+ "taken_at_brisbane": "2026-11-06 ~10:40 AEST",
+ "purpose": "pre-delete finance off AI-Myths YT+TikTok",
+ "dan": "Change finance to you first channel",
+ "youtube_aimyths_ids": [
+  "6aed0a71dbada656bedae82d",
+  "6aed0a91dbada656bedb282f",
+  "6aed0a9707f945cca927e03c",
+  "6aed0ab17b7e47e8f4f265ed",
+  "6aed0aba07f945cca927fcea",
+  "6aed0ac1c1e74b84e5b05a10",
+  "6aed0ac8dbada656bedb4120",
+  "6aed0adaf3498efda7561bf0",
+  "6aed0ae107f945cca9281043",
+  "6aed0ae9c1e74b84e5b06c3f",
+  "6aed0afa07f945cca9281bae",
+  "6aed0b01f3498efda7563670",
+  "6aed0b097b7e47e8f4f28f3e",
+  "6aed0b1b86fe9b83795a1b2c",
+  "6aed0b22c1e74b84e5b07eef",
+  "6aed0b29f3498efda7564657",
+  "6aed0b3ac1e74b84e5b0896e",
+  "6aed0b41c1e74b84e5b08ade",
+  "6aed0b4886fe9b83795a373c",
+  "6aecf11ccf99e575e90d196d"
+ ],
+ "tiktok_aimyths_ids": [
+  "6aed0a737b7e47e8f4f21b3e",
+  "6aed0a9286fe9b837959cc74",
+  "6aed0a9986fe9b837959d3a0",
+  "6aed0aa1f3498efda75604e6",
+  "6aed0abbdbada656bedb3d72",
+  "6aed0ac3f3498efda75614af",
+  "6aed0ac97b7e47e8f4f26f93",
+  "6aed0adc86fe9b837959fe04",
+  "6aed0ae4dbada656bedb4ea5",
+  "6aed0aebdbada656bedb548a",
+  "6aed0afcc1e74b84e5b074d7",
+  "6aed0b0386fe9b83795a10b8",
+  "6aed0b0b07f945cca9282150",
+  "6aed0b1ddbada656bedb6e87",
+  "6aed0b24c1e74b84e5b07f57",
+  "6aed0b2cf3498efda756482c",
+  "6aed0b3bdbada656bedb7b81",
+  "6aed0b4307f945cca92839f5",
+  "6aed0b4ac1e74b84e5b09211",
+  "6aecf11d5a4f8c0d3fa644ac"
+ ],
+ "posts": [
+  {
+   "id": "6aed0a71dbada656bedae82d",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "A Roth IRA isn't an investment. It's the account holding one.\n\nIn the US, eligible savers put in money they've already paid tax on. Qualified retirement withdrawals can then be tax free. But opening the account alone doesn't invest anything.\n\nSave this, compare two providers tonight, and check the rules before contributing. Automate only an amount you can afford. Tap follow for money tips that actually move the number.\n\nEducational only, not personalised financial, tax or legal advice. Figures are illustrations, not forecasts. US account and tax examples are not Australian account rules. Check current eligibility, fees and conditions.\n\n#Shorts #personalfinance #moneytips #investing #financialliteracy",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:00:01.474Z",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/roth-ira-first-time-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/Sa4mLyMDCEiVGTKGkgzgrXb7Y7k4vzk9SeABoCiEl6M?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Froth-ira-first-time-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Roth IRA for the first time",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0a91dbada656bedb282f",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Two people owe ten grand. Their repayment order changes the cost.\n\nImagine three debts: two thousand, three thousand and five thousand dollars, each with a different interest rate. Both people have the same monthly budget and make every minimum payment.\n\nSave this, list each balance and interest rate tonight, and choose your order. Keep the total payment steady as debts disappear. Tap follow for money tips that actually move the number.\n\nEducational only, not personalised financial, tax or legal advice. Figures are illustrations, not forecasts. US account and tax examples are not Australian account rules. Check current eligibility, fees and conditions.\n\n#Shorts #personalfinance #moneytips #investing #financialliteracy",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:00:33.406Z",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/debt-snowball-vs-avalanche-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/E4bXqcxdTOiAy-7rwW4tS3a0iOcFuhgiVVpZs4kTqqE?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fdebt-snowball-vs-avalanche-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48467,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Debt snowball vs avalanche on the same $10k",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0a9707f945cca927e03c",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "You don't need to guess next month's market to start investing.\n\nDollar-cost averaging means investing the same amount regularly. With one hundred dollars a month, you buy through expensive months and cheaper months instead of waiting for the perfect entry point.\n\nSave this, check your fees and budget tonight, then set an affordable monthly amount. Keep emergency money out of shares. Tap follow for money tips that actually move the number.\n\nEducational only, not personalised financial, tax or legal advice. Figures are illustrations, not forecasts. US account and tax examples are not Australian account rules. Check current eligibility, fees and conditions.\n\n#Shorts #personalfinance #moneytips #investing #financialliteracy",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:00:39.742Z",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/dollar-cost-averaging-100-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/j9RhMsIV85tQ6GNaBhMK__cL_M5cj_OUsThNORB8laQ?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fdollar-cost-averaging-100-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48467,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Dollar-cost averaging with $100/month",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0ab17b7e47e8f4f265ed",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Your pay rise looks great. Your bank deposit looks less exciting.\n\nThe gap between gross pay and take-home isn't one mystery fee. In a US payslip, it can include tax withholding, payroll taxes, retirement contributions, insurance and other deductions. Each does something different.\n\nSave this, label every deduction on your next payslip tonight, and query anything unfamiliar with payroll. Check the match before changing retirement contributions. Tap follow for money tips that actually move the number.\n\nEducational only, not personalised financial, tax or legal advice. Figures are illustrations, not forecasts. US account and tax examples are not Australian account rules. Check current eligibility, fees and conditions.\n\n#Shorts #personalfinance #moneytips #investing #financialliteracy",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:01:05.015Z",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/paycheck-deductions-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/cUV_Tto9glKV6bA2685WWJvuQGeUV0PnKjt6KM6o2zk?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fpaycheck-deductions-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "What your paycheck deductions actually buy",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0aba07f945cca927fcea",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Your emergency fund isn't a magic number. It's a runway.\n\nWork from essential monthly spending, not your salary. Add housing, food, utilities, insurance and minimum debt payments. If those essentials cost two thousand a month, three months means six thousand.\n\nSave this, total one month of essentials tonight, and choose a realistic target. Automate a small transfer and build from there. Tap follow for money tips that actually move the number.\n\nEducational only, not personalised financial, tax or legal advice. Figures are illustrations, not forecasts. US account and tax examples are not Australian account rules. Check current eligibility, fees and conditions.\n\n#Shorts #personalfinance #moneytips #investing #financialliteracy",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:01:14.008Z",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/emergency-fund-3-vs-6-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/P3Ie4hxMKOF-7_NWM4nV0J4w_Aer0xlYCCUcrH27gk0?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Femergency-fund-3-vs-6-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Emergency fund: 3 months vs 6 months",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0ac1c1e74b84e5b05a10",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Five favourite companies aren't automatically a diversified investment portfolio.\n\nPicture two portfolios starting with the same money. One buys a broad-market index fund; the other picks five companies. Over ten years, either can win. We can't know the replay in advance.\n\nSave this, check your top holdings tonight, and look for overlapping companies and sectors. Diversification reduces concentration, not every risk. Tap follow for money tips that actually move the number.\n\nEducational only, not personalised financial, tax or legal advice. Figures are illustrations, not forecasts. US account and tax examples are not Australian account rules. Check current eligibility, fees and conditions.\n\n#Shorts #personalfinance #moneytips #investing #financialliteracy",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:01:21.212Z",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/index-vs-five-stocks-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/jK6o6u_zxn1iUJyF6z-0qyDHK6xStDGJBLo9--dU3uc?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Findex-vs-five-stocks-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Index fund vs picking 5 stocks",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0ac8dbada656bedb4120",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "On a credit card, APR and interest rate usually aren't two separate charges.\n\nAPR means annual percentage rate. For many US credit cards, the stated purchase APR is the annual interest rate. Unlike some loans, it generally doesn't bundle every account or transaction fee.\n\nSave this, check your purchase APR and grace period tonight, and read the fees separately. Aim to clear the statement balance when possible. Tap follow for money tips that actually move the number.\n\nEducational only, not personalised financial, tax or legal advice. Figures are illustrations, not forecasts. US account and tax examples are not Australian account rules. Check current eligibility, fees and conditions.\n\n#Shorts #personalfinance #moneytips #investing #financialliteracy",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:01:28.562Z",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/apr-vs-interest-rate-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/Zh_Vkq9NmL70TXLhjbqdze6ZHnB0IFKDRSwmvAm0PTw?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fapr-vs-interest-rate-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "APR vs interest rate on a credit card",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0adaf3498efda7561bf0",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Your employer may add retirement money, but only if you contribute.\n\nIn the US, some workplace four-oh-one-kay plans offer a match. It's part of your benefits, not a guaranteed feature of every job. The formula and eligibility rules live in your plan documents.\n\nSave this, find your full-match contribution percentage tonight, and check vesting before making changes. Balance retirement saving with essential bills. Tap follow for money tips that actually move the number.\n\nEducational only, not personalised financial, tax or legal advice. Figures are illustrations, not forecasts. US account and tax examples are not Australian account rules. Check current eligibility, fees and conditions.\n\n#Shorts #personalfinance #moneytips #investing #financialliteracy",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:01:46.461Z",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/401k-match-free-money-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/fEFUhMnLtYl8ahmHTrSQEcvkLFyXhU0B_ETnoSaMahE?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2F401k-match-free-money-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "401(k) match: the money people leave behind",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0ae107f945cca9281043",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Your savings balance can stay flat while your buying power quietly shrinks.\n\nImagine ten thousand dollars sitting in cash that earns no interest. The number on the screen doesn't move. But if prices rise, that same balance buys fewer groceries, less fuel and fewer services.\n\nSave this, check your savings rate tonight, and separate emergency cash from long-term goals. Compare fees and account conditions too. Tap follow for money tips that actually move the number.\n\nEducational only, not personalised financial, tax or legal advice. Figures are illustrations, not forecasts. US account and tax examples are not Australian account rules. Check current eligibility, fees and conditions.\n\n#Shorts #personalfinance #moneytips #investing #financialliteracy",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:01:53.936Z",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/inflation-shrinks-savings-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/0mGHwlE-5J73ldgD05FQa_2SsBQP_6DMYvRGKGCZGoE?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Finflation-shrinks-savings-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "How inflation quietly shrinks savings",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0ae9c1e74b84e5b06c3f",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Selling an investment can create a tax bill, even if you reinvest immediately.\n\nIn a US taxable account, a capital gain is generally sale proceeds minus your adjusted cost basis. The whole sale amount isn't automatically taxable profit. Fees and adjustments can change that basis.\n\nSave this, find your purchase date and cost basis tonight, and estimate the tax before spending the proceeds. Get help for complex trades. Tap follow for money tips that actually move the number.\n\nEducational only, not personalised financial, tax or legal advice. Figures are illustrations, not forecasts. US account and tax examples are not Australian account rules. Check current eligibility, fees and conditions.\n\n#Shorts #personalfinance #moneytips #investing #financialliteracy",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:02:01.314Z",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/capital-gains-first-sale-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/xlPeJ5szhHS4dmlEcVNfkIyuS1Y0damXKmVeot8AZdw?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fcapital-gains-first-sale-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Capital gains basics for a first sale",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0afa07f945cca9281bae",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "A great freelance month isn't permission to spend like every month will match it.\n\nGig income changes, but rent and groceries keep arriving. Building your lifestyle around your best month can leave a cash gap in the next one. Start with what you need, not what you hope to earn.\n\nSave this, total your essential bills tonight, and choose a conservative monthly spending floor. Route your next strong payment into the buffer. Tap follow for money tips that actually move the number.\n\nEducational only, not personalised financial, tax or legal advice. Figures are illustrations, not forecasts. US account and tax examples are not Australian account rules. Check current eligibility, fees and conditions.\n\n#Shorts #personalfinance #moneytips #investing #financialliteracy",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:02:18.387Z",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/budget-irregular-income-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/wGskbW-P5o6o5M6HMVis5-fPxC_nwAhHWrmosqT7cm0?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fbudget-irregular-income-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Budgeting on irregular income",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0b01f3498efda7563670",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Your salary isn't your net worth. Here's the number that shows your financial position.\n\nNet worth means what you own minus what you owe, measured on the same day. It's a snapshot, not your value as a person. A high income can still sit beside a negative net worth.\n\nSave this, list your assets and debts tonight, and set a regular review date. Focus on the direction, not someone else's screenshot. Tap follow for money tips that actually move the number.\n\nEducational only, not personalised financial, tax or legal advice. Figures are illustrations, not forecasts. US account and tax examples are not Australian account rules. Check current eligibility, fees and conditions.\n\n#Shorts #personalfinance #moneytips #investing #financialliteracy",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:02:25.977Z",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/net-worth-60s-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/SkedRhQxdSB6P0he6fot1nnlKcbXrP5t7gF09UxlZNY?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fnet-worth-60s-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Net worth in 60 seconds",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0b097b7e47e8f4f28f3e",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Paying the minimum can keep your card current while keeping you in debt for years.\n\nYour monthly payment first has to contend with interest and any fees. Only the rest reduces the balance. If you keep spending on the card, the progress can disappear before your next statement.\n\nSave this, read the minimum-payment warning on your statement tonight, and choose an affordable extra amount. Automate without risking an overdraft. Tap follow for money tips that actually move the number.\n\nEducational only, not personalised financial, tax or legal advice. Figures are illustrations, not forecasts. US account and tax examples are not Australian account rules. Check current eligibility, fees and conditions.\n\n#Shorts #personalfinance #moneytips #investing #financialliteracy",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:02:33.698Z",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/minimum-payment-trap-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/wZB92XTYT_dxUomVc6wSAXGGi6EZfb3nqeiMcoSWXkA?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fminimum-payment-trap-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Why minimum payments keep you stuck",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0b1b86fe9b83795a1b2c",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "You can invest in property without buying a whole house or chasing tenants yourself.\n\nA real estate investment trust, or REIT, can own income-producing properties or property-related assets. Buying shares gives you exposure to that business. It doesn't hand you direct ownership of a particular apartment.\n\nSave this, read a REIT fund's fees, holdings and debt exposure tonight before buying. Match it to your wider portfolio and timeframe. Tap follow for money tips that actually move the number.\n\nEducational only, not personalised financial, tax or legal advice. Figures are illustrations, not forecasts. US account and tax examples are not Australian account rules. Check current eligibility, fees and conditions.\n\n#Shorts #personalfinance #moneytips #investing #financialliteracy",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:02:51.382Z",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/reits-explained-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/ya-4M9oY_Gjv1J5fetsewY5wloJMNkveSw92EJdPLzM?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Freits-explained-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48500,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "REITs explained without buying a house",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0b22c1e74b84e5b07eef",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Five thousand dollars can earn very different interest depending on where you park it.\n\nA checking account handles spending and bills. A high-yield savings account aims to pay more interest on money you don't need every day. Neither name guarantees a good deal; read the actual terms.\n\nSave this, check your actual savings yield tonight, and compare insured accounts with no unwanted fees. Move only cash you won't need immediately. Tap follow for money tips that actually move the number.\n\nEducational only, not personalised financial, tax or legal advice. Figures are illustrations, not forecasts. US account and tax examples are not Australian account rules. Check current eligibility, fees and conditions.\n\n#Shorts #personalfinance #moneytips #investing #financialliteracy",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:02:58.263Z",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/hysa-vs-checking-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/E7Z-f7EO5_IH41402tT5ducr1QgkpBgRRGaKtwFPK_E?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fhysa-vs-checking-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "High-yield savings vs checking",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0b29f3498efda7564657",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Risk tolerance isn't whether you call yourself a bold investor. It's what you can live with.\n\nYour willingness to accept losses and your financial capacity to absorb them aren't the same thing. A long timeframe can help, but money needed for next year's rent can't wait for a market recovery.\n\nSave this, calculate a twenty-percent drop on your portfolio tonight, and write how you'd respond. Adjust the plan before a real scare. Tap follow for money tips that actually move the number.\n\nEducational only, not personalised financial, tax or legal advice. Figures are illustrations, not forecasts. US account and tax examples are not Australian account rules. Check current eligibility, fees and conditions.\n\n#Shorts #personalfinance #moneytips #investing #financialliteracy",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:03:05.685Z",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/ri<ask the user for …>.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/Tz_Dw7Wu7tqWtLy2Eh9mA5dsAtXU5ZhZTsPlo-KqHBE?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fri<ask the user for …>.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Risk tolerance as a dial",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0b3ac1e74b84e5b0896e",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Refinancing a student loan can cut interest, but the cheapest-looking offer can still cost you.\n\nIn the US, refinancing replaces existing loans with a new private loan. A lower monthly payment might simply stretch repayment over more years. Compare the rate, term and total cost, not just the payment.\n\nSave this, list your current rate, remaining term and benefits tonight before requesting offers. Don't trade away protections without understanding their value. Tap follow for money tips that actually move the number.\n\nEducational only, not personalised financial, tax or legal advice. Figures are illustrations, not forecasts. US account and tax examples are not Australian account rules. Check current eligibility, fees and conditions.\n\n#Shorts #personalfinance #moneytips #investing #financialliteracy",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:03:22.841Z",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/student-loan-refinance-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/WLGeS5X9zwVKOPheLe8WJYt2nqwUTGhP57dUI6KoojQ?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fstudent-loan-refinance-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48500,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Student loan: refinance vs stay",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0b41c1e74b84e5b08ade",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "The best investing account order starts with what the money needs to do.\n\nIn the US, workplace retirement plans, Roth IRAs, health savings accounts and taxable accounts have different benefits and restrictions. Tax savings help, but they don't pay an urgent bill if your money is locked away.\n\nSave this, list your employer match, account eligibility and goals tonight. Use that to build your order, not someone else's screenshot. Tap follow for money tips that actually move the number.\n\nEducational only, not personalised financial, tax or legal advice. Figures are illustrations, not forecasts. US account and tax examples are not Australian account rules. Check current eligibility, fees and conditions.\n\n#Shorts #personalfinance #moneytips #investing #financialliteracy",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:03:29.537Z",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/account-funding-order-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/rbAkDlVAbWrTcFMfm1apJ1BR8KGyUDnCVAXw10zGmH0?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Faccount-funding-order-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48500,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Taxable vs tax-advantaged account order",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0b4886fe9b83795a373c",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Your credit report isn't just a score. Read the details that feed it.\n\nUS credit reports contain account details, identifying information, enquiries and other records. Layouts vary. Use these three passes to review accounts: payment history, balances, and account ages. They're not the report's only sections.\n\nSave this, review one report through the official authorised source tonight, and document any errors before disputing them. Keep sensitive details private. Tap follow for money tips that actually move the number.\n\nEducational only, not personalised financial, tax or legal advice. Figures are illustrations, not forecasts. US account and tax examples are not Australian account rules. Check current eligibility, fees and conditions.\n\n#Shorts #personalfinance #moneytips #investing #financialliteracy",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:03:36.392Z",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/credit-report-3-sections-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/C3qXER0TB52v0A7xXvJAkvMlbv9rBiBed1SN-vPmnzc?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fcredit-report-3-sections-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48500,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "How to read a credit report in 3 passes",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aecf11ccf99e575e90d196d",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Your credit score can drop even when you never miss a payment.\n\nUtilisation is the silent score-mover. Keep it under ~30% (closer to 10% is cleaner), pay before your statement date, and don’t assume $0 on every card is always best.\n\nSave this and check your statement date tonight.\n\n#personalfinance #creditscore #moneytips",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T21:11:56.043Z",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://ai-myths-media.vercel.app/credit-utilisation-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/8C-Cs_phlDCmYCx1tx_f-cuYqvOufyWI7EbnyDHNtyw?url=https%3A%2F%2Fai-myths-media.vercel.app%2Fcredit-utilisation-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48256,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "How credit utilisation actually moves your score",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0a737b7e47e8f4f21b3e",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "A Roth IRA isn't an investment. It's the account holding one. Save this, compare two providers tonight, and check the rules before contributing. Automate only an amount you can afford. Tap follow for money tips that actually move the number.\n\nEducational only. Illustrative figures; US rules where noted.\n\n#personalfinance #moneytips #investing #financialliteracy #learnontiktok",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:00:03.847Z",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/roth-ira-first-time-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/Sa4mLyMDCEiVGTKGkgzgrXb7Y7k4vzk9SeABoCiEl6M?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Froth-ira-first-time-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Roth IRA for the first time",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0a9286fe9b837959cc74",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Two people owe ten grand. Their repayment order changes the cost. Save this, list each balance and interest rate tonight, and choose your order. Keep the total payment steady as debts disappear. Tap follow for money tips that actually move the number.\n\nEducational only. Illustrative figures; US rules where noted.\n\n#personalfinance #moneytips #investing #financialliteracy #learnontiktok",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:00:34.569Z",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/debt-snowball-vs-avalanche-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/E4bXqcxdTOiAy-7rwW4tS3a0iOcFuhgiVVpZs4kTqqE?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fdebt-snowball-vs-avalanche-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48467,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Debt snowball vs avalanche on the same $10k",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0a9986fe9b837959d3a0",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "You don't need to guess next month's market to start investing. Save this, check your fees and budget tonight, then set an affordable monthly amount. Keep emergency money out of shares. Tap follow for money tips that actually move the number.\n\nEducational only. Illustrative figures; US rules where noted.\n\n#personalfinance #moneytips #investing #financialliteracy #learnontiktok",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:00:41.684Z",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/dollar-cost-averaging-100-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/j9RhMsIV85tQ6GNaBhMK__cL_M5cj_OUsThNORB8laQ?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fdollar-cost-averaging-100-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48467,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Dollar-cost averaging with $100/month",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0aa1f3498efda75604e6",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Your pay rise looks great. Your bank deposit looks less exciting. Save this, label every deduction on your next payslip tonight, and query anything unfamiliar with payroll. Check the match before changing retirement contributions. Tap follow for money tips that actually move the number.\n\nEducational only. Illustrative figures; US rules where noted.\n\n#personalfinance #moneytips #investing #financialliteracy #learnontiktok",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:00:49.073Z",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/paycheck-deductions-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/cUV_Tto9glKV6bA2685WWJvuQGeUV0PnKjt6KM6o2zk?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fpaycheck-deductions-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "What your paycheck deductions actually buy",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0abbdbada656bedb3d72",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Your emergency fund isn't a magic number. It's a runway. Save this, total one month of essentials tonight, and choose a realistic target. Automate a small transfer and build from there. Tap follow for money tips that actually move the number.\n\nEducational only. Illustrative figures; US rules where noted.\n\n#personalfinance #moneytips #investing #financialliteracy #learnontiktok",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:01:15.794Z",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/emergency-fund-3-vs-6-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/P3Ie4hxMKOF-7_NWM4nV0J4w_Aer0xlYCCUcrH27gk0?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Femergency-fund-3-vs-6-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Emergency fund: 3 months vs 6 months",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0ac3f3498efda75614af",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Five favourite companies aren't automatically a diversified investment portfolio. Save this, check your top holdings tonight, and look for overlapping companies and sectors. Diversification reduces concentration, not every risk. Tap follow for money tips that actually move the number.\n\nEducational only. Illustrative figures; US rules where noted.\n\n#personalfinance #moneytips #investing #financialliteracy #learnontiktok",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:01:23.004Z",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/index-vs-five-stocks-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/jK6o6u_zxn1iUJyF6z-0qyDHK6xStDGJBLo9--dU3uc?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Findex-vs-five-stocks-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Index fund vs picking 5 stocks",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0ac97b7e47e8f4f26f93",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "On a credit card, APR and interest rate usually aren't two separate charges. Save this, check your purchase APR and grace period tonight, and read the fees separately. Aim to clear the statement balance when possible. Tap follow for money tips that actually move the number.\n\nEducational only. Illustrative figures; US rules where noted.\n\n#personalfinance #moneytips #investing #financialliteracy #learnontiktok",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:01:29.813Z",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/apr-vs-interest-rate-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/Zh_Vkq9NmL70TXLhjbqdze6ZHnB0IFKDRSwmvAm0PTw?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fapr-vs-interest-rate-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "APR vs interest rate on a credit card",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0adc86fe9b837959fe04",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Your employer may add retirement money, but only if you contribute. Save this, find your full-match contribution percentage tonight, and check vesting before making changes. Balance retirement saving with essential bills. Tap follow for money tips that actually move the number.\n\nEducational only. Illustrative figures; US rules where noted.\n\n#personalfinance #moneytips #investing #financialliteracy #learnontiktok",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:01:48.505Z",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/401k-match-free-money-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/fEFUhMnLtYl8ahmHTrSQEcvkLFyXhU0B_ETnoSaMahE?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2F401k-match-free-money-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "401(k) match: the money people leave behind",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0ae4dbada656bedb4ea5",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Your savings balance can stay flat while your buying power quietly shrinks. Save this, check your savings rate tonight, and separate emergency cash from long-term goals. Compare fees and account conditions too. Tap follow for money tips that actually move the number.\n\nEducational only. Illustrative figures; US rules where noted.\n\n#personalfinance #moneytips #investing #financialliteracy #learnontiktok",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:01:56.576Z",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/inflation-shrinks-savings-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/0mGHwlE-5J73ldgD05FQa_2SsBQP_6DMYvRGKGCZGoE?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Finflation-shrinks-savings-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "How inflation quietly shrinks savings",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0aebdbada656bedb548a",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Selling an investment can create a tax bill, even if you reinvest immediately. Save this, find your purchase date and cost basis tonight, and estimate the tax before spending the proceeds. Get help for complex trades. Tap follow for money tips that actually move the number.\n\nEducational only. Illustrative figures; US rules where noted.\n\n#personalfinance #moneytips #investing #financialliteracy #learnontiktok",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:02:03.335Z",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/capital-gains-first-sale-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/xlPeJ5szhHS4dmlEcVNfkIyuS1Y0damXKmVeot8AZdw?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fcapital-gains-first-sale-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Capital gains basics for a first sale",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0afcc1e74b84e5b074d7",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "A great freelance month isn't permission to spend like every month will match it. Save this, total your essential bills tonight, and choose a conservative monthly spending floor. Route your next strong payment into the buffer. Tap follow for money tips that actually move the number.\n\nEducational only. Illustrative figures; US rules where noted.\n\n#personalfinance #moneytips #investing #financialliteracy #learnontiktok",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:02:20.316Z",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/budget-irregular-income-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/wGskbW-P5o6o5M6HMVis5-fPxC_nwAhHWrmosqT7cm0?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fbudget-irregular-income-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Budgeting on irregular income",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0b0386fe9b83795a10b8",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Your salary isn't your net worth. Here's the number that shows your financial position. Save this, list your assets and debts tonight, and set a regular review date. Focus on the direction, not someone else's screenshot. Tap follow for money tips that actually move the number.\n\nEducational only. Illustrative figures; US rules where noted.\n\n#personalfinance #moneytips #investing #financialliteracy #learnontiktok",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:02:27.943Z",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/net-worth-60s-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/SkedRhQxdSB6P0he6fot1nnlKcbXrP5t7gF09UxlZNY?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fnet-worth-60s-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Net worth in 60 seconds",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0b0b07f945cca9282150",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Paying the minimum can keep your card current while keeping you in debt for years. Save this, read the minimum-payment warning on your statement tonight, and choose an affordable extra amount. Automate without risking an overdraft. Tap follow for money tips that actually move the number.\n\nEducational only. Illustrative figures; US rules where noted.\n\n#personalfinance #moneytips #investing #financialliteracy #learnontiktok",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:02:35.272Z",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/minimum-payment-trap-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/wZB92XTYT_dxUomVc6wSAXGGi6EZfb3nqeiMcoSWXkA?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fminimum-payment-trap-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Why minimum payments keep you stuck",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0b1ddbada656bedb6e87",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "You can invest in property without buying a whole house or chasing tenants yourself. Save this, read a REIT fund's fees, holdings and debt exposure tonight before buying. Match it to your wider portfolio and timeframe. Tap follow for money tips that actually move the number.\n\nEducational only. Illustrative figures; US rules where noted.\n\n#personalfinance #moneytips #investing #financialliteracy #learnontiktok",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:02:53.104Z",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/reits-explained-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/ya-4M9oY_Gjv1J5fetsewY5wloJMNkveSw92EJdPLzM?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Freits-explained-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48500,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "REITs explained without buying a house",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0b24c1e74b84e5b07f57",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Five thousand dollars can earn very different interest depending on where you park it. Save this, check your actual savings yield tonight, and compare insured accounts with no unwanted fees. Move only cash you won't need immediately. Tap follow for money tips that actually move the number.\n\nEducational only. Illustrative figures; US rules where noted.\n\n#personalfinance #moneytips #investing #financialliteracy #learnontiktok",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:03:00.489Z",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/hysa-vs-checking-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/E7Z-f7EO5_IH41402tT5ducr1QgkpBgRRGaKtwFPK_E?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fhysa-vs-checking-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "High-yield savings vs checking",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0b2cf3498efda756482c",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Risk tolerance isn't whether you call yourself a bold investor. It's what you can live with. Save this, calculate a twenty-percent drop on your portfolio tonight, and write how you'd respond. Adjust the plan before a real scare. Tap follow for money tips that actually move the number.\n\nEducational only. Illustrative figures; US rules where noted.\n\n#personalfinance #moneytips #investing #financialliteracy #learnontiktok",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:03:08.129Z",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/ri<ask the user for …>.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/Tz_Dw7Wu7tqWtLy2Eh9mA5dsAtXU5ZhZTsPlo-KqHBE?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fri<ask the user for …>.mp4&offset=1000",
+     "video": {
+      "durationMs": 48469,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Risk tolerance as a dial",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0b3bdbada656bedb7b81",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Refinancing a student loan can cut interest, but the cheapest-looking offer can still cost you. Save this, list your current rate, remaining term and benefits tonight before requesting offers. Don't trade away protections without understanding their value. Tap follow for money tips that actually move the number.\n\nEducational only. Illustrative figures; US rules where noted.\n\n#personalfinance #moneytips #investing #financialliteracy #learnontiktok",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:03:23.896Z",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/student-loan-refinance-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/WLGeS5X9zwVKOPheLe8WJYt2nqwUTGhP57dUI6KoojQ?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fstudent-loan-refinance-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48500,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Student loan: refinance vs stay",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0b4307f945cca92839f5",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "The best investing account order starts with what the money needs to do. Save this, list your employer match, account eligibility and goals tonight. Use that to build your order, not someone else's screenshot. Tap follow for money tips that actually move the number.\n\nEducational only. Illustrative figures; US rules where noted.\n\n#personalfinance #moneytips #investing #financialliteracy #learnontiktok",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:03:31.137Z",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/account-funding-order-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/rbAkDlVAbWrTcFMfm1apJ1BR8KGyUDnCVAXw10zGmH0?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Faccount-funding-order-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48500,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Taxable vs tax-advantaged account order",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aed0b4ac1e74b84e5b09211",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Your credit report isn't just a score. Read the details that feed it. Save this, review one report through the official authorised source tonight, and document any errors before disputing them. Keep sensitive details private. Tap follow for money tips that actually move the number.\n\nEducational only. Illustrative figures; US rules where noted.\n\n#personalfinance #moneytips #investing #financialliteracy #learnontiktok",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T23:03:38.675Z",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/finance/credit-report-3-sections-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/C3qXER0TB52v0A7xXvJAkvMlbv9rBiBed1SN-vPmnzc?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Ffinance%2Fcredit-report-3-sections-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48500,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "How to read a credit report in 3 passes",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  },
+  {
+   "id": "6aecf11d5a4f8c0d3fa644ac",
+   "status": "draft",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "via": "buffer",
+   "text": "Your credit score can drop even when you never miss a payment.\n\nUtilisation is the silent score-mover. Keep it under ~30% (closer to 10% is cleaner), pay before your statement date, and don’t assume $0 on every card is always best.\n\nSave this and check your statement date tonight.\n\n#personalfinance #creditscore #moneytips",
+   "dueAt": null,
+   "sentAt": null,
+   "createdAt": "2026-11-05T21:11:57.093Z",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "shareMode": "addToQueue",
+   "tags": [],
+   "error": null,
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://ai-myths-media.vercel.app/credit-utilisation-short.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/8C-Cs_phlDCmYCx1tx_f-cuYqvOufyWI7EbnyDHNtyw?url=https%3A%2F%2Fai-myths-media.vercel.app%2Fcredit-utilisation-short.mp4&offset=1000",
+     "video": {
+      "durationMs": 48256,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "How credit utilisation actually moves your score",
+      "thumbnailOffset": 1000
+     }
+    }
+   ]
+  }
+ ]
+}

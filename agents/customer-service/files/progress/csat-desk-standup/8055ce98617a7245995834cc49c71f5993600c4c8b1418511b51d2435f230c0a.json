@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "routine": "csat-desk-standup",
+  "period": "2026-11-06",
+  "observed_at": "2026-11-06T07:59:46+10:00",
+  "work_id": "daily-desk-standup",
+  "expected": true,
+  "delivery": "advanced",
+  "business": "unmeasured",
+  "summary": "Reconciled an empty desk after today's sweep, cleared the superseded churn coverage blocker, refreshed the board and brief, and kept the one request to Dan to name or rule out the support mailbox.",
+  "artifacts": [
+    "brief-latest.md",
+    "csat-latest.md",
+    "desk/desk.json",
+    "desk/DESK-BOARD.md"
+  ],
+  "blockers": [],
+  "next_action": "Dan names the support mailbox in strategy/channels.md or writes none; standup reconciles ticks next weekday",
+  "next_check": "2026-11-09",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "a3ec2a24da39983685769bd1444d06e7158fca36ac17c35fa761bc1c38f4b1b1"
+    },
+    {
+      "path": "csat-latest.md",
+      "sha256": "00463cc191a28621939871f69e0ed238d4d22876f7adda291e5112b2fbe6ee5a"
+    },
+    {
+      "path": "desk/desk.json",
+      "sha256": "fb746cac1e9f27a85719071801ad27611aae067f82203d2c5e13cb03a44eda95"
+    },
+    {
+      "path": "desk/DESK-BOARD.md",
+      "sha256": "3a73305f33a759cc80c3ae64b02780cb3b4ab28dad366c6801e5af4cfca439df"
+    }
+  ]
+}

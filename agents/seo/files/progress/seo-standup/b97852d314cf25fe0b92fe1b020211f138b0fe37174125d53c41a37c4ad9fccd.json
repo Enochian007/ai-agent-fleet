@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "routine": "seo-standup",
+  "period": "2026-11-13",
+  "observed_at": "2026-11-13T07:43:00+10:00",
+  "work_id": "morning-brief-2026-11-13",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Board reconciled, no card changes; brief records that no routine left a run record for 2026-11-11 or 2026-11-12 and that the index sweep idles because properties.md declares no sitemap although two are live",
+  "artifacts": [
+    "brief-latest.md",
+    "board/board.json",
+    "board/WORK-BOARD.md",
+    "seo-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "member answers C-012 buyer questions and says whether the sitemap declaration should be corrected before the next monthly pass",
+  "next_check": "next weekday standup",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "c8e6eae40f043af6352a4815b4d8877565dacd9f2ec28bfe515a9cfbf558fac7"
+    },
+    {
+      "path": "board/board.json",
+      "sha256": "881548ebfdb5d3367f029c9436d006ab902a66735a40c33b20988ef2a917a6e4"
+    },
+    {
+      "path": "board/WORK-BOARD.md",
+      "sha256": "3a5348bf9eb80a06a7f6d2a80b31a88efcd328304337bfab452cef1a0eea7388"
+    },
+    {
+      "path": "seo-latest.md",
+      "sha256": "656c93c271e53027662cc731da6796f542724db863712bbf0443247b7b2cd274"
+    }
+  ]
+}

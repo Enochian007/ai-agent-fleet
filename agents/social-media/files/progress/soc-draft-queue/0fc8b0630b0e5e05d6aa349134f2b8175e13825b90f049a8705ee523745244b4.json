@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "routine": "soc-draft-queue",
+  "period": "2026-11-13",
+  "observed_at": "2026-11-13T09:17:00+10:00",
+  "work_id": "draft-queue-daily",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "Friday run: no calendar slots on Saturday 2026-11-14 or Sunday 2026-11-15, so no drafts were due and none were written. Next DEV slot is S-016 on Monday 2026-11-16, drafted Friday-next-weekday rule does not apply; Monday's run drafts S-017 for Tuesday.",
+  "artifacts": [],
+  "blockers": [],
+  "next_action": "soc-draft-queue drafts tomorrow's slots next weekday run",
+  "next_check": "2026-11-16",
+  "verified_artifacts": []
+}

@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "routine": "web-standup",
+  "period": "2026-11-16",
+  "observed_at": "2026-11-16T07:52:00+10:00",
+  "work_id": "morning-brief",
+  "expected": true,
+  "delivery": "completed",
+  "business": "worse",
+  "summary": "Reconciled runlog lines 31 to 34; six sites 402 DEPLOYMENT_DISABLED surfaced to Dan in the brief; board and inbox unchanged, no drafted changes; brief, dated brief and digest rewritten.",
+  "result_evidence": "health/health-latest.md",
+  "artifacts": [
+    "health/health-latest.md",
+    "brief-latest.md",
+    "board/board.json",
+    "web-latest.md",
+    "briefs/brief-2026-11-16.md"
+  ],
+  "blockers": [],
+  "next_action": "Dan checks Vercel billing or plan",
+  "next_check": "2026-11-17",
+  "verified_artifacts": [
+    {
+      "path": "health/health-latest.md",
+      "sha256": "30b83eb7e45a2e06d6cc0bafbb83da1e113fc062d4977855ffa8921846096dab"
+    },
+    {
+      "path": "brief-latest.md",
+      "sha256": "e3b55f044d0b3442f0ac52cdf41c204cd707de4563b2ffe65a51701c27c2e70f"
+    },
+    {
+      "path": "board/board.json",
+      "sha256": "ac094badf256895f79969c36d795d0aae9efddafc331490ea2f38d0192db9f39"
+    },
+    {
+      "path": "web-latest.md",
+      "sha256": "5a8416a490c3755129d8aef04aac0e31eb1d746a7333d8e80d19adba4082b250"
+    },
+    {
+      "path": "briefs/brief-2026-11-16.md",
+      "sha256": "e3b55f044d0b3442f0ac52cdf41c204cd707de4563b2ffe65a51701c27c2e70f"
+    }
+  ]
+}

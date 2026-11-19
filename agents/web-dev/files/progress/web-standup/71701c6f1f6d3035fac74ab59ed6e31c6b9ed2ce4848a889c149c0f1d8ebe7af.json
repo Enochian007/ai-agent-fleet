@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "routine": "web-standup",
+  "period": "2026-11-05",
+  "observed_at": "2026-11-05T07:50:00+10:00",
+  "work_id": "morning-brief",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Inbox folded into C-023 to C-029 (the closed SEO fix on atlas-game-studio and six inventory research cards), board and brief rewritten; C-022 still waits on Dan.",
+  "artifacts": [
+    "brief-latest.md",
+    "board/board.json",
+    "board/REVIEW-BOARD.md",
+    "web-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "Member answers C-022; web-inventory-refresh works C-024 to C-029 on its next run",
+  "next_check": "2026-11-06",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "bc7e670cab945921a66d3b7e0c1c365a1d986933a550a7778b34ca58b66546ef"
+    },
+    {
+      "path": "board/board.json",
+      "sha256": "0f04dbf8f6b61951016452da7077cb8d78c754150347ebffe4482c56eda23ba0"
+    },
+    {
+      "path": "board/REVIEW-BOARD.md",
+      "sha256": "18fed9f08dbd6c392f2daa19856ecdab6ec05b3d903c1ed51ebaca681e11231e"
+    },
+    {
+      "path": "web-latest.md",
+      "sha256": "f1d9505ce226ad913ccf9399211ebb1e29d6c1555bc20ae6ee818c52acb7c1e0"
+    }
+  ]
+}

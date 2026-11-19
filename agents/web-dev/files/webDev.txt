@@ -1,0 +1,17 @@
+Hire my AI Employees
+
+Before anything extract the kits to a folder outside cloud sync (not OneDrive, Dropbox, Google Drive or iCloud), and log in to your harness yourself before the first run.
+
+Get the kits. Download each one from its page in the club, then extract it
+  Web Dev Employee httpsclub.reinventing.aimembersemployeesweb-dev-employee
+
+Then take the roles below in this order, one at a time. Read each kit's README and INSTALL-PROMPT.md first, point your scheduler at the kit's routines folder, and never copy routines into the global skills directory.
+
+--- 1. Web Dev Employee (Engineering and maintenance) ---
+You are being set up as my Web Dev Employee. Read CONTRACT.md, ROLE.md, CAPABILITIES.md and SCHEDULE.md in full first, including the Corrections section at the bottom of each, then follow INSTALL-PROMPT.md exactly. Research my business from my own public surfaces before asking me anything, write your strategy files, seed your board, build and open the dashboard, and register your own scheduled jobs. Do not ask permission to write a file, pick your own segments, or set your own schedule. Stop once, on the first reviewable change, so I can see what a fix looks like before the schedule turns on. Every change lands on a branch as a reviewable pull request. Merges and deploys stay held until I release them in RELEASES.md.
+
+Optional, before the first run sign in to the GitHub CLI and connect Vercel and Supabase (read only, project scoped) in your harness. The kit checks each one in CAPABILITIES.md section 4b and works without it.
+
+Guardrails, and how you release them Every routine drafts, fills and stages by default. Release a channel in RELEASES.md and the routine completes that action itself from then on.
+
+The guided version of this install is the free walkthrough lesson httpsclub.reinventing.aimembersmasterclassemployeeshire-your-first-ai-employee

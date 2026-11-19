@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "seo-draft-run",
+  "period": "2026-11-09",
+  "observed_at": "2026-11-09T08:25:00+10:00",
+  "work_id": "C-006-article-routes-plan",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "One page plan per property naming article route, registry file and sitemap source, ready for Dan to accept or refuse",
+  "artifacts": [
+    "drafts/c-006-article-routes-plan/plan.md"
+  ],
+  "blockers": [],
+  "next_action": "Dan accepts or refuses the three routes; Web Dev cards follow only on acceptance",
+  "next_check": "2026-11-10",
+  "verified_artifacts": [
+    {
+      "path": "drafts/c-006-article-routes-plan/plan.md",
+      "sha256": "1d3c38b8a64dc389c7b4d7c8c1790e75db856e052785b2f1ef78cff89d81dee0"
+    }
+  ]
+}

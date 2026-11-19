@@ -1,0 +1,17 @@
+{
+ "routine": "cos-fleet-reconcile",
+ "period": "2026-11-09",
+ "start": "2026-11-09T07:29:39+10:00",
+ "end": "2026-11-09T07:37:04+10:00",
+ "status": "ok",
+ "outputs": [
+  "brief-latest.md (52 running, 0 stopped, 0 open faults)",
+  "fleet/fleet.json (7 employees, 52 routines)",
+  "fleet/observations.jsonl (+0)",
+  "decisions/decisions.jsonl (+0)",
+  "decisions/REGISTER.md (8 rows)",
+  "cos-latest.md"
+ ],
+ "blockers": [],
+ "notes": "window 2026-11-06T07:25 to 2026-11-09T07:29; inbox_cursor 11; 0 roots unreached; push: suppressed (no section 9.1 case); web-weekly-report silent-stop closed"
+}

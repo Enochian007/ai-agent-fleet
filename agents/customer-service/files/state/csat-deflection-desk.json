@@ -1,0 +1,14 @@
+{
+  "last_period": "2026-W45",
+  "started": "2026-11-04T11:20:38+10:00",
+  "progress": ["audit: no shipped macros", "themes counted: 0 tickets in ledger"],
+  "recipes": ["help-center-read"],
+  "assumptions": ["2026-11-04: first run; sweep fires in the 30 day window counted as weekdays since install on 2026-10-23 (9), matching csat-churn-watch's count of 3 of 9"],
+  "budget_minutes_used": 2,
+  "default_recurrence": {"tickets": 4, "window_days": 30},
+  "audit": {"weeks_before": 4, "weeks_after": 4, "fall_fraction": 0.25},
+  "caps": {"themes_per_run": 3, "help_center_reads": 6, "page_loads": 10},
+  "themes": {},
+  "cards_filed": [],
+  "help_center_index": {"checked_on": null, "pages": []}
+}

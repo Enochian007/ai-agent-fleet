@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "soc-draft-queue",
+  "period": "2026-11-06",
+  "observed_at": "2026-11-06T09:16:10+10:00",
+  "work_id": "draft-S-011",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Friday weekend coverage drafted DEV slot S-011 (goes out 2026-11-09 17:30) as a copy-checked question with no material; Nov 7 and Nov 8 had no calendar slots.",
+  "artifacts": [
+    "queue/2026-11-06-dev.md"
+  ],
+  "blockers": [],
+  "next_action": "Dan reads or holds queue/2026-11-06-dev.md before Monday publish; standup names it in the brief",
+  "next_check": "2026-11-09",
+  "verified_artifacts": [
+    {
+      "path": "queue/2026-11-06-dev.md",
+      "sha256": "75256697f7dd59e5b442297887c82ab621b9b2096d5d901dd1624d23651e6fd2"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "routine": "soc-calendar-standup",
+  "period": "2026-11-03",
+  "observed_at": "2026-11-03T07:14:00+10:00",
+  "work_id": "calendar-reconciliation",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "First calendar built from the inbox (20 slots), six past slots marked missed, brief written naming that nothing publishes today and that three drafts await review.",
+  "artifacts": [
+    "brief-latest.md",
+    "calendar/calendar.json",
+    "calendar/CALENDAR.md",
+    "soc-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "Dan reviews queue/2026-10-23-dev.md and decides on the publish allow list; soc-draft-queue drafts upcoming slots",
+  "next_check": "2026-11-04",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "4ee3bb7d206a9bd99a350a1bddab0a638c354c4708c7485ceade9aa7737da4fd"
+    },
+    {
+      "path": "calendar/calendar.json",
+      "sha256": "7ac5595c2cfaff6b8e2b5ba800299b2302c8fdd19eaf90b02059ac7f526d56e3"
+    },
+    {
+      "path": "calendar/CALENDAR.md",
+      "sha256": "aa1bfb83b742ee69c14b253ebceb071477f25ad23e03bab1ac35713e307c20e1"
+    },
+    {
+      "path": "soc-latest.md",
+      "sha256": "dc21a345f7c671585065927d4c74fa3e5f019ba6ac7066deb92e8b505137aa24"
+    }
+  ]
+}

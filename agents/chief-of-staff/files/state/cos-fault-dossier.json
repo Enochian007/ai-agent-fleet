@@ -1,0 +1,120 @@
+{
+ "last_period": "2026-11-16",
+ "started": "2026-11-16T14:39:30+10:00",
+ "progress": [
+  "step1 preflight",
+  "step2 picked customer-service-employee--csat-inbox-sweep--silent-stop",
+  "step3-7 dossier written",
+  "step9"
+ ],
+ "assumptions": [],
+ "budget_minutes_used": 6,
+ "worked": {
+  "web-dev-employee--web-site-sweep--silent-stop": {
+   "first_worked": "2026-10-30",
+   "last_worked": "2026-11-02",
+   "runs": 1,
+   "dossier": "dossiers/dossier-web-dev-employee--web-site-sweep--silent-stop.md",
+   "closed_on": null
+  },
+  "web-dev-employee--web-standup--silent-stop": {
+   "first_worked": "2026-11-02",
+   "last_worked": "2026-11-03",
+   "runs": 2,
+   "dossier": "dossiers/dossier-web-dev-employee--web-standup--silent-stop.md",
+   "closed_on": "2026-11-03"
+  },
+  "web-dev-employee--web-fix-runner--silent-stop": {
+   "first_worked": "2026-11-03",
+   "last_worked": "2026-11-03",
+   "runs": 1,
+   "dossier": null,
+   "closed_on": "2026-11-03"
+  },
+  "web-dev-employee--web-platform-guard--silent-stop": {
+   "first_worked": "2026-11-10",
+   "last_worked": "2026-11-10",
+   "runs": 1,
+   "dossier": "dossiers/dossier-web-dev-employee--web-platform-guard--silent-stop.md",
+   "closed_on": null
+  },
+  "customer-service-employee--csat-inbox-sweep--silent-stop": {
+   "first_worked": "2026-11-13",
+   "last_worked": "2026-11-16",
+   "runs": 1,
+   "dossier": "dossiers/dossier-customer-service-employee--csat-inbox-sweep--silent-stop.md",
+   "closed_on": null
+  },
+  "customer-service-employee--csat-de<ask the user for …>": {
+   "first_worked": "2026-11-16",
+   "last_worked": "2026-11-16",
+   "runs": 1,
+   "dossier": "dossiers/dossier-customer-service-employee--csat-de<ask the user for …>.md",
+   "closed_on": null
+  }
+ },
+ "rotation_cursor": "customer-service-employee--csat-de<ask the user for …>",
+ "causes": {
+  "web-dev-employee--web-site-sweep--silent-stop": [
+   "scheduled job never registered",
+   "machine asleep (ruled out)"
+  ],
+  "web-dev-employee--web-standup--silent-stop": [
+   "scheduled job not registered until 2026-11-02",
+   "machine asleep (ruled out)"
+  ],
+  "web-dev-employee--web-platform-guard--silent-stop": [
+   "Monday 2026-11-09 run claimed then died before any record",
+   "job registered after the W45 slot"
+  ],
+  "customer-service-employee--csat-inbox-sweep--silent-stop": [
+   "scheduled jobs not registered on this host",
+   "jobs lost when folder restored 2026-11-06 (mtime evidence only)"
+  ],
+  "customer-service-employee--csat-de<ask the user for …>": [
+   "jobs removed on purpose 2026-11-13",
+   "jobs lost at 2026-11-06 folder restore"
+  ]
+ },
+ "cleared": {
+  "chief-of-staff-employee--cos-fleet-reconcile--silent-stop": {
+   "record": "runlog.jsonl line 5",
+   "appended_on": "2026-10-30"
+  },
+  "web-dev-employee--web-standup--silent-stop": {
+   "record": "web-dev-employee runlog.jsonl line 5",
+   "appended_on": "2026-11-03"
+  },
+  "web-dev-employee--web-fix-runner--silent-stop": {
+   "record": "web-dev-employee runlog.jsonl line 6",
+   "appended_on": "2026-11-03"
+  }
+ },
+ "correction_lines": {
+  "web-dev-employee--web-site-sweep--silent-stop": {
+   "line": null,
+   "path": "/workspace/web-dev-employee/schedule-commands.txt",
+   "note": "no correction line, register the jobs"
+  },
+  "web-dev-employee--web-standup--silent-stop": {
+   "line": null,
+   "path": "/workspace/web-dev-employee/runlog.jsonl",
+   "note": "no correction line, job now registered; check for a record after 2026-11-03"
+  },
+  "web-dev-employee--web-platform-guard--silent-stop": {
+   "line": null,
+   "path": "/workspace/web-dev-employee/state/run-leases/web-platform-guard.json",
+   "note": "no correction line, read the failed run output; stale claim"
+  },
+  "customer-service-employee--csat-inbox-sweep--silent-stop": {
+   "line": null,
+   "path": "/workspace/customer-service-employee/schedule-commands.txt",
+   "note": "no correction line, register the jobs"
+  }
+ },
+ "assumptions_recorded": [
+  "fleet/fleet.json stale (2026-10-22) at 2026-10-23 dossier run",
+  "skip rule not applied: first_seen 2026-10-30 reflects the reconcile's own gap, the fault row shows 5 eligible periods missed"
+ ],
+ "archive_last_run": null
+}

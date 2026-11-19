@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "routine": "seo-answer-visibility",
+  "period": "2026-W45",
+  "observed_at": "2026-11-05T11:35:00+10:00",
+  "work_id": "answer-visibility-2026-W45",
+  "expected": true,
+  "delivery": "blocked",
+  "business": "unknown",
+  "summary": "First answer-visibility report: live eligibility check of the three home pages (Atlas head tags, robots and sitemap now live), GSC Generative AI recorded unavailable for all three, and one research card filed so intake can seed a buyer-question set. Answer sampling is blocked until that set exists.",
+  "artifacts": [
+    "tracking/answers/2026-11-05.md",
+    "tracking/generative-ai-latest.md",
+    "tracking/generative-ai/observations.jsonl"
+  ],
+  "blockers": [
+    {
+      "key": "answer-map-no-question-set",
+      "step": "sample answers",
+      "kind": "input",
+      "owner": "member, via seo-intake-and-map",
+      "evidence": "strategy/answer-map.md Buyer questions: none seeded",
+      "verified_at": "2026-11-05T11:20:00+10:00",
+      "next_action": "Member supplies or approves real buyer questions and audience per site; intake writes question set v1",
+      "next_check": "2026-W46 Thursday"
+    },
+    {
+      "key": "gsc-generative-ai-no-route",
+      "step": "native report",
+      "kind": "access",
+      "owner": "member",
+      "evidence": "strategy/properties.md Native Generative AI integration n/a; no Search Console connector installed",
+      "verified_at": "2026-11-05T11:25:00+10:00",
+      "next_action": "Member adds the sites to Search Console and a read route is mapped by intake",
+      "next_check": "2026-W46 Thursday"
+    }
+  ],
+  "next_action": "seo-standup folds the research card; intake seeds question set v1 with the member",
+  "next_check": "2026-W46 Thursday",
+  "verified_artifacts": [
+    {
+      "path": "tracking/answers/2026-11-05.md",
+      "sha256": "5f1601dad6b3f039c0f95879a0bb4a93aafe57f8620a2409bcea90c105c931f8"
+    },
+    {
+      "path": "tracking/generative-ai-latest.md",
+      "sha256": "82230a8e414eac9d50cc7c8d8d0cb3c35862e04db444cd2c28889d9c6375e98c"
+    },
+    {
+      "path": "tracking/generative-ai/observations.jsonl",
+      "sha256": "24dffadd14cae588d67eaff986a627abc8ee736a16123b9574c8b9756aa0e077"
+    }
+  ]
+}

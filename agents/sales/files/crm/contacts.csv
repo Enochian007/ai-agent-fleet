@@ -1,0 +1,24 @@
+contact_id,first,name,company,account_url,role,email,linkedin_url,segment,campaign,tags,source,added_on
+# --- agent rows below this marker, append only, never edit above it ---
+c-0001,Hilary,Hilary Barrett,I Ching with Clarity,https://www.onlineclarity.co.uk/,I Ching diviner and teacher who runs Clarity,hilary@onlineclarity.co.uk,,segment-1,iching-oracle-pilot,,install-operator-session,2026-10-23
+c-0002,Wilson,Wilson Heng,True Yijing,https://true-yijing.com/,"Founder, Master Teacher",contact@true-yijing.com,,segment-1,iching-oracle-pilot,,install-operator-session,2026-10-23
+c-0003,Homme,Homme,Yijing Study Center,https://yijingstudycenter.nl/,"runs Yijing workshops and oracle consultations (first person offer on the site, About Homme on the contact page)",info@yijingstudycenter.nl,,segment-1,iching-oracle-pilot,,install-operator-session,2026-10-23
+c-0004,Harmen,Harmen Mesker,Yijing Research,https://www.yjcn.nl/,Yijing researcher and teacher,,,segment-1,iching-oracle-pilot,,install-operator-session,2026-10-23
+c-0005,Johannes,Johannes Bloemsma,Nourishing Destiny,https://nourishingdestiny.nl/,"Founder, Nourishing Destiny Academy",j.bloemsma@nourishingdestiny.nl,,segment-1,iching-oracle-pilot,,install-operator-session,2026-10-23
+c-0006,Florence,Florence Gardner,Florence Gardner,https://florencegardner.com/,psychotherapist offering I Ching consultations,,,segment-1,iching-oracle-pilot,,install-operator-session,2026-10-23
+c-0007,Benebell,Benebell Wen,benebell wen,https://benebellwen.com/,"author of I Ching, The Oracle",,,segment-1,iching-oracle-pilot,,install-operator-session,2026-10-23
+c-0008,Xuan,Xuan Wanyan,I Ching Stream,https://www.ichingstream.com/,author of I Ching Stream's divination manual and study roadmap,contact@ichingstream.com,,segment-1,iching-oracle-pilot,,install-operator-session,2026-10-23
+c-0009,LiSe,LiSe Heyboer,LiSe YiJing,https://www.yijing.nl/,author of the LiSe YiJing site,,,segment-1,iching-oracle-pilot,,install-operator-session,2026-10-23
+c-0010,Kiarna,Kiarna Boyd,Kiarna Boyd Divination Services,https://kiarnaboyd.com/,Yijing reader offering consultations,info@kiarnaboyd.com,,segment-1,iching-oracle-pilot,,install-operator-session,2026-10-23
+c-0011,Cathy,Cathy Stronach,Stoic Qabalah,https://www.stoicqabalah.com/,"Founder, Facilitator & Mentor",cathy@stoicqabalah.com,,segment-2,segment-2,,stoicqabalah,2026-11-03
+c-0012,Naha,Naha Armády,22 Teachings,https://22teachings.com/,"Metaphysician, Hermetic Qabalist, Head of Faculty",,,segment-2,segment-2,,22teachings,2026-11-03
+c-0013,Ashley,Ashley Ryan,Pythian Mystery School,https://pythianmysteryschool.com/,"Founder and teacher, Pythian Mystery School",,,segment-2,segment-2,,pythianmysteryschool,2026-11-03
+c-0014,Ellen,Ellen Goldberg,School of Oracles,https://ellensschooloforacles.com/,"Founder and director, School of Oracles",,,segment-2,segment-2,,ellensschooloforacles,2026-11-03
+c-0015,Alexis,Alexis Torres,Ask the Sage,https://www.askthesageonline.com/,Founder and I Ching practitioner (with Ann Torres),hello@askthesageonline.com,,segment-1,iching-oracle-pilot,,askthesage,2026-11-04
+c-0016,Qi,Qi Zhang,iChing Well,https://www.ichingwell.com/,"Founder of iChing Well, iChing Compass, Owner of Bridge & Enrich Consultancy",qi.zhang@bridge-enrich.com,https://linkedin.com/in/qibridgeenrich,segment-1,iching-oracle-pilot,,ichingwell,2026-11-04
+c-0017,Mary Kay,Mary Kay Landon,Decision Point I Ching Consultation,https://decisionpointiching.com/,"I Ching consultant, PhD",,,segment-1,iching-oracle-pilot,,decisionpoint,2026-11-04
+c-0018,Bill,Bill Duvendack,418 Ascendant,https://billduvendack.com/,"Practitioner of the western mysteries, esoteric astrologer, author, presenter, tarot reader and teacher",hello@billduvendack.com,,segment-2,segment-2,,billduvendack,2026-11-05
+c-0019,Jason,Jason Louv,Magick.Me,https://magick.me/,"Founder, Magick.Me. Author, teacher since 2014.",support@magick.me,,segment-2,segment-2,,magickme,2026-11-05
+c-0020,Rhyn,Rhyn Nasser,Embodied I Ching,https://www.embodiediching.com/,Founder of Embodied I Ching; teacher of Embodied I Ching courses and readings,support@embodiediching.com,,segment-1,segment-1,,embodiediching,2026-11-06
+c-0021,Mimi,Mimi Young,Ceremonie,https://shopceremonie.com/,"Founder of Ceremonie; Taiwanese-Canadian psychic medium, occultist, and I Ching educator",info@shopceremonie.com,,segment-1,segment-1,,shopceremonie,2026-11-06
+c-0022,David,David Chandler,Eagle's Quest Tai Chi Center,https://www.eaglesquesttaichi.com/,I Ching Consultant; offers private sessions and group workshops on I Ching,office@eaglesquesttaichi.com,,segment-1,segment-1,,eaglesquesttaichi,2026-11-06

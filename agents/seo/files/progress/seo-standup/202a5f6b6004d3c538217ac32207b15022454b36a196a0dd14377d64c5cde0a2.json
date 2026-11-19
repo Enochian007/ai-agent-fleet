@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "routine": "seo-standup",
+  "period": "2026-11-09",
+  "observed_at": "2026-11-09T07:46:00+10:00",
+  "work_id": "morning-brief-2026-11-09",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Board reconciled: inbox card folded as C-013, C-006 set as the draft run's next card, brief lists the I Ching Oracle apply approval and the buyer questions still needed",
+  "artifacts": [
+    "brief-latest.md",
+    "board/board.json",
+    "board/WORK-BOARD.md",
+    "seo-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "seo-draft-run works C-006; member decides on applying the C-005 brief and on the C-012 question set",
+  "next_check": "2026-11-10",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "8e6c458cd295ccf59cefcd766255c803850338c172ebf862aa93d85a8d300f47"
+    },
+    {
+      "path": "board/board.json",
+      "sha256": "1d1d59f87da56e09bf4853dbe03157ec0a61ae3f9046241608ca56b69dbd2504"
+    },
+    {
+      "path": "board/WORK-BOARD.md",
+      "sha256": "d227a0e978ce0341dac98d699d43e3cdab9846ae7536fa4bbd2f9eab139a03b8"
+    },
+    {
+      "path": "seo-latest.md",
+      "sha256": "2fae3e64057504d4115f8256af3184fa7e74be3ae6b9abb461c3a1eb98d70d1b"
+    }
+  ]
+}

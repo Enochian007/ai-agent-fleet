@@ -1,0 +1,270 @@
+{
+ "last_period": "2026-11",
+ "started": "2026-11-02T13:47:16+10:00",
+ "complete": true,
+ "progress": [
+  "evidence-read",
+  "offer-landing-updated",
+  "drift-checked",
+  "kit-checked"
+ ],
+ "recipes": [],
+ "assumptions": [
+  "monthly pass run as a same day catch up at 13:47 Australia/Brisbane: the 2026-11-02 scheduled fire was registered in Sydney time and skipped; Dan's machine and kit now read Brisbane time",
+  "landing stand in moved to the live I Ching Oracle demo; still not a sales page, and held out of copy until its readings are confirmed working",
+  "registered jobs could not be listed from inside the kit; times taken as registered by the parent session in Australia/Brisbane on 2026-11-02",
+  "sales-prospect-sweep, sales-pipeline-review and sales-qualification-refresh have no run record yet and sales-desk-standup only one skip; all were registered on 2026-11-01, so their first fires are this week",
+  "mailbox still n/a: no mailbox name settled, so no draft can be composed in a mailbox"
+ ],
+ "budget_minutes_used": 12,
+ "sales_root": "/workspace/sales-employee",
+ "timezone_id_at_setup": "Australia/Sydney",
+ "capability_notes": [
+  "shell.run, file read and write, web.fetch through curl and harness fetch, web.search through harness search: present",
+  "browser: none attached to these routines, and no session of Dan's on this box",
+  "mail.read, mail.draft, calendar.read, crm.read, people.search, billing.read: absent",
+  "schedule.register: no route from inside the kit; Grok Bot parent session registers",
+  "notify.push and brief.deliver: through the bot's own thread when a scheduled run posts"
+ ],
+ "installed_employees": [
+  "ad-manager-employee",
+  "chief-of-staff-employee",
+  "customer-service-employee",
+  "seo-employee",
+  "social-media-employee",
+  "web-dev-employee"
+ ],
+ "sibling_lanes": {
+  "web-dev-employee": [
+   {
+    "routine": "web-site-sweep",
+    "days": "mon-fri",
+    "fire": "06:45",
+    "budget": "25 min",
+    "browser": "heavy"
+   },
+   {
+    "routine": "web-standup",
+    "days": "mon-fri",
+    "fire": "07:30",
+    "budget": "15 min",
+    "browser": "never"
+   },
+   {
+    "routine": "web-fix-runner",
+    "days": "mon-fri",
+    "fire": "08:10",
+    "budget": "40 min",
+    "browser": "conditional"
+   },
+   {
+    "routine": "web-platform-guard",
+    "days": "mon",
+    "fire": "10:30",
+    "budget": "30 min",
+    "browser": "heavy"
+   },
+   {
+    "routine": "web-inventory-refresh",
+    "days": "first-weekday",
+    "fire": "11:45",
+    "budget": "45 min",
+    "browser": "light"
+   },
+   {
+    "routine": "web-dependency-run",
+    "days": "wed",
+    "fire": "13:30",
+    "budget": "40 min",
+    "browser": "conditional"
+   },
+   {
+    "routine": "web-weekly-report",
+    "days": "fri",
+    "fire": "15:30",
+    "budget": "35 min",
+    "browser": "light"
+   },
+   {
+    "routine": "web-guardrail-review",
+    "days": "last-weekday",
+    "fire": "16:45",
+    "budget": "20 min",
+    "browser": "never"
+   }
+  ],
+  "chief-of-staff-employee": [
+   {
+    "routine": "cos-fleet-reconcile",
+    "days": "mon-fri",
+    "fire": "07:15",
+    "budget": "20 min",
+    "browser": "never"
+   },
+   {
+    "routine": "cos-fault-dossier",
+    "days": "mon-fri",
+    "fire": "14:30",
+    "budget": "25 min",
+    "browser": "never"
+   },
+   {
+    "routine": "cos-market-sweep",
+    "days": "wed",
+    "fire": "10:00",
+    "budget": "40 min",
+    "browser": "heavy"
+   },
+   {
+    "routine": "cos-metrics-review",
+    "days": "thu",
+    "fire": "10:30",
+    "budget": "30 min",
+    "browser": "conditional"
+   },
+   {
+    "routine": "cos-decision-brief",
+    "days": "fri",
+    "fire": "16:00",
+    "budget": "30 min",
+    "browser": "never"
+   },
+   {
+    "routine": "cos-charter-and-fleet-audit",
+    "days": "first-weekday",
+    "fire": "12:00",
+    "budget": "45 min",
+    "browser": "light"
+   },
+   {
+    "routine": "cos-decision-review",
+    "days": "last-weekday",
+    "fire": "13:00",
+    "budget": "30 min",
+    "browser": "never"
+   }
+  ],
+  "seo-employee": [
+   {
+    "routine": "seo-standup",
+    "days": "mon-fri",
+    "fire": "07:20",
+    "budget": "12 min",
+    "browser": "never"
+   },
+   {
+    "routine": "seo-draft-run",
+    "days": "mon-fri",
+    "fire": "08:00",
+    "budget": "40 min",
+    "browser": "conditional"
+   },
+   {
+    "routine": "seo-publish-run",
+    "days": "mon-fri",
+    "fire": "09:15",
+    "budget": "30 min",
+    "browser": "conditional"
+   },
+   {
+    "routine": "seo-index-sweep",
+    "days": "tue",
+    "fire": "11:00",
+    "budget": "40 min",
+    "browser": "heavy"
+   },
+   {
+    "routine": "seo-calendar-refill",
+    "days": "wed",
+    "fire": "13:05",
+    "budget": "40 min",
+    "browser": "conditional"
+   },
+   {
+    "routine": "seo-answer-visibility",
+    "days": "thu",
+    "fire": "11:00",
+    "budget": "40 min",
+    "browser": "conditional"
+   },
+   {
+    "routine": "seo-rank-review",
+    "days": "fri",
+    "fire": "16:30",
+    "budget": "40 min",
+    "browser": "heavy"
+   },
+   {
+    "routine": "seo-intake-and-map",
+    "days": "first-weekday",
+    "fire": "14:40",
+    "budget": "45 min",
+    "browser": "conditional"
+   }
+  ],
+  "ad-manager-employee": [
+   {
+    "routine": "ads-account-read",
+    "days": "mon-fri",
+    "fire": "06:50",
+    "budget": "30 min",
+    "browser": "heavy"
+   },
+   {
+    "routine": "ads-desk-standup",
+    "days": "mon-fri",
+    "fire": "07:35",
+    "budget": "12 min",
+    "browser": "never"
+   },
+   {
+    "routine": "ads-creative-studio",
+    "days": "mon-fri",
+    "fire": "08:15",
+    "budget": "30 min",
+    "browser": "conditional"
+   },
+   {
+    "routine": "ads-build-desk",
+    "days": "mon-fri",
+    "fire": "09:20",
+    "budget": "30 min",
+    "browser": "conditional"
+   },
+   {
+    "routine": "ads-change-list",
+    "days": "fri",
+    "fire": "16:05",
+    "budget": "35 min",
+    "browser": "light"
+   },
+   {
+    "routine": "ads-account-intake",
+    "days": "first-weekday",
+    "fire": "13:10",
+    "budget": "45 min",
+    "browser": "conditional"
+   },
+   {
+    "routine": "ads-creative-retro",
+    "days": "last-weekday",
+    "fire": "14:00",
+    "budget": "35 min",
+    "browser": "light"
+   }
+  ]
+ },
+ "registered_times": {
+  "sales-prospect-sweep": "06:55",
+  "sales-desk-standup": "07:25",
+  "sales-first-touch-drafts": "08:25",
+  "sales-followup-sweep": "13:35",
+  "sales-pipeline-review": "16:15",
+  "sales-desk-setup": "11:10",
+  "sales-qualification-refresh": "11:30"
+ },
+ "registered_note": "times are what schedule-commands.txt asks the parent to register; not read back from any scheduler",
+ "research_done_on": "2026-10-23",
+ "first_run_completed_on": "2026-10-23",
+ "contribution_cursor": "2026-11-02"
+}

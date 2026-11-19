@@ -1,0 +1,675 @@
+{
+ "version": 1,
+ "generated_on": "2026-11-16",
+ "slots": [
+  {
+   "id": "S-001",
+   "date": "2026-10-26",
+   "time": "17:30",
+   "platform": "dev",
+   "destination": "DEV Community enochian007",
+   "pillar": "p-1",
+   "framework": "walkthrough",
+   "status": "missed",
+   "held": false,
+   "draft_path": "queue/2026-10-23-dev.md",
+   "draft_entry": "P-01",
+   "material_id": "codepen-enochian007:i-ching-oracle:ogbpqKZ",
+   "published_on": null,
+   "permalink": null,
+   "receipt": null,
+   "reopened_from": null,
+   "blocker": "",
+   "worked": [
+    "2026-11-03: marked missed, date passed with no publish receipt, hold or failure on posts/posts.jsonl"
+   ],
+   "notes": [
+    "seeded at intake; time from the hour Dan's own DEV posts cluster at"
+   ]
+  },
+  {
+   "id": "S-002",
+   "date": "2026-10-27",
+   "time": "17:30",
+   "platform": "dev",
+   "destination": "DEV Community enochian007",
+   "pillar": "p-2",
+   "framework": "short-note",
+   "status": "missed",
+   "held": false,
+   "draft_path": "queue/2026-10-23-dev.md",
+   "draft_entry": "P-02",
+   "material_id": "gist-enochian007:pegasus-os-quantum:ogxGgbg",
+   "published_on": null,
+   "permalink": null,
+   "receipt": null,
+   "reopened_from": null,
+   "blocker": "",
+   "worked": [
+    "2026-11-03: marked missed, date passed with no publish receipt, hold or failure on posts/posts.jsonl"
+   ],
+   "notes": [
+    "seeded at intake; time from the hour Dan's own DEV posts cluster at"
+   ]
+  },
+  {
+   "id": "S-003",
+   "date": "2026-10-28",
+   "time": "17:30",
+   "platform": "dev",
+   "destination": "DEV Community enochian007",
+   "pillar": "p-1",
+   "framework": "question",
+   "status": "missed",
+   "held": false,
+   "draft_path": "queue/2026-10-23-dev.md",
+   "draft_entry": "P-03",
+   "material_id": "dev-enochian007:i-ching:3097217",
+   "published_on": null,
+   "permalink": null,
+   "receipt": null,
+   "reopened_from": null,
+   "blocker": "",
+   "worked": [
+    "2026-11-03: marked missed, date passed with no publish receipt, hold or failure on posts/posts.jsonl"
+   ],
+   "notes": [
+    "seeded at intake; time from the hour Dan's own DEV posts cluster at"
+   ]
+  },
+  {
+   "id": "S-004",
+   "date": "2026-10-29",
+   "time": "17:30",
+   "platform": "dev",
+   "destination": "DEV Community enochian007",
+   "pillar": "p-2",
+   "framework": null,
+   "status": "missed",
+   "held": false,
+   "draft_path": null,
+   "draft_entry": null,
+   "material_id": null,
+   "published_on": null,
+   "permalink": null,
+   "receipt": null,
+   "reopened_from": null,
+   "blocker": "",
+   "worked": [
+    "2026-11-03: marked missed, date passed with no publish receipt, hold or failure on posts/posts.jsonl"
+   ],
+   "notes": [
+    "seeded at intake; time from the hour Dan's own DEV posts cluster at"
+   ]
+  },
+  {
+   "id": "S-005",
+   "date": "2026-10-30",
+   "time": "17:30",
+   "platform": "dev",
+   "destination": "DEV Community enochian007",
+   "pillar": "p-1",
+   "framework": null,
+   "status": "missed",
+   "held": false,
+   "draft_path": null,
+   "draft_entry": null,
+   "material_id": null,
+   "published_on": null,
+   "permalink": null,
+   "receipt": null,
+   "reopened_from": null,
+   "blocker": "",
+   "worked": [
+    "2026-11-03: marked missed, date passed with no publish receipt, hold or failure on posts/posts.jsonl"
+   ],
+   "notes": [
+    "seeded at intake; time from the hour Dan's own DEV posts cluster at"
+   ]
+  },
+  {
+   "id": "S-006",
+   "date": "2026-11-02",
+   "time": "17:30",
+   "platform": "dev",
+   "destination": "DEV Community enochian007",
+   "pillar": "p-2",
+   "framework": null,
+   "status": "missed",
+   "held": false,
+   "draft_path": null,
+   "draft_entry": null,
+   "material_id": null,
+   "published_on": null,
+   "permalink": null,
+   "receipt": null,
+   "reopened_from": null,
+   "blocker": "",
+   "worked": [
+    "2026-11-03: marked missed, date passed with no publish receipt, hold or failure on posts/posts.jsonl"
+   ],
+   "notes": [
+    "seeded at intake; time from the hour Dan's own DEV posts cluster at"
+   ]
+  },
+  {
+   "id": "S-007",
+   "date": "2026-11-03",
+   "time": "17:30",
+   "platform": "dev",
+   "destination": "DEV Community enochian007",
+   "pillar": "p-1",
+   "framework": null,
+   "status": "missed",
+   "held": false,
+   "draft_path": null,
+   "draft_entry": null,
+   "material_id": null,
+   "published_on": null,
+   "permalink": null,
+   "receipt": null,
+   "reopened_from": null,
+   "blocker": "",
+   "worked": [
+    "2026-11-04: date passed with no draft, receipt, hold or failure on posts/posts.jsonl; marked missed, not moved"
+   ],
+   "notes": [
+    "seeded at intake; time from the hour Dan's own DEV posts cluster at"
+   ]
+  },
+  {
+   "id": "S-008",
+   "date": "2026-11-04",
+   "time": "17:30",
+   "platform": "dev",
+   "destination": "DEV Community enochian007",
+   "pillar": "p-2",
+   "framework": "short-note",
+   "status": "missed",
+   "held": false,
+   "draft_path": "queue/2026-11-03-dev.md",
+   "draft_entry": "P-01",
+   "material_id": null,
+   "published_on": null,
+   "permalink": null,
+   "receipt": null,
+   "reopened_from": null,
+   "blocker": "",
+   "worked": [
+    "2026-11-04: drafted line seen on posts/posts.jsonl",
+    {
+     "on": "2026-11-05",
+     "by": "soc-calendar-standup",
+     "what": "date passed with no published, publish-failed or held line on posts/posts.jsonl; marked missed, not moved"
+    }
+   ],
+   "notes": [
+    "seeded at intake; time from the hour Dan's own DEV posts cluster at"
+   ]
+  },
+  {
+   "id": "S-009",
+   "date": "2026-11-05",
+   "time": "17:30",
+   "platform": "dev",
+   "destination": "DEV Community enochian007",
+   "pillar": "p-1",
+   "framework": "short-note",
+   "status": "missed",
+   "held": false,
+   "draft_path": "queue/2026-11-04-dev.md",
+   "draft_entry": "P-01",
+   "material_id": null,
+   "published_on": null,
+   "permalink": null,
+   "receipt": null,
+   "reopened_from": null,
+   "blocker": "",
+   "worked": [
+    {
+     "on": "2026-11-05",
+     "by": "soc-calendar-standup",
+     "what": "planned to drafted from the drafted line on posts/posts.jsonl"
+    },
+    {
+     "on": "2026-11-06",
+     "by": "soc-calendar-standup",
+     "what": "date passed with no published, publish-failed or held line on posts/posts.jsonl; marked missed, not moved"
+    }
+   ],
+   "notes": [
+    "seeded at intake; time from the hour Dan's own DEV posts cluster at"
+   ]
+  },
+  {
+   "id": "S-010",
+   "date": "2026-11-06",
+   "time": "17:30",
+   "platform": "dev",
+   "destination": "DEV Community enochian007",
+   "pillar": "p-2",
+   "framework": "short-note",
+   "status": "missed",
+   "held": false,
+   "draft_path": "queue/2026-11-05-dev.md",
+   "draft_entry": "P-01",
+   "material_id": null,
+   "published_on": null,
+   "permalink": null,
+   "receipt": null,
+   "reopened_from": null,
+   "blocker": "",
+   "worked": [
+    {
+     "on": "2026-11-06",
+     "by": "soc-calendar-standup",
+     "what": "planned to drafted from the drafted line on posts/posts.jsonl"
+    },
+    "2026-11-09: marked missed, date 2026-11-06 passed with no publish receipt (DEV not on publish_allow_list)"
+   ],
+   "notes": [
+    "seeded at intake; time from the hour Dan's own DEV posts cluster at"
+   ]
+  },
+  {
+   "id": "S-011",
+   "date": "2026-11-09",
+   "time": "17:30",
+   "platform": "dev",
+   "destination": "DEV Community enochian007",
+   "pillar": "p-1",
+   "framework": null,
+   "status": "missed",
+   "held": false,
+   "draft_path": null,
+   "draft_entry": null,
+   "material_id": null,
+   "published_on": null,
+   "permalink": null,
+   "receipt": null,
+   "reopened_from": null,
+   "blocker": "",
+   "worked": [
+    "2026-11-10: marked missed, date 2026-11-09 passed with no publish receipt (no draft, DEV not on publish_allow_list)"
+   ],
+   "notes": [
+    "seeded on the monthly pass; same time and pillar rotation as intake until a scorecard says otherwise"
+   ]
+  },
+  {
+   "id": "S-012",
+   "date": "2026-11-10",
+   "time": "17:30",
+   "platform": "dev",
+   "destination": "DEV Community enochian007",
+   "pillar": "p-2",
+   "framework": "short-note",
+   "status": "missed",
+   "held": false,
+   "draft_path": "queue/2026-11-09-dev.md",
+   "draft_entry": "P-01",
+   "material_id": null,
+   "published_on": null,
+   "permalink": null,
+   "receipt": null,
+   "reopened_from": null,
+   "blocker": "",
+   "worked": [
+    "2026-11-10: drafted 2026-11-09 by soc-draft-queue; DEV not on publish_allow_list so soc-publish-run will skip it"
+   ],
+   "notes": [
+    "seeded on the monthly pass; same time and pillar rotation as intake until a scorecard says otherwise",
+    "2026-11-13: date passed, DEV not on allow list, never published"
+   ]
+  },
+  {
+   "id": "S-013",
+   "date": "2026-11-11",
+   "time": "17:30",
+   "platform": "dev",
+   "destination": "DEV Community enochian007",
+   "pillar": "p-1",
+   "framework": null,
+   "status": "missed",
+   "held": false,
+   "draft_path": null,
+   "draft_entry": null,
+   "material_id": null,
+   "published_on": null,
+   "permalink": null,
+   "receipt": null,
+   "reopened_from": null,
+   "blocker": "",
+   "worked": [],
+   "notes": [
+    "seeded on the monthly pass; same time and pillar rotation as intake until a scorecard says otherwise"
+   ]
+  },
+  {
+   "id": "S-014",
+   "date": "2026-11-12",
+   "time": "17:30",
+   "platform": "dev",
+   "destination": "DEV Community enochian007",
+   "pillar": "p-2",
+   "framework": null,
+   "status": "missed",
+   "held": false,
+   "draft_path": null,
+   "draft_entry": null,
+   "material_id": null,
+   "published_on": null,
+   "permalink": null,
+   "receipt": null,
+   "reopened_from": null,
+   "blocker": "",
+   "worked": [],
+   "notes": [
+    "seeded on the monthly pass; same time and pillar rotation as intake until a scorecard says otherwise"
+   ]
+  },
+  {
+   "id": "S-015",
+   "date": "2026-11-13",
+   "time": "17:30",
+   "platform": "dev",
+   "destination": "DEV Community enochian007",
+   "pillar": "p-1",
+   "framework": null,
+   "status": "missed",
+   "held": false,
+   "draft_path": null,
+   "draft_entry": null,
+   "material_id": null,
+   "published_on": null,
+   "permalink": null,
+   "receipt": null,
+   "reopened_from": null,
+   "blocker": "",
+   "worked": [
+    "2026-11-16: marked missed, date passed with no publish receipt, hold or failure on posts/posts.jsonl"
+   ],
+   "notes": [
+    "seeded on the monthly pass; same time and pillar rotation as intake until a scorecard says otherwise"
+   ]
+  },
+  {
+   "id": "S-016",
+   "date": "2026-11-16",
+   "time": "17:30",
+   "platform": "dev",
+   "destination": "DEV Community enochian007",
+   "pillar": "p-2",
+   "framework": null,
+   "status": "planned",
+   "held": false,
+   "draft_path": null,
+   "draft_entry": null,
+   "material_id": null,
+   "published_on": null,
+   "permalink": null,
+   "receipt": null,
+   "reopened_from": null,
+   "blocker": "",
+   "worked": [],
+   "notes": [
+    "seeded on the monthly pass; same time and pillar rotation as intake until a scorecard says otherwise"
+   ]
+  },
+  {
+   "id": "S-017",
+   "date": "2026-11-17",
+   "time": "17:30",
+   "platform": "dev",
+   "destination": "DEV Community enochian007",
+   "pillar": "p-1",
+   "framework": null,
+   "status": "planned",
+   "held": false,
+   "draft_path": null,
+   "draft_entry": null,
+   "material_id": null,
+   "published_on": null,
+   "permalink": null,
+   "receipt": null,
+   "reopened_from": null,
+   "blocker": "",
+   "worked": [],
+   "notes": [
+    "seeded on the monthly pass; same time and pillar rotation as intake until a scorecard says otherwise"
+   ]
+  },
+  {
+   "id": "S-018",
+   "date": "2026-11-18",
+   "time": "17:30",
+   "platform": "dev",
+   "destination": "DEV Community enochian007",
+   "pillar": "p-2",
+   "framework": null,
+   "status": "planned",
+   "held": false,
+   "draft_path": null,
+   "draft_entry": null,
+   "material_id": null,
+   "published_on": null,
+   "permalink": null,
+   "receipt": null,
+   "reopened_from": null,
+   "blocker": "",
+   "worked": [],
+   "notes": [
+    "seeded on the monthly pass; same time and pillar rotation as intake until a scorecard says otherwise"
+   ]
+  },
+  {
+   "id": "S-019",
+   "date": "2026-11-19",
+   "time": "17:30",
+   "platform": "dev",
+   "destination": "DEV Community enochian007",
+   "pillar": "p-1",
+   "framework": null,
+   "status": "planned",
+   "held": false,
+   "draft_path": null,
+   "draft_entry": null,
+   "material_id": null,
+   "published_on": null,
+   "permalink": null,
+   "receipt": null,
+   "reopened_from": null,
+   "blocker": "",
+   "worked": [],
+   "notes": [
+    "seeded on the monthly pass; same time and pillar rotation as intake until a scorecard says otherwise"
+   ]
+  },
+  {
+   "id": "S-020",
+   "date": "2026-11-20",
+   "time": "17:30",
+   "platform": "dev",
+   "destination": "DEV Community enochian007",
+   "pillar": "p-2",
+   "framework": null,
+   "status": "planned",
+   "held": false,
+   "draft_path": null,
+   "draft_entry": null,
+   "material_id": null,
+   "published_on": null,
+   "permalink": null,
+   "receipt": null,
+   "reopened_from": null,
+   "blocker": "",
+   "worked": [],
+   "notes": [
+    "seeded on the monthly pass; same time and pillar rotation as intake until a scorecard says otherwise"
+   ]
+  }
+ ],
+ "buffer_live": {
+  "read_at": "2026-11-16T06:50:20+10:00",
+  "org": "6aebe432d3906cc5bde2b5e1",
+  "org_name": "My organization",
+  "read_only": true,
+  "plan_scheduled_post_limit": 5000,
+  "plan_channel_limit": 4,
+  "free_plan_scheduled_cap_of_10": "does not apply; live plan limit is 5000",
+  "scheduled_counts": {
+   "you_first_youtube": 76,
+   "tiktok_aimyths": 76
+  },
+  "scheduled_range": {
+   "you_first_youtube": "2026-11-16 19:00 to 2027-01-30 19:00 Australia/Brisbane, all 19:00",
+   "tiktok_aimyths": "2026-11-16 20:00 to 2027-01-30 20:00 Australia/Brisbane, 69 at 20:00 and 7 at 17:00"
+  },
+  "drafts": {
+   "total": 67,
+   "tiktok_carousels": 65,
+   "youtube": 2,
+   "note": "TikTok carousels were moved to draft on 14 Nov 2026 when the cadence was cut to 1 video a day; they are dated but not waiting for promotion. YouTube draft 6af80fc9d8bd2962e4142b72 is the long-form evolved-chip video (dueAt 2026-11-16 12:00 Australia/Brisbane); do not promote, Buffer rejects it as a Short. YouTube draft 6aef837e562f2e6de97a5fb0 is ai-water-use, dueAt 2026-11-27 12:00, left as a draft because the media host returns 402."
+  },
+  "errors": [
+   {
+    "channel": "YouTube you first (@AIMythsExplained)",
+    "brisbane": "2026-11-15 19:00",
+    "id": "6aece144fb4f34c06a7eb850",
+    "what": "AI background remover vs Photoshop",
+    "error": "Please update the media URL to be publicly accessible before retrying the post.",
+    "dueAt": "2026-11-15T09:00:00.000Z",
+    "sentAt": null,
+    "shareMode": "customScheduled",
+    "media": "https://shorts-media-axiss-projects-b5a335f2.vercel.app/m/aimyths-cartoon/ai-vs-photoshop-bg-removal.mp4"
+   },
+   {
+    "channel": "TikTok @aimyths.explained",
+    "brisbane": "2026-11-15 20:00",
+    "id": "6aec1f5180f7fd0537f3a491",
+    "what": "AI background remover vs Photoshop",
+    "error": "Please update the media URL to be publicly accessible before retrying the post.",
+    "dueAt": "2026-11-15T10:00:00.000Z",
+    "sentAt": null,
+    "shareMode": "customScheduled",
+    "media": "https://shorts-media-axiss-projects-b5a335f2.vercel.app/m/aimyths-cartoon/ai-vs-photoshop-bg-removal.mp4"
+   }
+  ],
+  "weekend_sent": [
+   {
+    "channel": "TikTok",
+    "brisbane": "2026-11-13 10:00",
+    "id": "6aef84249214322f6812f38d",
+    "sent": "10:04",
+    "what": "AI noise removal phone (carousel)"
+   },
+   {
+    "channel": "YouTube you first",
+    "brisbane": "2026-11-13 12:00",
+    "id": "6aece12aef862e889be7e2ad",
+    "sent": "12:01",
+    "what": "ai-noise-removal-phone"
+   },
+   {
+    "channel": "TikTok",
+    "brisbane": "2026-11-13 13:00",
+    "id": "6aec1e2c7877e0eab27aa778",
+    "sent": "13:02",
+    "what": "ai-noise-removal-phone"
+   },
+   {
+    "channel": "TikTok",
+    "brisbane": "2026-11-13 17:00",
+    "id": "6aef842bd6bbae6fa1aa9a75",
+    "sent": "17:02",
+    "what": "spreadsheet automation (carousel)"
+   },
+   {
+    "channel": "YouTube you first",
+    "brisbane": "2026-11-13 19:00",
+    "id": "6aece12f845dce9f7664ffa9",
+    "sent": "19:02",
+    "what": "ai-spreadsheet-automation"
+   },
+   {
+    "channel": "TikTok",
+    "brisbane": "2026-11-13 20:00",
+    "id": "6aec1e4f80f7fd0537f354db",
+    "sent": "20:04",
+    "what": "ai-spreadsheet-automation"
+   },
+   {
+    "channel": "TikTok",
+    "brisbane": "2026-11-14 10:00",
+    "id": "6aef843451492b796ef9dd28",
+    "sent": "10:03",
+    "what": "PDF to podcast (carousel)"
+   },
+   {
+    "channel": "YouTube you first",
+    "brisbane": "2026-11-14 12:00",
+    "id": "6aece1379f2731311a678da7",
+    "sent": "12:01",
+    "what": "pdf-to-podcast-ai"
+   },
+   {
+    "channel": "TikTok",
+    "brisbane": "2026-11-14 13:00",
+    "id": "6aec1e7875052a1eb8237cf8",
+    "sent": "13:03",
+    "what": "pdf-to-podcast-ai"
+   },
+   {
+    "channel": "YouTube you first",
+    "brisbane": "2026-11-14 19:00",
+    "id": "6aece13c845dce9f766503af",
+    "sent": "19:02",
+    "what": "hidden-cost-free-ai-tools / Does ChatGPT train on your chats"
+   },
+   {
+    "channel": "TikTok",
+    "brisbane": "2026-11-14 20:00",
+    "id": "6aec1eca660b2991f1564c72",
+    "sent": "20:04",
+    "what": "hidden-cost-free-ai-tools / Does ChatGPT train on your chats"
+   }
+  ],
+  "today": [
+   {
+    "channel": "YouTube you first (@AIMythsExplained)",
+    "brisbane": "2026-11-16 19:00",
+    "buffer_post_id": "6aee8e48d6bbae6fa15e616b",
+    "what": "Is AI conscious?",
+    "shareMode": "customScheduled",
+    "media": "https://shorts-media-axiss-projects-b5a335f2.vercel.app/m/aimyths-cartoon/is-ai-conscious.mp4",
+    "media_head": "HTTP 402 DEPLOYMENT_DISABLED, checked 2026-11-16 06:51 Australia/Brisbane",
+    "risk": "will fail like 15 Nov unless the media URL is publicly reachable before 19:00"
+   },
+   {
+    "channel": "TikTok @aimyths.explained",
+    "brisbane": "2026-11-16 20:00",
+    "buffer_post_id": "6aee8e48a7751de7c9bf4cf5",
+    "what": "Is AI conscious?",
+    "shareMode": "customScheduled",
+    "media": "https://shorts-media-axiss-projects-b5a335f2.vercel.app/m/aimyths-cartoon/is-ai-conscious.mp4",
+    "media_head": "HTTP 402 DEPLOYMENT_DISABLED, checked 2026-11-16 06:51 Australia/Brisbane",
+    "thumbnailOffset": null,
+    "risk": "will fail like 15 Nov unless the media URL is publicly reachable before 20:00"
+   }
+  ],
+  "time_pattern": {
+   "you_first": "19:00 only, 76 posts, 16 Nov 2026 to 30 Jan 2027",
+   "tiktok": "20:00 x69 and 17:00 x7, 16 Nov 2026 to 30 Jan 2027"
+  },
+  "mistimed_vs_rule": "7 TikTok videos are at 17:00 instead of 20:00, 21 to 27 Dec 2026: 6af7e7134b28296eb1355d46, 6af7e71a97efac0554db488a, 6af7e71e97efac0554db499f, 6af7e724bb36d00909ea10eb, 6af7e727bb36d00909ea1184, 6af7e72dd16af15d4df17abe, 6af7e7314b28296eb13567e9. All YouTube scheduled posts are at 19:00. This job did not edit them.",
+  "media_host": "All 152 scheduled AI-Myths posts use shorts-media-axiss-projects-b5a335f2.vercel.app. HEAD on today's cartoon file, yesterday's cartoon file, and a v3 Short (ai-code-security-final-v3.mp4) all returned HTTP 402 with x-vercel-error DEPLOYMENT_DISABLED. The long-form host aimyths-longform-axiss-projects-b5a335f2.vercel.app also returned 402.",
+  "channels_in_org": [
+   "you first (YouTube 6aecdf5ae29c69a17174e04b)",
+   "aimyths.explained (TikTok 6aebf309e29c69a171689652)",
+   "Interest Inc (YouTube 6aee4b54e29c69a17188c3dc, not in this job)"
+  ],
+  "disconnected": "YouTube AI-Myths Explained 6aebeb63e29c69a171683188 is still not in the Buffer org",
+  "batch_status_drift": "BATCH-STATUS.md already records the 15 Nov YouTube error and the 402 host. At the 15 Nov 19:04 note, the matching TikTok post was still scheduled; this read finds it in error too, same message, dueAt 2026-11-15T10:00:00.000Z, sentAt null.",
+  "note": "2026-11-16 standup, read-only Buffer list_posts and get_account. No posts created, scheduled, edited, or deleted. No shareNow."
+ }
+}

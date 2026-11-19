@@ -1,0 +1,19 @@
+Is AI translation accurate? It's strongest on widely used languages and everyday sentences, but idioms, jokes and cultural tone can come out technically right and socially wrong.
+
+Less widely used languages and regional dialects usually have less training data, so errors are more likely. For medical, legal or official documents, use a qualified translator.
+
+AI translation is incredible, but it isn't a replacement for a human translator in every situation.
+
+Translation models are strongest on widely used languages and everyday sentences with plenty of training examples. That's where it has seen the most examples to learn from. 
+
+1) idioms, jokes and cultural tone can come out technically correct, but socially wrong.
+2) less widely used languages usually have less training data, so mistakes are more likely. Regional dialects and slang can also trip it up.
+3) for medical, legal or official documents, one small error can really matter, so use a qualified translator.
+
+Use AI to understand, and a professional when it counts.
+
+Sources:
+• Google Research, Building machine translation for the next thousand languages (low-resource limits, 2022): https://research.google/pubs/building-machine-translation-systems-for-the-next-thousand-languages/
+• NAATI (Australia) on using credentialled translators for official documents: https://www.naati.com.au/
+
+#Shorts #AI #Translation #Languages #Tech

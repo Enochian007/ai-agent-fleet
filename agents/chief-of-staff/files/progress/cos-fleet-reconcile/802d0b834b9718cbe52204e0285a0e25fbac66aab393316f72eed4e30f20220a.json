@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "routine": "cos-fleet-reconcile",
+  "period": "2026-11-05",
+  "observed_at": "2026-11-05T07:31:00+10:00",
+  "work_id": "fleet-reconcile-daily",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Fleet walked read only across seven Employees; every due routine recorded, the seo-index-sweep stop cleared to running, one fault still open, brief written for the member.",
+  "artifacts": [
+    "brief-latest.md",
+    "fleet/fleet.json",
+    "cos-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "cos-fault-dossier reviews the open web-weekly-report fault this afternoon; web-weekly-report is next due Friday",
+  "next_check": "2026-11-06",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "72211673a905eb1a2727db3dc8d0e283bd28e69ee16d3d644696d6abe81f6a6d"
+    },
+    {
+      "path": "fleet/fleet.json",
+      "sha256": "e7225650307fffc373259cb2693bf648d41c68aa47296b14ae5cde20da091eaf"
+    },
+    {
+      "path": "cos-latest.md",
+      "sha256": "33738b2fccec32ecaccb151b5ecc24a04bc022384ffb08a08c3a401b8531262a"
+    }
+  ]
+}

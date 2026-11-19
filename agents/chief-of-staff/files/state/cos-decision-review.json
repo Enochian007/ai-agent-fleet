@@ -1,0 +1,51 @@
+{
+ "last_period": "2026-10",
+ "started": "2026-10-30T13:13:26+11:00",
+ "progress": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "assumptions": [
+  "3 decisions proposed 2026-10-23, none accepted per decisions/decisions.jsonl and decisions/REGISTER.md; no outcome line is legal for an unaccepted decision",
+  "no metrics/ folder exists; cos-metrics-review failed 2026-10-29, so no effect could be verified"
+ ],
+ "budget_minutes_used": 3,
+ "outcomes_written": {},
+ "retired": {},
+ "calibration": {
+  "2026-10": {
+   "closed": 0,
+   "worked": 0,
+   "figure": "n/a (too few closed decisions)"
+  }
+ },
+ "priorities_owned": true,
+ "priority_history": {
+  "1": {
+   "added_on": "2026-10-22",
+   "marked_untested_on": "2026-10-30",
+   "evidence": "charter/priorities.md, decisions/decisions.jsonl"
+  },
+  "2": {
+   "added_on": "2026-10-22",
+   "marked_untested_on": "2026-10-30",
+   "evidence": "charter/priorities.md, decisions/decisions.jsonl"
+  },
+  "3": {
+   "added_on": "2026-10-22",
+   "marked_untested_on": "2026-10-30",
+   "evidence": "charter/priorities.md, decisions/decisions.jsonl"
+  }
+ },
+ "proof_appended": [],
+ "weeks_of_metrics_read": [],
+ "archive_last_run": "2026-10"
+}

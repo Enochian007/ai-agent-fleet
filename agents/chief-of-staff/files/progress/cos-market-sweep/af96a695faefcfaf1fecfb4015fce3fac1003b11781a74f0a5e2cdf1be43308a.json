@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "cos-market-sweep",
+  "period": "2026-W45",
+  "observed_at": "2026-11-04T10:24:00+10:00",
+  "work_id": "market-watch-baselines",
+  "expected": true,
+  "delivery": "advanced",
+  "business": "unmeasured",
+  "summary": "First real market week: both watchlist surfaces read and baselined, so next Wednesday can report actual changes with quotes and links.",
+  "artifacts": [
+    "market/market-2026-W45.md"
+  ],
+  "blockers": [],
+  "next_action": "cos-market-sweep diffs both surfaces against these baselines on its next run",
+  "next_check": "2026-W46",
+  "verified_artifacts": [
+    {
+      "path": "market/market-2026-W45.md",
+      "sha256": "262c62c9f6805bc163d00ff8ab67f1fb49d322250ba6d6fe556455de083066d8"
+    }
+  ]
+}

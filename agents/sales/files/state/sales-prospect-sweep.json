@@ -1,0 +1,172 @@
+{
+ "last_period": "2026-11-06",
+ "started": "2026-11-06T07:17:06+10:00",
+ "progress": [
+  "ledgers-folded",
+  "source:embodiediching",
+  "source:shopceremonie",
+  "source:eaglesquesttaichi",
+  "digest-written",
+  "segment-1-complete"
+ ],
+ "recipes": [],
+ "assumptions": [
+  "2026-11-03: no state file existed, so this first run worked segment-2 rather than segment-1, because every segment-1 source was already swept on 2026-10-23 and segment-2 had never been worked; cursor now points at segment-1",
+  "2026-11-03: segment-2 names no campaign, so the segment id segment-2 is the campaign slug",
+  "2026-11-03: free webmail addresses are left out of the email field, matching the 2026-10-23 rows, so c-0012 to c-0014 have email null",
+  "2026-11-03: Stoic Qabalah fails no-casting-tool because its site offers a Tree of Life Reader app",
+  "2026-11-04: every segment-1 source in strategy/buyer.md was already in the ledger from 2026-10-23, so the sweep researched 3 new segment-1 sources by web search",
+  "2026-11-04: Ask the Sage names two founders, so one row was written for the first named founder with the second named in the role",
+  "2026-11-04: the iChing Well address is on bridge-enrich.com, which the terms page names as the same operator as ichingwell.com, so business-contact passes",
+  "2026-11-05: Magick.Me is treated as a small school although it publishes courses by several instructors, because its founder runs it and teaches on it",
+  "2026-11-05: the Bill Duvendack address is shown on the page through the site's email protection, so it was read from the page markup as displayed to a browser",
+  "2026-11-05: Enochian.org names no person on the page read, so it is an account level disqualified row with contact_id null",
+  "2026-11-06: segment-1 names no campaign in strategy/buyer.md beyond the historical iching-oracle-pilot on older rows, so this run uses segment-1 as the campaign slug",
+  "2026-11-06: every segment-1 source in strategy/buyer.md and the 3 found on 2026-11-04 were already in the ledger, so the sweep researched 3 new segment-1 sources by web search",
+  "2026-11-06: the Ceremonie address info@shopceremonie.com was read from the site homepage markup (JSON email field), matching the prior page-markup address pattern",
+  "2026-11-06: Embodied I Ching failed active-recently because the pages read showed no dated post, course start, or offer in 2025 or 2026"
+ ],
+ "budget_minutes_used": 12,
+ "segment_cursor": "segment-2",
+ "next_contact_number": 23,
+ "sources": {
+  "stoicqabalah": {
+   "segment": "segment-2",
+   "url": "https://www.stoicqabalah.com/who-we-are.html",
+   "last_item_id": null,
+   "page_cursor": 1,
+   "consecutive_empty": 0,
+   "last_ok": "2026-11-03",
+   "discovered_by_sweep": true,
+   "disabled": false
+  },
+  "22teachings": {
+   "segment": "segment-2",
+   "url": "https://22teachings.com/naha-armady/",
+   "last_item_id": null,
+   "page_cursor": 1,
+   "consecutive_empty": 0,
+   "last_ok": "2026-11-03",
+   "discovered_by_sweep": true,
+   "disabled": false
+  },
+  "pythianmysteryschool": {
+   "segment": "segment-2",
+   "url": "https://pythianmysteryschool.com/about",
+   "last_item_id": null,
+   "page_cursor": 1,
+   "consecutive_empty": 0,
+   "last_ok": "2026-11-03",
+   "discovered_by_sweep": true,
+   "disabled": false
+  },
+  "ellensschooloforacles": {
+   "segment": "segment-2",
+   "url": "https://ellensschooloforacles.com/",
+   "last_item_id": null,
+   "page_cursor": 1,
+   "consecutive_empty": 0,
+   "last_ok": "2026-11-03",
+   "discovered_by_sweep": true,
+   "disabled": false
+  },
+  "askthesage": {
+   "segment": "segment-1",
+   "url": "https://www.askthesageonline.com/",
+   "last_item_id": null,
+   "page_cursor": 1,
+   "consecutive_empty": 0,
+   "last_ok": "2026-11-04",
+   "discovered_by_sweep": true,
+   "disabled": false
+  },
+  "ichingwell": {
+   "segment": "segment-1",
+   "url": "https://www.ichingwell.com/courses/wisewell",
+   "last_item_id": null,
+   "page_cursor": 1,
+   "consecutive_empty": 0,
+   "last_ok": "2026-11-04",
+   "discovered_by_sweep": true,
+   "disabled": false
+  },
+  "decisionpoint": {
+   "segment": "segment-1",
+   "url": "https://decisionpointiching.com/about/",
+   "last_item_id": null,
+   "page_cursor": 1,
+   "consecutive_empty": 0,
+   "last_ok": "2026-11-04",
+   "discovered_by_sweep": true,
+   "disabled": false
+  },
+  "billduvendack": {
+   "segment": "segment-2",
+   "url": "https://billduvendack.com/",
+   "last_item_id": null,
+   "page_cursor": 1,
+   "consecutive_empty": 0,
+   "last_ok": "2026-11-05",
+   "discovered_by_sweep": true,
+   "disabled": false
+  },
+  "magickme": {
+   "segment": "segment-2",
+   "url": "https://magick.me/about",
+   "last_item_id": null,
+   "page_cursor": 1,
+   "consecutive_empty": 0,
+   "last_ok": "2026-11-05",
+   "discovered_by_sweep": true,
+   "disabled": false
+  },
+  "enochianorg": {
+   "segment": "segment-2",
+   "url": "https://www.enochian.org/",
+   "last_item_id": null,
+   "page_cursor": 1,
+   "consecutive_empty": 1,
+   "last_ok": null,
+   "discovered_by_sweep": true,
+   "disabled": false
+  },
+  "embodiediching": {
+   "segment": "segment-1",
+   "url": "https://www.embodiediching.com/",
+   "last_item_id": null,
+   "page_cursor": 1,
+   "consecutive_empty": 0,
+   "last_ok": "2026-11-06",
+   "discovered_by_sweep": true,
+   "disabled": false
+  },
+  "shopceremonie": {
+   "segment": "segment-1",
+   "url": "https://shopceremonie.com/about-mimi",
+   "last_item_id": null,
+   "page_cursor": 1,
+   "consecutive_empty": 0,
+   "last_ok": "2026-11-06",
+   "discovered_by_sweep": true,
+   "disabled": false
+  },
+  "eaglesquesttaichi": {
+   "segment": "segment-1",
+   "url": "https://www.eaglesquesttaichi.com/healing-arts",
+   "last_item_id": null,
+   "page_cursor": 1,
+   "consecutive_empty": 0,
+   "last_ok": "2026-11-06",
+   "discovered_by_sweep": true,
+   "disabled": false
+  }
+ },
+ "caps": {
+  "sources_per_run": 3,
+  "page_loads": 12,
+  "profiles": 8,
+  "people": 8,
+  "rows": 12,
+  "new_rows": 8
+ }
+}

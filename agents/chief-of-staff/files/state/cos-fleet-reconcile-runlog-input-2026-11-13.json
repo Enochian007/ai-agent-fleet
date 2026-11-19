@@ -1,0 +1,20 @@
+{
+  "routine": "cos-fleet-reconcile",
+  "period": "2026-11-13",
+  "start": "2026-11-13T07:25:08+10:00",
+  "end": "2026-11-13T07:32:26+10:00",
+  "status": "ok",
+  "outputs": [
+    "brief-latest.md (38 running, 14 stopped, 9 open faults)",
+    "fleet/fleet.json (7 employees, 52 routines)",
+    "fleet/observations.jsonl (+16)",
+    "decisions/decisions.jsonl (+0)",
+    "decisions/REGISTER.md (8 rows)",
+    "cos-latest.md"
+  ],
+  "blockers": [
+    "web-dev-employee, web-platform-guard: no record on any eligible day, missed 2026-W45 and 2026-W46",
+    "customer-service-employee weekday routines and sales-employee weekday routines: no record after 2026-11-06, missed 2026-11-09 through 2026-11-12"
+  ],
+  "notes": "window 2026-11-10T07:28 to 2026-11-13T07:25; inbox_cursor 11; 0 roots unreached; push: suppressed (no section 9.1 case, and no outbound channel released); eight customer-service and sales weekday silent-stop faults raised; web-weekly-report closed fault dropped from fleet/fleet.json"
+}

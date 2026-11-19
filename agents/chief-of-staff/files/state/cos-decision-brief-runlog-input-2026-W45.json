@@ -1,0 +1,14 @@
+{
+  "routine": "cos-decision-brief",
+  "period": "2026-W45",
+  "start": "2026-11-06T16:19:28+10:00",
+  "end": "2026-11-06T16:20:53+10:00",
+  "status": "ok",
+  "outputs": [
+    "decisions/decision-2026-W45.md (3 moves)",
+    "decisions/decisions.jsonl (+3 proposed)",
+    "fleet/inbox.jsonl (+3)"
+  ],
+  "blockers": [],
+  "notes": "5 open proposed skipped; 0 refused; counterargument cited from ledger vs new metrics and market pages; dossiers 2 read"
+}

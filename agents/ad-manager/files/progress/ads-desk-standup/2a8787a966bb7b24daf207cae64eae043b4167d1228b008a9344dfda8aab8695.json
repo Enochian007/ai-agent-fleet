@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "routine": "ads-desk-standup",
+  "period": "2026-11-03",
+  "observed_at": "2026-11-03T07:42:41+10:00",
+  "work_id": "daily-de<ask the user for …>",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unknown",
+  "summary": "First board built from the six intake cards and the first morning brief written, naming the two money figures and the account details the desk still needs from the member",
+  "artifacts": [
+    "brief-latest.md",
+    "board/board.json",
+    "board/LAUNCH-BOARD.md",
+    "ads-latest.md",
+    "operating-summary.md"
+  ],
+  "blockers": [
+    {
+      "key": "no-ad-account",
+      "step": "account read",
+      "kind": "input",
+      "owner": "member",
+      "evidence": "runlog.jsonl line 5",
+      "verified_at": "2026-11-03T06:58:20+10:00",
+      "next_action": "Member names the offer, landing page and ad account, and sets ceiling and cap",
+      "next_check": "2026-11-04"
+    }
+  ],
+  "next_action": "Fold ticks and new run records on the next weekday",
+  "next_check": "2026-11-04",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "b875bbb21a2d2f93f1c6e513ed7bb05203db4cf628e543fd5e8bd9265c25b07b"
+    },
+    {
+      "path": "board/board.json",
+      "sha256": "aa39519a7eb45c7846f5d23d0d354e0dd1f4218e8b1ea4b48008ebb00f20fcb2"
+    },
+    {
+      "path": "board/LAUNCH-BOARD.md",
+      "sha256": "4c2309bfe9fa2cc71d06c6bd94e2fa607d6e79a6df5ff44cc7518c58ccfee462"
+    },
+    {
+      "path": "ads-latest.md",
+      "sha256": "9e37dc6db31f3094a75ab19c8d759d995fd5ff73d82e70334bce7d1cf91e120b"
+    },
+    {
+      "path": "operating-summary.md",
+      "sha256": "2e4dd508a8ba0b0b3d553bc6fec2aed293149739b2b5474a9cb06e523e0ac090"
+    }
+  ]
+}

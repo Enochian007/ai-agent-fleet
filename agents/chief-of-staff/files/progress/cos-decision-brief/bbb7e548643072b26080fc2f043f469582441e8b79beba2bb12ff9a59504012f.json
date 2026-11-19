@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "routine": "cos-decision-brief",
+  "period": "2026-W44",
+  "observed_at": "2026-10-30T16:10:46+11:00",
+  "work_id": "decision-brief-weekly",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Week 44 decision brief with two argued moves filed for the register: repair the market sweep and metrics review first-run failures, and have the member state priorities in place of derived ones",
+  "artifacts": [
+    "decisions/decision-2026-W44.md"
+  ],
+  "blockers": [
+    {
+      "key": "no-metrics-market-pages",
+      "step": "inputs",
+      "kind": "input",
+      "owner": "member",
+      "evidence": "runlog.jsonl has no cos-market-sweep or cos-metrics-review record; no run lease for either under state/run-leases",
+      "verified_at": "2026-10-30",
+      "next_action": "Member reads the failed scheduled runs of cos-market-sweep and cos-metrics-review",
+      "next_check": "2026-W45"
+    }
+  ],
+  "next_action": "cos-fleet-reconcile renders the two new moves as register rows on its next run",
+  "next_check": "2026-W45",
+  "verified_artifacts": [
+    {
+      "path": "decisions/decision-2026-W44.md",
+      "sha256": "cf666d935d80998461c530134eaad3ab3430e67374f02bea5b0cd54ad6d32b12"
+    }
+  ]
+}

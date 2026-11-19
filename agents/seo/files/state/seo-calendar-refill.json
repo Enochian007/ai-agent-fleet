@@ -1,0 +1,76 @@
+{
+ "last_period": "2026-W45",
+ "started": "2026-11-04T03:14:51.099Z",
+ "progress": [
+  "step1 preflight",
+  "step2 gauge: all three at 0",
+  "step3 refill all three",
+  "step4 evidence read",
+  "step5-6 research",
+  "step7 entries written",
+  "step8 appended E-001 to E-014, copy-check PASS",
+  "step9 3 cards"
+ ],
+ "assumptions": [
+  "tracking/rank-latest.md says the rank review has not run: researched from the topic map and live result sets only",
+  "competitors were read by plain fetch of page text and headings plus search excerpts; no browser used",
+  "no new statistics entered; probability tables left for the writer to derive and verify at draft time",
+  "dropped the online 3D game maker query: its result set is tool landing pages, commercial intent",
+  "hexagram-by-number cluster not fed by calendar entries: 64 reference pages suit a reference route rather than a weekday article queue",
+  "no property has a publish_route yet, so these entries can be drafted but not published until the member releases a route"
+ ],
+ "budget_minutes_used": 14,
+ "runway": {
+  "atlas-game-studio": {
+   "count": 4,
+   "as_of": "2026-11-04",
+   "before_refill": 0
+  },
+  "astrology-pro": {
+   "count": 5,
+   "as_of": "2026-11-04",
+   "before_refill": 0
+  },
+  "iching-oracle": {
+   "count": 5,
+   "as_of": "2026-11-04",
+   "before_refill": 0
+  }
+ },
+ "refilled_this_run": [
+  "atlas-game-studio",
+  "astrology-pro",
+  "iching-oracle"
+ ],
+ "property_cursor": null,
+ "checkpoint": "all three blocks appended, cards filed",
+ "keywords_claimed": {
+  "atlas-game-studio": [
+   "game design document template",
+   "export three.js game as single html file",
+   "how to design quests for a game",
+   "cannon-es physics game tutorial"
+  ],
+  "astrology-pro": [
+   "placidus vs whole sign",
+   "unknown birth time natal chart",
+   "birth chart time zone daylight saving",
+   "aspect orbs astrology",
+   "placidus high latitude"
+  ],
+  "iching-oracle": [
+   "yarrow stalk method vs coins",
+   "how to cast the i ching with three coins",
+   "how to read changing lines i ching",
+   "i ching hexagram no changing lines",
+   "legge vs wilhelm i ching"
+  ]
+ },
+ "pillars_added": {},
+ "sources_verified": {},
+ "proposed_keys": [
+  "thin-topic-map:atlas-game-studio:2026-W45",
+  "thin-topic-map:astrology-pro:2026-W45",
+  "thin-topic-map:iching-oracle:2026-W45"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "routine": "cos-fleet-reconcile",
+  "period": "2026-11-13",
+  "observed_at": "2026-11-13T07:32:15+10:00",
+  "work_id": "fleet-reconcile-2026-11-13",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Morning fleet reconcile wrote brief-latest.md, fleet/fleet.json and cos-latest.md. Fourteen routines were stopped-silently; nine silent-stop faults are open, including the eight customer-service-employee and sales-employee weekday routines plus web-platform-guard.",
+  "artifacts": [
+    "brief-latest.md",
+    "briefs/brief-2026-11-13.md",
+    "fleet/fleet.json",
+    "cos-latest.md",
+    "decisions/REGISTER.md"
+  ],
+  "blockers": [],
+  "next_action": "Member ticks the eight open rows on decisions/REGISTER.md; cos-fault-dossier may pick up a customer-service or sales weekday silent-stop this afternoon",
+  "next_check": "2026-11-16"
+}

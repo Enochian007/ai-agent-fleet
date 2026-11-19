@@ -1,0 +1,53 @@
+# Dependencies and virtualenvs
+node_modules/
+venv/
+.venv/
+env/
+vendor/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+*.secret
+credentials.json
+token.json
+.npmrc
+.pypirc
+
+# Build artifacts
+dist/
+build/
+out/
+.next/
+coverage/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/

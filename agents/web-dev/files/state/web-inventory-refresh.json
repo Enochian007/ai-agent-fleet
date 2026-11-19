@@ -1,0 +1,62 @@
+{
+ "last_period": "2026-11",
+ "root": "/workspace/web-dev-employee",
+ "first_run_on": "2026-10-22",
+ "started": "2026-11-02T13:48:36+10:00",
+ "timezone": "Australia/Brisbane",
+ "progress": [
+  "B1 code root re-read via GitHub API",
+  "B1 host re-read via Vercel project and domain lists",
+  "B2 inventory, domains, budgets rewritten",
+  "B2 drift cards filed",
+  "B3 schedule checked",
+  "B3a kit current, nothing to contribute"
+ ],
+ "assumptions": [
+  "monthly pass run as a same day catch up at 13:48 Australia/Brisbane after the Sydney time registration skipped it",
+  "registered jobs could not be listed from inside the kit; no web-dev routine has a run record since 2026-10-22, including today's web-site-sweep and web-platform-guard, so the jobs may not be registered",
+  "host read through the connected Vercel account, read only; no registrar or database account connected",
+  "dashboard not rebuilt: the inventory project set did not change"
+ ],
+ "budget_minutes_used": 8,
+ "code_roots": [
+  "C:/Users/ADMIN/Documents/GitHub (member machine, read via public GitHub API only)"
+ ],
+ "projects_known": [
+  "quantumapp"
+ ],
+ "schedule_registered": [],
+ "schedule_pending": "8 Grok Bot routines to be registered by the parent agent, see schedule-commands.txt",
+ "member_sections": {
+  "policy/budgets.md": "## Member set (empty)"
+ },
+ "recipes": [],
+ "cards_filed": [
+  "Read package_manager for quantumapp into inventory/projects.json",
+  "Read build_command for quantumapp into inventory/projects.json",
+  "Read test_command for quantumapp into inventory/projects.json",
+  "Read rule_file for quantumapp into inventory/projects.json",
+  "Read docs_dir for quantumapp into inventory/projects.json",
+  "Read public_paths for quantumapp into inventory/projects.json",
+  "Read tracked_path for quantumapp into inventory/projects.json",
+  "Read hostnames for quantumapp into inventory/projects.json",
+  "Read host_project for quantumapp into inventory/projects.json",
+  "Read environments for quantumapp into inventory/projects.json",
+  "Read required_env_names for quantumapp into inventory/projects.json",
+  "Read database_project for quantumapp into inventory/projects.json",
+  "Read log_surfaces for quantumapp into inventory/projects.json",
+  "Read domains for quantumapp into inventory/projects.json",
+  "Find or add a test command for quantumapp",
+  "Bind Vercel project aeonpegasus into the inventory",
+  "Bind Vercel project atlas-game-studio into the inventory",
+  "Bind Vercel project iching-oracle into the inventory",
+  "Bind Vercel project astrology-pro into the inventory",
+  "Bind Vercel project aegis-pegasus into the inventory",
+  "Bind Vercel project atlas-nexus into the inventory",
+  "Name the code root for quantumapp or retire it"
+ ],
+ "installed_employees": [
+  "web-dev-employee 1.9.0"
+ ],
+ "contribution_cursor": "2026-11-02"
+}

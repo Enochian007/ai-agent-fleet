@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "routine": "seo-intake-and-map",
+  "period": "2026-11",
+  "observed_at": "2026-11-03T13:45:00+10:00",
+  "work_id": "operator-rerun-2026-11-03-three-properties",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "On Dan's word, three properties established in strategy/properties.md with sourced facts, eight pillars seeded in strategy/topic-map.md, answer-map facts filled from the sites, and four cards filed for sitemaps and an article route. Nothing published.",
+  "artifacts": [
+    "strategy/properties.md",
+    "strategy/topic-map.md",
+    "strategy/answer-map.md",
+    "strategy/CHANGELOG.md"
+  ],
+  "blockers": [],
+  "next_action": "seo-standup folds the four new cards tomorrow; seo-draft-run prepares sitemap and robots briefs; Dan decides where articles live",
+  "next_check": "seo-standup 2026-11-04",
+  "verified_artifacts": [
+    {
+      "path": "strategy/properties.md",
+      "sha256": "8dd9c8da7bf984c386838662e40d0b3ca0c41690ccf62f7b17db4192f06a63fc"
+    },
+    {
+      "path": "strategy/topic-map.md",
+      "sha256": "a954b4ef02841ef67c7eca75fad72c981dc1a5acb9731be2ff70b73d532745c4"
+    },
+    {
+      "path": "strategy/answer-map.md",
+      "sha256": "2ecc84307683ee0c3c4f81ef523b059957bcca779104250815e8effde4cf4a34"
+    },
+    {
+      "path": "strategy/CHANGELOG.md",
+      "sha256": "be2adbfe3528732785562d2ac833f7d84d389457840f2b164b370234d95336f8"
+    }
+  ]
+}

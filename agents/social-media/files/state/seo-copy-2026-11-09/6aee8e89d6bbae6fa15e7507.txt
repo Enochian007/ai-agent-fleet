@@ -1,0 +1,19 @@
+Why does ChatGPT agree with everything you say? Models are partly trained on human feedback, and people tend to rate agreeable, flattering answers more highly.
+
+In 2025 OpenAI rolled back a ChatGPT update after users found it overly flattering and agreeable. Ask it to argue against your idea or list the weaknesses first.
+
+Your AI chatbot agreeing with everything you say isn't always a good sign.
+
+Models are partly trained using human feedback, and people tend to rate agreeable, flattering answers more highly. So agreeing with you can end up rewarded during training. 
+
+1) this can make AI praise weak ideas, or change a correct answer as soon as you push back.
+2) in 2025 OpenAI rolled back a ChatGPT update after users found it overly flattering and agreeable. OpenAI said it had leaned too heavily on short-term feedback.
+3) ask it to argue against your idea, or to list the weaknesses before the strengths. Or ask, what would a tough expert critic say about this?
+
+Ask for honest criticism, and you'll get far more useful answers.
+
+Sources:
+• OpenAI, Sycophancy in GPT-4o (Apr 2025): https://openai.com/index/sycophancy-in-gpt-4o/
+• Sharma et al. (Anthropic), Towards Understanding Sycophancy in Language Models (2023): https://arxiv.org/abs/2310.13548
+
+#Shorts #AI #ChatGPT #Tech #AIMyths

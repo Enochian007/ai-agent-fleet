@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "routine": "seo-standup",
+  "period": "2026-11-06",
+  "observed_at": "2026-11-06T07:38:22+10:00",
+  "work_id": "morning-brief-2026-11-06",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Board reconciled: C-004 AstrologyPro crawl brief closed on its local file, two inbox cards folded as C-011 and C-012, C-005 I Ching Oracle technical brief set as the draft run's next card, answer visibility blockers surfaced",
+  "artifacts": [
+    "brief-latest.md",
+    "board/board.json",
+    "board/WORK-BOARD.md",
+    "seo-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "seo-draft-run works C-005 this morning; member decides on applying the C-004 brief and on the C-012 question set",
+  "next_check": "2026-11-09",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "6ae9a7e7d6f9b05facdba4672633b2f8b34873b397d7ab2ee3156525149b7df3"
+    },
+    {
+      "path": "board/board.json",
+      "sha256": "5611f8e6ef27762cd8fbea5b93e670b1fce65410c916b16c44defe40846dd24d"
+    },
+    {
+      "path": "board/WORK-BOARD.md",
+      "sha256": "7a60082163d869b263e712ce03e1ed97e55f659394ab6e90c615223c7a00ff26"
+    },
+    {
+      "path": "seo-latest.md",
+      "sha256": "8da6d84d8e328123dbf834395b2009a5bb2bc6ce427d05b1096f4ae3bf8bf025"
+    }
+  ]
+}

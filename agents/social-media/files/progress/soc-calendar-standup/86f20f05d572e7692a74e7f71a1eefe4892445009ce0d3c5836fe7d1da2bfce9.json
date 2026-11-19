@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "routine": "soc-calendar-standup",
+  "period": "2026-11-05",
+  "observed_at": "2026-11-05T07:14:00+10:00",
+  "work_id": "calendar-reconciliation",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Calendar reconciled: S-008 marked missed, S-009 marked drafted and named in the brief as due 17:30 today with the hold instruction; engagement sweep blocker still open.",
+  "artifacts": [
+    "brief-latest.md",
+    "calendar/calendar.json",
+    "calendar/CALENDAR.md",
+    "soc-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "Dan reviews queue/2026-11-04-dev.md and decides on the publish allow list",
+  "next_check": "2026-11-06",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "389c6b57ba164c7b9304d0fce744ce88014a84755510622db7b398e300f4c0fc"
+    },
+    {
+      "path": "calendar/calendar.json",
+      "sha256": "2a697a242790c211606cbb049a8bec9c051359761c975045f5130f321179fc65"
+    },
+    {
+      "path": "calendar/CALENDAR.md",
+      "sha256": "7d560c4e6929ac2cbb25d03ded64659f00d64d8625a8c4144bc496d5444c3c83"
+    },
+    {
+      "path": "soc-latest.md",
+      "sha256": "503bd9b116886642cba32b8b49575114d65a84a37ae56319e6950285563f01df"
+    }
+  ]
+}

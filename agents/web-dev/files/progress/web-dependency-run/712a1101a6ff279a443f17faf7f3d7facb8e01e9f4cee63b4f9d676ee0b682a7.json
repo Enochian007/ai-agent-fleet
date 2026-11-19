@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "routine": "web-dependency-run",
+  "period": "2026-W45",
+  "observed_at": "2026-11-04T13:50:00+10:00",
+  "work_id": "deps-weekly-2026-W45",
+  "expected": true,
+  "delivery": "blocked",
+  "business": "unknown",
+  "summary": "No project in the inventory has the package manager, production branch and gate commands needed for a dependency run; six research cards filed for web-inventory-refresh to fill those fields.",
+  "artifacts": [
+    "board/inbox.jsonl"
+  ],
+  "blockers": [
+    {
+      "key": "deps-inventory-fields-missing",
+      "step": "Step 2 project eligibility",
+      "kind": "input",
+      "owner": "web-inventory-refresh",
+      "evidence": "inventory/projects.json: package_manager null on 6 of 7 projects; iching-oracle has pip but no production_branch or gate commands",
+      "verified_at": "2026-11-04",
+      "next_action": "web-inventory-refresh fills package_manager, production_branch, build_command and test_command",
+      "next_check": "2026-W46"
+    }
+  ],
+  "next_action": "web-inventory-refresh to read the missing fields at its next run",
+  "next_check": "2026-W46",
+  "verified_artifacts": [
+    {
+      "path": "board/inbox.jsonl",
+      "sha256": "1d6ac145dee0328d2cb3fe2f660ae5c5633d263866b4bbe352f9bd2004fa5932"
+    }
+  ]
+}

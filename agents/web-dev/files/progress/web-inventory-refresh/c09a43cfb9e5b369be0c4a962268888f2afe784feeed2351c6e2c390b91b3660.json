@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "routine": "web-inventory-refresh",
+  "period": "2026-11",
+  "observed_at": "2026-11-02T13:49:34+10:00",
+  "work_id": "monthly-pass-2026-11",
+  "expected": true,
+  "delivery": "advanced",
+  "business": "unmeasured",
+  "summary": "Monthly pass: code root and host re-read; the host is now readable and shows six Vercel projects the inventory does not hold, carded for binding; quantumapp still empty and escalated to Dan.",
+  "artifacts": [
+    "inventory/projects.json",
+    "inventory/domains.md",
+    "inventory/CHANGELOG.md",
+    "board/inbox.jsonl"
+  ],
+  "blockers": [
+    {
+      "key": "quantumapp-empty-remote",
+      "step": "B1",
+      "kind": "input",
+      "owner": "member",
+      "evidence": "inventory/projects.json#quantumapp",
+      "verified_at": "2026-11-02T13:49:34+10:00",
+      "next_action": "Dan names QuantumApp's code root or retires it",
+      "next_check": "2026-12 monthly pass"
+    }
+  ],
+  "next_action": "web-standup folds the 7 new cards; bind the six Vercel projects",
+  "next_check": "2026-12 first weekday",
+  "verified_artifacts": [
+    {
+      "path": "inventory/projects.json",
+      "sha256": "7ae5f7483822bb48cdbd56ed92fd571514876c8a7e9d9e6c4b37106f3db45e37"
+    },
+    {
+      "path": "inventory/domains.md",
+      "sha256": "41572968d36815bfb380fac5018ff46e5bf55fa5a2ec88b19f17698a3e6f4774"
+    },
+    {
+      "path": "inventory/CHANGELOG.md",
+      "sha256": "5b665106f36398eb0532e19b65dcdf8b4523f6204b6c49a447aaa285fb5018e1"
+    },
+    {
+      "path": "board/inbox.jsonl",
+      "sha256": "a75d12dabad9183b1f2a34d90160538765bdfeceff3856a4b7003145825ae355"
+    }
+  ]
+}

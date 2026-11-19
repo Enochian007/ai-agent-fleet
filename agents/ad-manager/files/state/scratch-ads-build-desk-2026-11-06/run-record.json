@@ -1,0 +1,12 @@
+{
+  "routine": "ads-build-desk",
+  "period": "2026-11-06",
+  "start": "2026-11-06T09:36:35+10:00",
+  "end": "2026-11-06T09:36:53+10:00",
+  "status": "ok",
+  "outputs": [],
+  "blockers": [
+    "no workable card: 2 waiting on the member, 4 blocked on inputs, 0 waiting on dependencies, 0 parked. C-006 waits on the daily cap, C-003 waits on an offer and angle, C-002 waits on an ad account"
+  ],
+  "notes": "advise mode, no RELEASES row; no open sheets; nothing created in any account; no browser needed; push: not sent"
+}

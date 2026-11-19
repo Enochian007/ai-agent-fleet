@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Tropical natal charts calculated in the browser from a vendored ephemeris. Traditional interpretations are labeled as tradition, not science.">
+  <title>AstrologyPro</title>
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#birth-form">Skip to birth data</a>
+<header class="app-header">
+  <div class="brand"><span class="brand-mark" aria-hidden="true">✦</span> <span>AstrologyPro</span></div>
+  <nav class="primary-nav" aria-label="Primary">
+    <button type="button" data-route="chart" aria-current="page">Chart</button>
+    <button type="button" data-route="reading">Reading</button>
+    <button type="button" data-route="sky">Sky</button>
+    <button type="button" data-route="saved">Saved</button>
+  </nav>
+  <div class="header-actions">
+    <button type="button" id="themeToggle" class="icon-button" aria-pressed="true" aria-label="Switch to light theme">☾</button>
+  </div>
+</header>
+
+<main id="main">
+  <section id="panel-chart" data-panel="chart">
+    <div class="page-header">
+      <div>
+        <h1 tabindex="-1">Natal chart</h1>
+        <p>Apparent geocentric longitudes in the tropical zodiac, calculated on this device. Enter the birth clock time, an IANA time zone, and geographic coordinates.</p>
+      </div>
+    </div>
+    <div class="chart-layout">
+      <form id="birth-form" class="card">
+        <div class="card-header"><h2>Birth data</h2></div>
+        <div class="card-body">
+          <div class="form-grid">
+            <div class="field full"><label for="name">Name</label><input id="name" name="name" autocomplete="name" placeholder="Chart name"></div>
+            <div class="field"><label for="date">Date</label><input id="date" name="date" type="date" required value="1990-06-15"></div>
+            <div class="field"><label for="time">Local time</label><input id="time" name="time" type="time" required value="14:30"></div>
+            <div class="field full"><label for="timeZone">IANA time zone</label><input id="timeZone" name="timeZone" list="zoneList" required value="Australia/Sydney" autocomplete="off" spellcheck="false"><datalist id="zoneList"></datalist></div>
+            <div class="field"><label for="latitude">Latitude</label><input id="latitude" name="latitude" type="number" inputmode="decimal" step="any" min="-90" max="90" required value="-33.8688"><small class="muted">North positive, south negative.</small></div>
+            <div class="field"><label for="longitude">Longitude</label><input id="longitude" name="longitude" type="number" inputmode="decimal" step="any" min="-180" max="180" required value="151.2093"><small class="muted">East positive, west negative.</small></div>
+            <div class="field full"><label for="location">Place label</label><input id="location" name="location" value="Sydney, Australia" placeholder="Shown on the chart, not used in the math"></div>
+            <div class="field full"><label for="houseSystem">House system</label>
+              <select id="houseSystem" name="houseSystem">
+                <option value="placidus" selected>Placidus</option>
+                <option value="whole">Whole Sign</option>
+                <option value="equal">Equal</option>
+              </select>
+            </div>
+          </div>
+          <details class="orbs">
+            <summary>Aspect orbs</summary>
+            <div class="form-grid">
+              <div class="field"><label for="orb-conjunction">Conjunction</label><input id="orb-conjunction" data-orb="conjunction" type="number" min="0" max="15" step="0.5" value="8"></div>
+              <div class="field"><label for="orb-opposition">Opposition</label><input id="orb-opposition" data-orb="opposition" type="number" min="0" max="15" step="0.5" value="8"></div>
+              <div class="field"><label for="orb-trine">Trine</label><input id="orb-trine" data-orb="trine" type="number" min="0" max="15" step="0.5" value="7"></div>
+              <div class="field"><label for="orb-square">Square</label><input id="orb-square" data-orb="square" type="number" min="0" max="15" step="0.5" value="7"></div>
+              <div class="field"><label for="orb-sextile">Sextile</label><input id="orb-sextile" data-orb="sextile" type="number" min="0" max="15" step="0.5" value="5"></div>
+            </div>
+          </details>
+          <p class="fine-print">Longitudes are astronomy. The reading on the next tab is traditional astrology, not a scientific claim.</p>
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Calculate chart</button>
+            <button type="button" class="btn" id="exampleButton">Sydney 1990 example</button>
+            <button type="button" class="btn" id="saveButton" disabled>Save in this browser</button>
+          </div>
+        </div>
+      </form>
+      <section class="card wheel-card" aria-labelledby="wheelHeading">
+        <div class="card-header">
+          <h2 id="wheelHeading">Wheel</h2>
+          <div class="row-actions">
+            <button type="button" class="btn" id="exportSvg" disabled>Download SVG</button>
+            <button type="button" class="btn" id="exportPng" disabled>Download PNG</button>
+          </div>
+        </div>
+        <div id="wheelMount" class="wheel-mount">
+          <div class="empty"><h2>The wheel appears here</h2><p>Calculate a chart to draw signs, houses, planets, and aspect lines.</p></div>
+        </div>
+      </section>
+    </div>
+    <div id="chartAlert" role="alert"></div>
+    <div id="houseNote" role="status"></div>
+    <div id="chartSummary"></div>
+    <div id="chartTables"></div>
+  </section>
+
+  <section id="panel-reading" data-panel="reading" hidden>
+    <div class="page-header"><div><h1 tabindex="-1">Traditional reading</h1><p>Text from <code>data/interpretations.json</code>. It is a traditional commentary on the chart you calculated.</p></div></div>
+    <div id="readingMount"></div>
+  </section>
+
+  <section id="panel-sky" data-panel="sky" hidden>
+    <div class="page-header"><div><h1 tabindex="-1">Ecliptic positions</h1><p>The same geocentric longitudes, drawn on a single ring. This is not a scale model of distance.</p></div></div>
+    <div class="card">
+      <div class="card-body">
+        <div class="form-actions">
+          <button type="button" class="btn primary" id="skyNow">Now (UTC)</button>
+          <button type="button" class="btn" id="skyBirth" disabled>Birth instant</button>
+          <label class="inline" for="skyDate">UTC date <input id="skyDate" type="date"></label>
+          <label class="inline" for="skyTime">UTC time <input id="skyTime" type="time" step="60"></label>
+        </div>
+        <div class="sky-stage"><canvas id="skyCanvas" aria-label="Ecliptic glyph ring for the chosen UTC instant"></canvas></div>
+        <div id="skyList"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="panel-saved" data-panel="saved" hidden>
+    <div class="page-header"><div><h1 tabindex="-1">Saved charts</h1><p>Birth data stored in this browser only.</p></div></div>
+    <div id="savedMount"></div>
+  </section>
+</main>
+<div id="dialogRoot"></div>
+<noscript><p class="banner">AstrologyPro needs JavaScript to calculate charts. Nothing is sent to a server.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+{
+ "last_period": "2026-W46",
+ "started": "2026-11-13T16:22:55+10:00",
+ "progress": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8"
+ ],
+ "assumptions": [
+  "metrics and market pages absent for 2026-W46 because cos-market-sweep and cos-metrics-review left no record on their due days; brief argued from fleet records and dossiers only"
+ ],
+ "budget_minutes_used": 12,
+ "proposed": {
+  "d-cos-fleet-reconcile-repair": {
+   "first_proposed": "2026-10-23",
+   "last_proposed": "2026-10-23",
+   "times_proposed": 1,
+   "last_outcome": "proposed"
+  },
+  "d-web-dev-employee-jobs-register": {
+   "first_proposed": "2026-10-23",
+   "last_proposed": "2026-10-23",
+   "times_proposed": 1,
+   "last_outcome": "proposed"
+  },
+  "d-quantumapp-code-push": {
+   "first_proposed": "2026-10-23",
+   "last_proposed": "2026-10-23",
+   "times_proposed": 1,
+   "last_outcome": "proposed"
+  },
+  "d-cos-market-sweep-metrics-review-repair": {
+   "first_proposed": "2026-10-30",
+   "last_proposed": "2026-10-30",
+   "times_proposed": 1,
+   "last_outcome": "proposed"
+  },
+  "d-charter-priorities-member-state": {
+   "first_proposed": "2026-10-30",
+   "last_proposed": "2026-10-30",
+   "times_proposed": 1,
+   "last_outcome": "proposed"
+  },
+  "d-open-register-rows-decide": {
+   "first_proposed": "2026-11-06",
+   "last_proposed": "2026-11-06",
+   "times_proposed": 1,
+   "last_outcome": "proposed"
+  },
+  "d-business-metric-file-wire": {
+   "first_proposed": "2026-11-06",
+   "last_proposed": "2026-11-06",
+   "times_proposed": 1,
+   "last_outcome": "proposed"
+  },
+  "d-sibling-friday-weekly-jobs-confirm": {
+   "first_proposed": "2026-11-06",
+   "last_proposed": "2026-11-06",
+   "times_proposed": 1,
+   "last_outcome": "proposed"
+  },
+  "d-customer-service-sales-employees-jobs-decide": {
+   "first_proposed": "2026-11-13",
+   "last_proposed": "2026-11-13",
+   "times_proposed": 1,
+   "last_outcome": "proposed"
+  },
+  "d-web-seo-weekly-job-failures-read": {
+   "first_proposed": "2026-11-13",
+   "last_proposed": "2026-11-13",
+   "times_proposed": 1,
+   "last_outcome": "proposed"
+  }
+ },
+ "retired": {},
+ "dossiers_read": {
+  "dossiers/dossier-web-dev-employee--web-site-sweep--silent-stop.md": "2026-10-30",
+  "dossiers/dossier-web-dev-employee--web-standup--silent-stop.md": "2026-11-06",
+  "dossiers/dossier-web-dev-employee--web-platform-guard--silent-stop.md": "2026-11-13",
+  "dossiers/dossier-customer-service-employee--csat-inbox-sweep--silent-stop.md": "2026-11-13"
+ },
+ "last_run_end": "2026-11-13T06:24:35.837Z",
+ "assumptions_recorded": [
+  "metrics and market pages absent because cos-metrics-review and cos-market-sweep have not reached their first scheduled day; brief argued from fleet records only",
+  "QuantumApp emptiness carried from charter/business.md read 2026-10-22, not re-read",
+  "metrics and market pages absent because cos-metrics-review and cos-market-sweep failed on their first scheduled days without a record; brief argued from fleet records only",
+  "metrics and market pages absent for 2026-W46 because cos-market-sweep and cos-metrics-review left no record on their due days; brief argued from fleet records and dossiers only"
+ ],
+ "weeks_briefed": 4,
+ "archive_last_run": "2026-W46"
+}

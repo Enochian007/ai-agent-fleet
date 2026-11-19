@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "routine": "sales-prospect-sweep",
+  "period": "2026-11-06",
+  "observed_at": "2026-11-06T07:19:55+10:00",
+  "work_id": "prospect-sweep-segment-1",
+  "expected": true,
+  "delivery": "advanced",
+  "business": "unmeasured",
+  "summary": "3 new contactable segment-1 rows with own-domain email and evidence from 3 newly researched sources, ready for first-touch drafting",
+  "artifacts": [
+    "crm/qualified-latest.md",
+    "crm/prospects.jsonl",
+    "crm/contacts.csv"
+  ],
+  "blockers": [],
+  "next_action": "sales-first-touch-drafts drafts the new rows; next sweep works segment-2",
+  "next_check": "2026-11-07",
+  "verified_artifacts": [
+    {
+      "path": "crm/qualified-latest.md",
+      "sha256": "f4fd48a4545b77f2d1729ea43e3564b2139391881cdece451853a23bd4b4cf61"
+    },
+    {
+      "path": "crm/prospects.jsonl",
+      "sha256": "ec7fbe8952bfd92b9746bda0c9da520ef3635d5f5822796ef02987f041e252dd"
+    },
+    {
+      "path": "crm/contacts.csv",
+      "sha256": "2e748392892dad95ea0141d95683501f9dbfd75b4f019585c3903f90bcdca943"
+    }
+  ]
+}

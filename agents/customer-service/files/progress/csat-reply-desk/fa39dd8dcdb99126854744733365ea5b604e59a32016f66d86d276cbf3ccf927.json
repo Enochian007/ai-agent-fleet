@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "routine": "csat-reply-desk",
+  "period": "2026-11-06",
+  "observed_at": "2026-11-06T08:26:47+10:00",
+  "work_id": "reply-queue-2026-11-06",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "Ticket ledger is still empty after this morning's sweep, so no customer is waiting and no reply was drafted. Clear desk headers written to today's queue files.",
+  "artifacts": [
+    "queue/2026-11-06-reply.md",
+    "queue/2026-11-06-community.md"
+  ],
+  "blockers": [],
+  "next_action": "csat-inbox-sweep captures tickets; reply desk drafts on its next weekday run",
+  "next_check": "2026-11-07",
+  "verified_artifacts": [
+    {
+      "path": "queue/2026-11-06-reply.md",
+      "sha256": "28ebd62f7963fe88d6273f2b06b35e22e4dab50a0de2b5e55e25c80ecbe80c26"
+    },
+    {
+      "path": "queue/2026-11-06-community.md",
+      "sha256": "c3ed2b0898f5185239c06a6a8dfb465010b771668a0de0b68dfb3c1456336c67"
+    }
+  ]
+}

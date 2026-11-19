@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "routine": "web-platform-guard",
+  "period": "2026-W47",
+  "observed_at": "2026-11-16T10:48:00+10:00",
+  "work_id": "weekly-platform-read",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "No registrar or database in inventory; no browser on this harness so host screens not read. Report written.",
+  "result_evidence": "platform/guard-2026-W47.md",
+  "artifacts": [
+    "platform/guard-2026-W47.md"
+  ],
+  "blockers": [
+    {
+      "key": "no-browser-flows",
+      "step": "host read",
+      "kind": "access",
+      "owner": "dan",
+      "evidence": "no browser tool, no recipes flow files",
+      "verified_at": "2026-11-16T10:48:00+10:00",
+      "next_action": "enable browser for this routine",
+      "next_check": "2026-11-23"
+    }
+  ],
+  "next_action": "retry with browser",
+  "next_check": "2026-11-23",
+  "verified_artifacts": [
+    {
+      "path": "platform/guard-2026-W47.md",
+      "sha256": "18b70e183baf06de8c3792db70f0aaeda39f4b423f57bdcbee04ea81f6cd00db"
+    }
+  ]
+}

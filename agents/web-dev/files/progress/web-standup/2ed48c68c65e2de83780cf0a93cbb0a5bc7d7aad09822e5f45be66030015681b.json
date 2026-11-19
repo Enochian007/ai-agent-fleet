@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "routine": "web-standup",
+  "period": "2026-11-03",
+  "observed_at": "2026-11-03T07:52:03+10:00",
+  "work_id": "morning-brief",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "First board built from the 22 inbox cards in board/inbox.jsonl and first morning brief written; it names the one member decision (C-022, QuantumApp code root) that gates every quantumapp card.",
+  "artifacts": [
+    "brief-latest.md",
+    "board/board.json",
+    "board/REVIEW-BOARD.md",
+    "web-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "Member answers C-022; web-standup folds the tick tomorrow",
+  "next_check": "2026-11-04",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "3274a92657be153e6a591a281e04a109697da5755a083c4cdc1e1670857233dd"
+    },
+    {
+      "path": "board/board.json",
+      "sha256": "509e7c270bc8b4b7fbe19a15b83551c0b226a5d2389e6ed866baff723b270465"
+    },
+    {
+      "path": "board/REVIEW-BOARD.md",
+      "sha256": "33fa1b11f11f7f4226c359e80c3db0b18239cf75163f110d0488f3282ca15df3"
+    },
+    {
+      "path": "web-latest.md",
+      "sha256": "49b5707c68c90eaab58545759990fbf3c96ccf7bb275cacefbe46661604f1a95"
+    }
+  ]
+}

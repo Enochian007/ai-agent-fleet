@@ -1,0 +1,139 @@
+{
+ "last_period": "2026-11",
+ "started": "2026-11-02T12:12:27+11:00",
+ "complete": true,
+ "progress": [
+  "grounded",
+  "evidence-read",
+  "fleet-discovered",
+  "drift-checked",
+  "charter-applied",
+  "dashboard-built",
+  "kit-checked",
+  "closed"
+ ],
+ "recipes": [],
+ "assumptions": [
+  "The five Employees added today were installed on 2026-10-22 or 2026-10-23 but missed the first-run map; first_seen records today, the date this kit first saw them. Overturn: none needed.",
+  "cos-market-sweep and cos-metrics-review have no run record at all; the harness shows each failed on its one scheduled fire (2026-10-28 and 2026-10-29) without reaching the run log. Their jobs exist; the cause is not visible from this kit's files. Overturn: read the harness run output for those two fires."
+ ],
+ "budget_minutes_used": 12,
+ "cos_root": "/workspace/chief-of-staff-employee",
+ "first_run_completed_on": "2026-10-22",
+ "timezone_id_at_intake": "Australia/Sydney",
+ "capability_notes": [
+  "clock.local: date on the box, Australia/Sydney",
+  "file.read outside COS_ROOT by absolute path: works",
+  "file.write and shell.run: work, Node v20.19.2, all five script self tests pass",
+  "web.fetch: curl on the box works; codepen.io and reddit.com refuse with 403",
+  "web.search: harness web search works",
+  "browser: none in this worker; whether a later run attaches to a signed in profile is unknown",
+  "schedule.register: no route in this worker; parent registers Grok Bot recurring tasks",
+  "notify.push and brief.deliver: the bot thread, through the parent",
+  "4b connections: mail, calendar, files, board, money, analytics, page.diff, chat all absent"
+ ],
+ "employee_roots": [
+  {
+   "slug": "chief-of-staff-employee",
+   "path": "/workspace/chief-of-staff-employee",
+   "first_seen": "2026-10-22",
+   "last_confirmed": "2026-11-02",
+   "present": true,
+   "gone_on": null
+  },
+  {
+   "slug": "web-dev-employee",
+   "path": "/workspace/web-dev-employee",
+   "first_seen": "2026-10-22",
+   "last_confirmed": "2026-11-02",
+   "present": true,
+   "gone_on": null
+  },
+  {
+   "slug": "ad-manager-employee",
+   "path": "/workspace/ad-manager-employee",
+   "first_seen": "2026-11-02",
+   "last_confirmed": "2026-11-02",
+   "present": true,
+   "gone_on": null
+  },
+  {
+   "slug": "customer-service-employee",
+   "path": "/workspace/customer-service-employee",
+   "first_seen": "2026-11-02",
+   "last_confirmed": "2026-11-02",
+   "present": true,
+   "gone_on": null
+  },
+  {
+   "slug": "sales-employee",
+   "path": "/workspace/sales-employee",
+   "first_seen": "2026-11-02",
+   "last_confirmed": "2026-11-02",
+   "present": true,
+   "gone_on": null
+  },
+  {
+   "slug": "seo-employee",
+   "path": "/workspace/seo-employee",
+   "first_seen": "2026-11-02",
+   "last_confirmed": "2026-11-02",
+   "present": true,
+   "gone_on": null
+  },
+  {
+   "slug": "social-media-employee",
+   "path": "/workspace/social-media-employee",
+   "first_seen": "2026-11-02",
+   "last_confirmed": "2026-11-02",
+   "present": true,
+   "gone_on": null
+  }
+ ],
+ "search_roots": [
+  "/workspace"
+ ],
+ "dashboard_tabs": [
+  {
+   "tab": "Fleet",
+   "why": "always"
+  },
+  {
+   "tab": "Decisions",
+   "why": "always"
+  },
+  {
+   "tab": "Charter",
+   "why": "always"
+  },
+  {
+   "tab": "Faults",
+   "why": "one dossier and four open faults exist"
+  },
+  {
+   "tab": "Market",
+   "why": "watchlist holds two surfaces"
+  },
+  {
+   "tab": "Metrics",
+   "why": "metric map names four fleet metrics"
+  }
+ ],
+ "registered_times": {
+  "cos-fleet-reconcile": "15 7 * * 1-5",
+  "cos-fault-dossier": "30 14 * * 1-5",
+  "cos-market-sweep": "0 10 * * 3",
+  "cos-metrics-review": "30 10 * * 4",
+  "cos-decision-brief": "0 16 * * 5",
+  "cos-charter-and-fleet-audit": "0 12 1-7 * *",
+  "cos-decision-review": "0 13 25-31 * *",
+  "note": "handed to parent for registration, not read back"
+ },
+ "seeded": {
+  "priorities": true,
+  "watchlist": true
+ },
+ "research_done_on": "2026-10-22",
+ "dashboard_built_on": "2026-11-02",
+ "contribution_cursor": "2026-11-02"
+}

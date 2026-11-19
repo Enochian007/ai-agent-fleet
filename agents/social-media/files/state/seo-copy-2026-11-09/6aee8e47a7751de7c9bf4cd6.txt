@@ -1,0 +1,19 @@
+Why is AI bad at math? Language models predict what an answer usually looks like instead of working through the steps the way a calculator does.
+
+Long numbers also get split into odd token chunks, so small slips can snowball. For money, tax or medicine, check the result or ask for step-by-step working.
+
+An AI that can write a brilliant essay can still get basic arithmetic wrong. Here's why.
+
+Language models read text as tokens, which are chunks of characters, so long numbers can get split into odd pieces. So the model doesn't always see a number as one whole value. 
+
+1) the model predicts what an answer usually looks like, rather than working through the steps like a calculator does. Small slips in a long calculation can quietly snowball.
+2) many apps now hand the maths to a code tool or calculator in the background, which is far more reliable.
+3) for money, tax or medicine, check the numbers yourself, or ask the AI to show its working step by step.
+
+Use AI to set up the problem, and a calculator to trust the result.
+
+Sources:
+• OpenAI tokenizer (how text and numbers split into tokens): https://platform.openai.com/tokenizer
+• OpenAI Help Center, data analysis / code tools in ChatGPT: https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt
+
+#Shorts #AI #ChatGPT #Math #Tech

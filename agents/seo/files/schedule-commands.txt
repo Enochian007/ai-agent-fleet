@@ -1,0 +1,38 @@
+SEO/AEO Employee: the eight recurring tasks, written 2026-10-22 by seo-intake-and-map.
+Harness: Grok Bot. Mechanism: one Grok Bot recurring task per routine, named exactly after the routine id.
+Timezone for every cron below: Australia/Sydney (the box clock). Times come from SCHEDULE.md.
+Each task's only content is its run prompt. Never chain two routines in one task.
+Run scheduled tasks without an interactive approval prompt where the harness allows it.
+
+name: seo-standup
+cron: 20 7 * * 1-5
+prompt: Read /workspace/seo-employee/routines/seo-standup/SKILL.md and follow it.
+
+name: seo-draft-run
+cron: 0 8 * * 1-5
+prompt: Read /workspace/seo-employee/routines/seo-draft-run/SKILL.md and follow it.
+
+name: seo-publish-run
+cron: 15 9 * * 1-5
+prompt: Read /workspace/seo-employee/routines/seo-publish-run/SKILL.md and follow it.
+
+name: seo-index-sweep
+cron: 0 11 * * 2
+prompt: Read /workspace/seo-employee/routines/seo-index-sweep/SKILL.md and follow it.
+
+name: seo-calendar-refill
+cron: 5 13 * * 3
+prompt: Read /workspace/seo-employee/routines/seo-calendar-refill/SKILL.md and follow it.
+
+name: seo-answer-visibility
+cron: 0 11 * * 4
+prompt: Read /workspace/seo-employee/routines/seo-answer-visibility/SKILL.md and follow it.
+
+name: seo-rank-review
+cron: 30 16 * * 5
+prompt: Read /workspace/seo-employee/routines/seo-rank-review/SKILL.md and follow it.
+
+name: seo-intake-and-map
+cron: 40 14 1-7 * *
+prompt: Read /workspace/seo-employee/routines/seo-intake-and-map/SKILL.md and follow it.
+note: the day of week field is left open on purpose. It fires on each of the first seven days, the routine's own first-weekday rule skips the weekend dates, and its monthly period key lets exactly one run work.

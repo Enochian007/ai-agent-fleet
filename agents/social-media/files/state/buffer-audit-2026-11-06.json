@@ -1,0 +1,1106 @@
+{
+  "taken_at_brisbane": "2026-11-06 10:36 AEST",
+  "readonly": true,
+  "cap_per_channel_free_plan": 10,
+  "channels": {
+    "youtube_aimyths": {
+      "name": "YouTube AI-Myths Explained",
+      "channelId": "6aebeb63e29c69a171683188",
+      "scheduled_count": 10,
+      "cap": 10,
+      "free_slots": 0,
+      "scheduled": [
+        {
+          "id": "6aec0e2f75052a1eb81f8a76",
+          "due_brisbane": "Fri 06 Nov 19:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "ai-detectors"
+        },
+        {
+          "id": "6aec114c3ddb81d22107b319",
+          "due_brisbane": "Mon 09 Nov 19:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "ai-hands-wrong"
+        },
+        {
+          "id": "6aec127680f7fd0537f055af",
+          "due_brisbane": "Wed 11 Nov 19:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "what-is-a-token"
+        },
+        {
+          "id": "6aec13653ddb81d221081cf8",
+          "due_brisbane": "Fri 13 Nov 19:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "prompt-injection-hidden-text"
+        },
+        {
+          "id": "6aec146380f7fd0537f0a9b3",
+          "due_brisbane": "Sun 15 Nov 19:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "context-window-forgets"
+        },
+        {
+          "id": "6aec15a1e22643a98791ed8b",
+          "due_brisbane": "Tue 17 Nov 19:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "fractal-art-code-ai"
+        },
+        {
+          "id": "6aec16aa7877e0eab2788fb6",
+          "due_brisbane": "Thu 19 Nov 19:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "offline-ai-old-laptop"
+        },
+        {
+          "id": "6aec18cb660b2991f15488b6",
+          "due_brisbane": "Sat 21 Nov 19:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "ollama-vs-lm-studio"
+        },
+        {
+          "id": "6aec19e77877e0eab27948c3",
+          "due_brisbane": "Mon 23 Nov 19:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "ai-upscaling-invents-detail"
+        },
+        {
+          "id": "6aec1b95e22643a987933dba",
+          "due_brisbane": "Wed 25 Nov 19:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "webgpu-ai-in-browser"
+        }
+      ],
+      "drafts_aimyths_count": 9,
+      "drafts_other_count": 20,
+      "drafts_aimyths": [
+        {
+          "id": "6aec1d5080f7fd0537f31676",
+          "due_brisbane": "Fri 27 Nov 19:00",
+          "dueAt_raw": "2026-11-27T09:00:00.000Z",
+          "slug": "no-code-ai-agent",
+          "first_line": "Want a no-code AI agent? You need three blocks: a trigger, tools, and guardrails."
+        },
+        {
+          "id": "6aec1e1a7877e0eab27aa42c",
+          "due_brisbane": "Sun 29 Nov 19:00",
+          "dueAt_raw": "2026-11-29T09:00:00.000Z",
+          "slug": "local-ai-voice-cloning",
+          "first_line": "AI voice cloning can copy a voice from a short sample — some open-source models even run locally."
+        },
+        {
+          "id": "6aec1e2c7877e0eab27aa761",
+          "due_brisbane": "Tue 01 Dec 19:00",
+          "dueAt_raw": "2026-12-01T09:00:00.000Z",
+          "slug": "ai-noise-removal-phone",
+          "first_line": "How do you remove background noise from a phone video? AI speech models keep voice patterns and turn the rest down."
+        },
+        {
+          "id": "6aec1e4f7877e0eab27aae14",
+          "due_brisbane": "Thu 03 Dec 19:00",
+          "dueAt_raw": "2026-12-03T09:00:00.000Z",
+          "slug": "ai-spreadsheet-automation",
+          "first_line": "Want ChatGPT Excel formulas? Ask AI to write the formula or script — don't let it rewrite your cell values."
+        },
+        {
+          "id": "6aec1e783ddb81d2210ac92e",
+          "due_brisbane": "Sat 05 Dec 19:00",
+          "dueAt_raw": "2026-12-05T09:00:00.000Z",
+          "slug": "pdf-to-podcast-ai",
+          "first_line": "PDF to podcast AI (e.g. NotebookLM Audio Overviews) summarises, rewrites as a host chat, then synthesises voices."
+        },
+        {
+          "id": "6aec1ecae22643a98794220f",
+          "due_brisbane": "Mon 07 Dec 19:00",
+          "dueAt_raw": "2026-12-07T09:00:00.000Z",
+          "slug": "hidden-cost-free-ai-tools",
+          "first_line": "Does ChatGPT train on your chats? Eligible personal accounts can turn off \"Improve the model for everyone\"; Gemini has K"
+        },
+        {
+          "id": "6aec1f10e22643a9879449fb",
+          "due_brisbane": "Wed 09 Dec 19:00",
+          "dueAt_raw": "2026-12-09T09:00:00.000Z",
+          "slug": "ai-reads-error-messages",
+          "first_line": "Want AI to explain an error message? Paste the full traceback plus what you were doing — then ask what it means before a"
+        },
+        {
+          "id": "6aec1f5175052a1eb823cbcb",
+          "due_brisbane": "Fri 11 Dec 19:00",
+          "dueAt_raw": "2026-12-11T09:00:00.000Z",
+          "slug": "ai-vs-photoshop-bg-removal",
+          "first_line": "AI background remover vs Photoshop: hair, glass, and low-contrast subjects still break one-click tools."
+        },
+        {
+          "id": "6aec1fa7660b2991f1569baf",
+          "due_brisbane": "Sun 13 Dec 19:00",
+          "dueAt_raw": "2026-12-13T09:00:00.000Z",
+          "slug": "recommendation-algorithms-profile",
+          "first_line": "How does the TikTok algorithm work? Mostly watch time, replays, skips and likes, and usually not your microphone."
+        }
+      ],
+      "drafts_other_topics": [
+        "A Roth IRA isn't an investment. It's the account holding one.",
+        "A great freelance month isn't permission to spend like every month wil",
+        "Five favourite companies aren't automatically a diversified investment",
+        "Five thousand dollars can earn very different interest depending on wh",
+        "On a credit card, APR and interest rate usually aren't two separate ch",
+        "Paying the minimum can keep your card current while keeping you in deb",
+        "Refinancing a student loan can cut interest, but the cheapest-looking ",
+        "Risk tolerance isn't whether you call yourself a bold investor. It's w",
+        "Selling an investment can create a tax bill, even if you reinvest imme",
+        "The best investing account order starts with what the money needs to d",
+        "Two people owe ten grand. Their repayment order changes the cost.",
+        "You can invest in property without buying a whole house or chasing ten",
+        "You don't need to guess next month's market to start investing.",
+        "Your credit report isn't just a score. Read the details that feed it.",
+        "Your credit score can drop even when you never miss a payment.",
+        "Your emergency fund isn't a magic number. It's a runway.",
+        "Your employer may add retirement money, but only if you contribute.",
+        "Your pay rise looks great. Your bank deposit looks less exciting.",
+        "Your salary isn't your net worth. Here's the number that shows your fi",
+        "Your savings balance can stay flat while your buying power quietly shr"
+      ],
+      "drafts_other_dates": [],
+      "drafts_other_sample_ids": [
+        "6aed0b4886fe9b83795a373c",
+        "6aed0b41c1e74b84e5b08ade",
+        "6aed0b3ac1e74b84e5b0896e",
+        "6aed0b29f3498efda7564657",
+        "6aed0b22c1e74b84e5b07eef"
+      ],
+      "sent_today": [],
+      "due_today_still_scheduled": [
+        {
+          "id": "6aec0e2f75052a1eb81f8a76",
+          "due_brisbane": "Fri 06 Nov 19:00",
+          "slug": "ai-detectors"
+        }
+      ],
+      "errors": [],
+      "finance_on_this_channel": [
+        {
+          "id": "6aed0b4886fe9b83795a373c",
+          "status": "draft",
+          "first": "Your credit report isn't just a score. Read the details that feed it."
+        },
+        {
+          "id": "6aed0b41c1e74b84e5b08ade",
+          "status": "draft",
+          "first": "The best investing account order starts with what the money needs to do."
+        },
+        {
+          "id": "6aed0b3ac1e74b84e5b0896e",
+          "status": "draft",
+          "first": "Refinancing a student loan can cut interest, but the cheapest-looking offer can still cost"
+        },
+        {
+          "id": "6aed0b29f3498efda7564657",
+          "status": "draft",
+          "first": "Risk tolerance isn't whether you call yourself a bold investor. It's what you can live wit"
+        },
+        {
+          "id": "6aed0b22c1e74b84e5b07eef",
+          "status": "draft",
+          "first": "Five thousand dollars can earn very different interest depending on where you park it."
+        },
+        {
+          "id": "6aed0b1b86fe9b83795a1b2c",
+          "status": "draft",
+          "first": "You can invest in property without buying a whole house or chasing tenants yourself."
+        },
+        {
+          "id": "6aed0b097b7e47e8f4f28f3e",
+          "status": "draft",
+          "first": "Paying the minimum can keep your card current while keeping you in debt for years."
+        },
+        {
+          "id": "6aed0b01f3498efda7563670",
+          "status": "draft",
+          "first": "Your salary isn't your net worth. Here's the number that shows your financial position."
+        },
+        {
+          "id": "6aed0afa07f945cca9281bae",
+          "status": "draft",
+          "first": "A great freelance month isn't permission to spend like every month will match it."
+        },
+        {
+          "id": "6aed0ae9c1e74b84e5b06c3f",
+          "status": "draft",
+          "first": "Selling an investment can create a tax bill, even if you reinvest immediately."
+        },
+        {
+          "id": "6aed0ae107f945cca9281043",
+          "status": "draft",
+          "first": "Your savings balance can stay flat while your buying power quietly shrinks."
+        },
+        {
+          "id": "6aed0adaf3498efda7561bf0",
+          "status": "draft",
+          "first": "Your employer may add retirement money, but only if you contribute."
+        },
+        {
+          "id": "6aed0ac8dbada656bedb4120",
+          "status": "draft",
+          "first": "On a credit card, APR and interest rate usually aren't two separate charges."
+        },
+        {
+          "id": "6aed0ac1c1e74b84e5b05a10",
+          "status": "draft",
+          "first": "Five favourite companies aren't automatically a diversified investment portfolio."
+        },
+        {
+          "id": "6aed0aba07f945cca927fcea",
+          "status": "draft",
+          "first": "Your emergency fund isn't a magic number. It's a runway."
+        },
+        {
+          "id": "6aed0ab17b7e47e8f4f265ed",
+          "status": "draft",
+          "first": "Your pay rise looks great. Your bank deposit looks less exciting."
+        },
+        {
+          "id": "6aed0a9707f945cca927e03c",
+          "status": "draft",
+          "first": "You don't need to guess next month's market to start investing."
+        },
+        {
+          "id": "6aed0a91dbada656bedb282f",
+          "status": "draft",
+          "first": "Two people owe ten grand. Their repayment order changes the cost."
+        },
+        {
+          "id": "6aed0a71dbada656bedae82d",
+          "status": "draft",
+          "first": "A Roth IRA isn't an investment. It's the account holding one."
+        },
+        {
+          "id": "6aecf11ccf99e575e90d196d",
+          "status": "draft",
+          "first": "Your credit score can drop even when you never miss a payment."
+        }
+      ],
+      "status_counts": {
+        "draft": 29,
+        "scheduled": 10
+      },
+      "total_posts_seen": 39
+    },
+    "tiktok_aimyths": {
+      "name": "TikTok @aimyths.explained",
+      "channelId": "6aebf309e29c69a171689652",
+      "scheduled_count": 10,
+      "cap": 10,
+      "free_slots": 0,
+      "scheduled": [
+        {
+          "id": "6aec0e343ddb81d22106de12",
+          "due_brisbane": "Fri 06 Nov 20:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "ai-detectors"
+        },
+        {
+          "id": "6aec1152660b2991f15308e8",
+          "due_brisbane": "Mon 09 Nov 20:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "ai-hands-wrong"
+        },
+        {
+          "id": "6aec127675052a1eb820b30e",
+          "due_brisbane": "Wed 11 Nov 20:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "what-is-a-token"
+        },
+        {
+          "id": "6aec1365660b2991f1536ccf",
+          "due_brisbane": "Fri 13 Nov 20:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "prompt-injection-hidden-text"
+        },
+        {
+          "id": "6aec1464e22643a987919ea0",
+          "due_brisbane": "Sun 15 Nov 20:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "context-window-forgets"
+        },
+        {
+          "id": "6aec15a1660b2991f153e316",
+          "due_brisbane": "Tue 17 Nov 20:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "fractal-art-code-ai"
+        },
+        {
+          "id": "6aec16aae22643a9879215ea",
+          "due_brisbane": "Thu 19 Nov 20:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "offline-ai-old-laptop"
+        },
+        {
+          "id": "6aec18cb660b2991f15488be",
+          "due_brisbane": "Sat 21 Nov 20:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "ollama-vs-lm-studio"
+        },
+        {
+          "id": "6aec19e780f7fd0537f1cfc7",
+          "due_brisbane": "Mon 23 Nov 20:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "ai-upscaling-invents-detail"
+        },
+        {
+          "id": "6aec1b9c75052a1eb822b3e4",
+          "due_brisbane": "Wed 25 Nov 20:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "webgpu-ai-in-browser"
+        }
+      ],
+      "drafts_aimyths_count": 9,
+      "drafts_other_count": 20,
+      "drafts_aimyths": [
+        {
+          "id": "6aec1d5a75052a1eb8233ac9",
+          "due_brisbane": "Fri 27 Nov 20:00",
+          "dueAt_raw": "2026-11-27T10:00:00.000Z",
+          "slug": "no-code-ai-agent",
+          "first_line": "No-code AI agent in 3 blocks: trigger, tools, guardrails 🤖 #AI #aiagents #nocode #automation #techtok"
+        },
+        {
+          "id": "6aec1e1ae22643a98793f640",
+          "due_brisbane": "Sun 29 Nov 20:00",
+          "dueAt_raw": "2026-11-29T10:00:00.000Z",
+          "slug": "local-ai-voice-cloning",
+          "first_line": "AI voice cloning can work from just seconds of audio ⚠️ Consent + safe word matter. #AI #voicecloning #deepfake #scamale"
+        },
+        {
+          "id": "6aec1e2c7877e0eab27aa778",
+          "due_brisbane": "Tue 01 Dec 20:00",
+          "dueAt_raw": "2026-12-01T10:00:00.000Z",
+          "slug": "ai-noise-removal-phone",
+          "first_line": "Remove background noise from phone video with free AI — medium setting only 🎙️ #AI #audiotips #videoediting #techtok #co"
+        },
+        {
+          "id": "6aec1e4f80f7fd0537f354db",
+          "due_brisbane": "Thu 03 Dec 20:00",
+          "dueAt_raw": "2026-12-03T10:00:00.000Z",
+          "slug": "ai-spreadsheet-automation",
+          "first_line": "Use ChatGPT for Excel formulas — don't let AI edit the cells themselves 📊 #AI #excel #googlesheets #chatgpt #techtok"
+        },
+        {
+          "id": "6aec1e7875052a1eb8237cf8",
+          "due_brisbane": "Sat 05 Dec 20:00",
+          "dueAt_raw": "2026-12-05T10:00:00.000Z",
+          "slug": "pdf-to-podcast-ai",
+          "first_line": "PDF to podcast AI isn't reading aloud — it writes a new script first 🎧 #AI #notebooklm #podcast #studytok #techtok"
+        },
+        {
+          "id": "6aec1eca660b2991f1564c72",
+          "due_brisbane": "Mon 07 Dec 20:00",
+          "dueAt_raw": "2026-12-07T10:00:00.000Z",
+          "slug": "hidden-cost-free-ai-tools",
+          "first_line": "Does ChatGPT train on your chats? Free AI still costs data + limits 💸 #AI #privacy #chatgpt #techtok #learnontiktok"
+        },
+        {
+          "id": "6aec1f107877e0eab27ae8fd",
+          "due_brisbane": "Wed 09 Dec 20:00",
+          "dueAt_raw": "2026-12-09T10:00:00.000Z",
+          "slug": "ai-reads-error-messages",
+          "first_line": "Don't just say 'fix this' — make AI explain your error message first 🧑‍💻 #AI #coding #programming #techtok #learntocode"
+        },
+        {
+          "id": "6aec1f5180f7fd0537f3a491",
+          "due_brisbane": "Fri 11 Dec 20:00",
+          "dueAt_raw": "2026-12-11T10:00:00.000Z",
+          "slug": "ai-vs-photoshop-bg-removal",
+          "first_line": "AI background remover vs Photoshop hard cases: hair, glass, black cat ✂️ #AI #photoshop #photoediting #techtok #designto"
+        },
+        {
+          "id": "6aec1fa73ddb81d2210b3c62",
+          "due_brisbane": "Sun 13 Dec 20:00",
+          "dueAt_raw": "2026-12-13T10:00:00.000Z",
+          "slug": "recommendation-algorithms-profile",
+          "first_line": "How the TikTok algorithm profiles you — usually without listening 🐱 #AI #algorithm #fyp #techtok #learnontiktok"
+        }
+      ],
+      "drafts_other_topics": [
+        "A Roth IRA isn't an investment. It's the account holding one. Save thi",
+        "A great freelance month isn't permission to spend like every month wil",
+        "Five favourite companies aren't automatically a diversified investment",
+        "Five thousand dollars can earn very different interest depending on wh",
+        "On a credit card, APR and interest rate usually aren't two separate ch",
+        "Paying the minimum can keep your card current while keeping you in deb",
+        "Refinancing a student loan can cut interest, but the cheapest-looking ",
+        "Risk tolerance isn't whether you call yourself a bold investor. It's w",
+        "Selling an investment can create a tax bill, even if you reinvest imme",
+        "The best investing account order starts with what the money needs to d",
+        "Two people owe ten grand. Their repayment order changes the cost. Save",
+        "You can invest in property without buying a whole house or chasing ten",
+        "You don't need to guess next month's market to start investing. Save t",
+        "Your credit report isn't just a score. Read the details that feed it. ",
+        "Your credit score can drop even when you never miss a payment.",
+        "Your emergency fund isn't a magic number. It's a runway. Save this, to",
+        "Your employer may add retirement money, but only if you contribute. Sa",
+        "Your pay rise looks great. Your bank deposit looks less exciting. Save",
+        "Your salary isn't your net worth. Here's the number that shows your fi",
+        "Your savings balance can stay flat while your buying power quietly shr"
+      ],
+      "drafts_other_dates": [],
+      "drafts_other_sample_ids": [
+        "6aed0b4ac1e74b84e5b09211",
+        "6aed0b4307f945cca92839f5",
+        "6aed0b3bdbada656bedb7b81",
+        "6aed0b2cf3498efda756482c",
+        "6aed0b24c1e74b84e5b07f57"
+      ],
+      "sent_today": [],
+      "due_today_still_scheduled": [
+        {
+          "id": "6aec0e343ddb81d22106de12",
+          "due_brisbane": "Fri 06 Nov 20:00",
+          "slug": "ai-detectors"
+        }
+      ],
+      "errors": [],
+      "finance_on_this_channel": [
+        {
+          "id": "6aed0b4ac1e74b84e5b09211",
+          "status": "draft",
+          "first": "Your credit report isn't just a score. Read the details that feed it. Save this, review on"
+        },
+        {
+          "id": "6aed0b4307f945cca92839f5",
+          "status": "draft",
+          "first": "The best investing account order starts with what the money needs to do. Save this, list y"
+        },
+        {
+          "id": "6aed0b3bdbada656bedb7b81",
+          "status": "draft",
+          "first": "Refinancing a student loan can cut interest, but the cheapest-looking offer can still cost"
+        },
+        {
+          "id": "6aed0b2cf3498efda756482c",
+          "status": "draft",
+          "first": "Risk tolerance isn't whether you call yourself a bold investor. It's what you can live wit"
+        },
+        {
+          "id": "6aed0b24c1e74b84e5b07f57",
+          "status": "draft",
+          "first": "Five thousand dollars can earn very different interest depending on where you park it. Sav"
+        },
+        {
+          "id": "6aed0b1ddbada656bedb6e87",
+          "status": "draft",
+          "first": "You can invest in property without buying a whole house or chasing tenants yourself. Save "
+        },
+        {
+          "id": "6aed0b0b07f945cca9282150",
+          "status": "draft",
+          "first": "Paying the minimum can keep your card current while keeping you in debt for years. Save th"
+        },
+        {
+          "id": "6aed0b0386fe9b83795a10b8",
+          "status": "draft",
+          "first": "Your salary isn't your net worth. Here's the number that shows your financial position. Sa"
+        },
+        {
+          "id": "6aed0afcc1e74b84e5b074d7",
+          "status": "draft",
+          "first": "A great freelance month isn't permission to spend like every month will match it. Save thi"
+        },
+        {
+          "id": "6aed0aebdbada656bedb548a",
+          "status": "draft",
+          "first": "Selling an investment can create a tax bill, even if you reinvest immediately. Save this, "
+        },
+        {
+          "id": "6aed0ae4dbada656bedb4ea5",
+          "status": "draft",
+          "first": "Your savings balance can stay flat while your buying power quietly shrinks. Save this, che"
+        },
+        {
+          "id": "6aed0adc86fe9b837959fe04",
+          "status": "draft",
+          "first": "Your employer may add retirement money, but only if you contribute. Save this, find your f"
+        },
+        {
+          "id": "6aed0ac97b7e47e8f4f26f93",
+          "status": "draft",
+          "first": "On a credit card, APR and interest rate usually aren't two separate charges. Save this, ch"
+        },
+        {
+          "id": "6aed0ac3f3498efda75614af",
+          "status": "draft",
+          "first": "Five favourite companies aren't automatically a diversified investment portfolio. Save thi"
+        },
+        {
+          "id": "6aed0abbdbada656bedb3d72",
+          "status": "draft",
+          "first": "Your emergency fund isn't a magic number. It's a runway. Save this, total one month of ess"
+        },
+        {
+          "id": "6aed0aa1f3498efda75604e6",
+          "status": "draft",
+          "first": "Your pay rise looks great. Your bank deposit looks less exciting. Save this, label every d"
+        },
+        {
+          "id": "6aed0a9986fe9b837959d3a0",
+          "status": "draft",
+          "first": "You don't need to guess next month's market to start investing. Save this, check your fees"
+        },
+        {
+          "id": "6aed0a9286fe9b837959cc74",
+          "status": "draft",
+          "first": "Two people owe ten grand. Their repayment order changes the cost. Save this, list each bal"
+        },
+        {
+          "id": "6aed0a737b7e47e8f4f21b3e",
+          "status": "draft",
+          "first": "A Roth IRA isn't an investment. It's the account holding one. Save this, compare two provi"
+        },
+        {
+          "id": "6aecf11d5a4f8c0d3fa644ac",
+          "status": "draft",
+          "first": "Your credit score can drop even when you never miss a payment."
+        }
+      ],
+      "status_counts": {
+        "draft": 29,
+        "scheduled": 10
+      },
+      "total_posts_seen": 39
+    },
+    "youtube_hounered": {
+      "name": "YouTube you first/@AIMythsExplained (formerly @HouneredSociety)",
+      "channelId": "6aecdf5ae29c69a17174e04b",
+      "scheduled_count": 10,
+      "cap": 10,
+      "free_slots": 0,
+      "scheduled": [
+        {
+          "id": "6aece0dcfb4f34c06a7e8d82",
+          "due_brisbane": "Fri 06 Nov 19:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "ai-detectors"
+        },
+        {
+          "id": "6aece0e1fb4f34c06a7e902b",
+          "due_brisbane": "Mon 09 Nov 19:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "ai-hands-wrong"
+        },
+        {
+          "id": "6aece0e5518b77a52494ccea",
+          "due_brisbane": "Wed 11 Nov 19:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "what-is-a-token"
+        },
+        {
+          "id": "6aece0ea9f2731311a676a05",
+          "due_brisbane": "Fri 13 Nov 19:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "prompt-injection-hidden-text"
+        },
+        {
+          "id": "6aece0fd26d4080d86d2820d",
+          "due_brisbane": "Sun 15 Nov 19:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "context-window-forgets"
+        },
+        {
+          "id": "6aece102fb4f34c06a7e9f33",
+          "due_brisbane": "Tue 17 Nov 19:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "fractal-art-code-ai"
+        },
+        {
+          "id": "6aece106fb4f34c06a7ea091",
+          "due_brisbane": "Thu 19 Nov 19:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "offline-ai-old-laptop"
+        },
+        {
+          "id": "6aece10a26d4080d86d285df",
+          "due_brisbane": "Sat 21 Nov 19:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "ollama-vs-lm-studio"
+        },
+        {
+          "id": "6aece112fb4f34c06a7ea50c",
+          "due_brisbane": "Mon 23 Nov 19:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "ai-upscaling-invents-detail"
+        },
+        {
+          "id": "6aece117fb4f34c06a7ea697",
+          "due_brisbane": "Wed 25 Nov 19:00",
+          "shareMode": "customScheduled",
+          "kind": "aimyths",
+          "slug_or_first_line": "webgpu-ai-in-browser"
+        }
+      ],
+      "drafts_aimyths_count": 9,
+      "drafts_other_count": 20,
+      "drafts_aimyths": [
+        {
+          "id": "6aece120845dce9f7664fa90",
+          "due_brisbane": "Fri 27 Nov 19:00",
+          "dueAt_raw": "2026-11-27T09:00:00.000Z",
+          "slug": "no-code-ai-agent",
+          "first_line": "Want a no-code AI agent? You need three blocks: a trigger, tools, and guardrails."
+        },
+        {
+          "id": "6aece126ef862e889be7e101",
+          "due_brisbane": "Sun 29 Nov 19:00",
+          "dueAt_raw": "2026-11-29T09:00:00.000Z",
+          "slug": "local-ai-voice-cloning",
+          "first_line": "AI voice cloning can copy a voice from a short sample — some open-source models even run locally."
+        },
+        {
+          "id": "6aece12aef862e889be7e2ad",
+          "due_brisbane": "Tue 01 Dec 19:00",
+          "dueAt_raw": "2026-12-01T09:00:00.000Z",
+          "slug": "ai-noise-removal-phone",
+          "first_line": "How do you remove background noise from a phone video? AI speech models keep voice patterns and turn the rest down."
+        },
+        {
+          "id": "6aece12f845dce9f7664ffa9",
+          "due_brisbane": "Thu 03 Dec 19:00",
+          "dueAt_raw": "2026-12-03T09:00:00.000Z",
+          "slug": "ai-spreadsheet-automation",
+          "first_line": "Want ChatGPT Excel formulas? Ask AI to write the formula or script — don't let it rewrite your cell values."
+        },
+        {
+          "id": "6aece1379f2731311a678da7",
+          "due_brisbane": "Sat 05 Dec 19:00",
+          "dueAt_raw": "2026-12-05T09:00:00.000Z",
+          "slug": "pdf-to-podcast-ai",
+          "first_line": "PDF to podcast AI (e.g. NotebookLM Audio Overviews) summarises, rewrites as a host chat, then synthesises voices."
+        },
+        {
+          "id": "6aece13c845dce9f766503af",
+          "due_brisbane": "Mon 07 Dec 19:00",
+          "dueAt_raw": "2026-12-07T09:00:00.000Z",
+          "slug": "hidden-cost-free-ai-tools",
+          "first_line": "Does ChatGPT train on your chats? Eligible personal accounts can turn off \"Improve the model for everyone\"; Gemini has K"
+        },
+        {
+          "id": "6aece1409f2731311a67914d",
+          "due_brisbane": "Wed 09 Dec 19:00",
+          "dueAt_raw": "2026-12-09T09:00:00.000Z",
+          "slug": "ai-reads-error-messages",
+          "first_line": "Want AI to explain an error message? Paste the full traceback plus what you were doing — then ask what it means before a"
+        },
+        {
+          "id": "6aece144fb4f34c06a7eb850",
+          "due_brisbane": "Fri 11 Dec 19:00",
+          "dueAt_raw": "2026-12-11T09:00:00.000Z",
+          "slug": "ai-vs-photoshop-bg-removal",
+          "first_line": "AI background remover vs Photoshop: hair, glass, and low-contrast subjects still break one-click tools."
+        },
+        {
+          "id": "6aece1489f2731311a6794e2",
+          "due_brisbane": "Sun 13 Dec 19:00",
+          "dueAt_raw": "2026-12-13T09:00:00.000Z",
+          "slug": "recommendation-algorithms-profile",
+          "first_line": "How does the TikTok algorithm work? Mostly watch time, replays, skips and likes, and usually not your microphone."
+        }
+      ],
+      "drafts_other_topics": [
+        "A Roth IRA isn't an investment. It's the account holding one.",
+        "A great freelance month isn't permission to spend like every month wil",
+        "Five favourite companies aren't automatically a diversified investment",
+        "Five thousand dollars can earn very different interest depending on wh",
+        "On a credit card, APR and interest rate usually aren't two separate ch",
+        "Paying the minimum can keep your card current while keeping you in deb",
+        "Refinancing a student loan can cut interest, but the cheapest-looking ",
+        "Risk tolerance isn't whether you call yourself a bold investor. It's w",
+        "Selling an investment can create a tax bill, even if you reinvest imme",
+        "The best investing account order starts with what the money needs to d",
+        "Two people owe ten grand. Their repayment order changes the cost.",
+        "You can invest in property without buying a whole house or chasing ten",
+        "You don't need to guess next month's market to start investing.",
+        "Your credit report isn't just a score. Read the details that feed it.",
+        "Your credit score can drop even when you never miss a payment.",
+        "Your emergency fund isn't a magic number. It's a runway.",
+        "Your employer may add retirement money, but only if you contribute.",
+        "Your pay rise looks great. Your bank deposit looks less exciting.",
+        "Your salary isn't your net worth. Here's the number that shows your fi",
+        "Your savings balance can stay flat while your buying power quietly shr"
+      ],
+      "drafts_other_dates": [],
+      "drafts_other_sample_ids": [
+        "6aed0b4786fe9b83795a3710",
+        "6aed0b40dbada656bedb7cae",
+        "6aed0b3a7b7e47e8f4f2a0ef",
+        "6aed0b29dbada656bedb72bb",
+        "6aed0b207b7e47e8f4f296c0"
+      ],
+      "sent_today": [],
+      "due_today_still_scheduled": [
+        {
+          "id": "6aece0dcfb4f34c06a7e8d82",
+          "due_brisbane": "Fri 06 Nov 19:00",
+          "slug": "ai-detectors"
+        }
+      ],
+      "errors": [],
+      "finance_on_this_channel": [
+        {
+          "id": "6aed0b4786fe9b83795a3710",
+          "status": "draft",
+          "first": "Your credit report isn't just a score. Read the details that feed it."
+        },
+        {
+          "id": "6aed0b40dbada656bedb7cae",
+          "status": "draft",
+          "first": "The best investing account order starts with what the money needs to do."
+        },
+        {
+          "id": "6aed0b3a7b7e47e8f4f2a0ef",
+          "status": "draft",
+          "first": "Refinancing a student loan can cut interest, but the cheapest-looking offer can still cost"
+        },
+        {
+          "id": "6aed0b29dbada656bedb72bb",
+          "status": "draft",
+          "first": "Risk tolerance isn't whether you call yourself a bold investor. It's what you can live wit"
+        },
+        {
+          "id": "6aed0b207b7e47e8f4f296c0",
+          "status": "draft",
+          "first": "Five thousand dollars can earn very different interest depending on where you park it."
+        },
+        {
+          "id": "6aed0b1a86fe9b83795a1af7",
+          "status": "draft",
+          "first": "You can invest in property without buying a whole house or chasing tenants yourself."
+        },
+        {
+          "id": "6aed0b0686fe9b83795a118e",
+          "status": "draft",
+          "first": "Paying the minimum can keep your card current while keeping you in debt for years."
+        },
+        {
+          "id": "6aed0b027b7e47e8f4f28a85",
+          "status": "draft",
+          "first": "Your salary isn't your net worth. Here's the number that shows your financial position."
+        },
+        {
+          "id": "6aed0af9dbada656bedb61da",
+          "status": "draft",
+          "first": "A great freelance month isn't permission to spend like every month will match it."
+        },
+        {
+          "id": "6aed0ae986fe9b83795a03f1",
+          "status": "draft",
+          "first": "Selling an investment can create a tax bill, even if you reinvest immediately."
+        },
+        {
+          "id": "6aed0ae1f3498efda756216a",
+          "status": "draft",
+          "first": "Your savings balance can stay flat while your buying power quietly shrinks."
+        },
+        {
+          "id": "6aed0ada86fe9b837959fd48",
+          "status": "draft",
+          "first": "Your employer may add retirement money, but only if you contribute."
+        },
+        {
+          "id": "6aed0ac87b7e47e8f4f26f1b",
+          "status": "draft",
+          "first": "On a credit card, APR and interest rate usually aren't two separate charges."
+        },
+        {
+          "id": "6aed0abfc1e74b84e5b056ce",
+          "status": "draft",
+          "first": "Five favourite companies aren't automatically a diversified investment portfolio."
+        },
+        {
+          "id": "6aed0ab97b7e47e8f4f269f7",
+          "status": "draft",
+          "first": "Your emergency fund isn't a magic number. It's a runway."
+        },
+        {
+          "id": "6aed0a9df3498efda75602a4",
+          "status": "draft",
+          "first": "Your pay rise looks great. Your bank deposit looks less exciting."
+        },
+        {
+          "id": "6aed0a97dbada656bedb2ddc",
+          "status": "draft",
+          "first": "You don't need to guess next month's market to start investing."
+        },
+        {
+          "id": "6aed0a91f3498efda755f2ec",
+          "status": "draft",
+          "first": "Two people owe ten grand. Their repayment order changes the cost."
+        },
+        {
+          "id": "6aed0a71425be630832f3687",
+          "status": "draft",
+          "first": "A Roth IRA isn't an investment. It's the account holding one."
+        },
+        {
+          "id": "6aecf11a94067731a4209f2d",
+          "status": "draft",
+          "first": "Your credit score can drop even when you never miss a payment."
+        }
+      ],
+      "status_counts": {
+        "draft": 29,
+        "sent": 1,
+        "scheduled": 10
+      },
+      "total_posts_seen": 40
+    }
+  },
+  "collisions_with_aimyths_slots": [],
+  "finance_on_aimyths_channels": {
+    "youtube_aimyths": [
+      {
+        "id": "6aed0b4886fe9b83795a373c",
+        "status": "draft",
+        "first": "Your credit report isn't just a score. Read the details that feed it."
+      },
+      {
+        "id": "6aed0b41c1e74b84e5b08ade",
+        "status": "draft",
+        "first": "The best investing account order starts with what the money needs to do."
+      },
+      {
+        "id": "6aed0b3ac1e74b84e5b0896e",
+        "status": "draft",
+        "first": "Refinancing a student loan can cut interest, but the cheapest-looking offer can still cost"
+      },
+      {
+        "id": "6aed0b29f3498efda7564657",
+        "status": "draft",
+        "first": "Risk tolerance isn't whether you call yourself a bold investor. It's what you can live wit"
+      },
+      {
+        "id": "6aed0b22c1e74b84e5b07eef",
+        "status": "draft",
+        "first": "Five thousand dollars can earn very different interest depending on where you park it."
+      },
+      {
+        "id": "6aed0b1b86fe9b83795a1b2c",
+        "status": "draft",
+        "first": "You can invest in property without buying a whole house or chasing tenants yourself."
+      },
+      {
+        "id": "6aed0b097b7e47e8f4f28f3e",
+        "status": "draft",
+        "first": "Paying the minimum can keep your card current while keeping you in debt for years."
+      },
+      {
+        "id": "6aed0b01f3498efda7563670",
+        "status": "draft",
+        "first": "Your salary isn't your net worth. Here's the number that shows your financial position."
+      },
+      {
+        "id": "6aed0afa07f945cca9281bae",
+        "status": "draft",
+        "first": "A great freelance month isn't permission to spend like every month will match it."
+      },
+      {
+        "id": "6aed0ae9c1e74b84e5b06c3f",
+        "status": "draft",
+        "first": "Selling an investment can create a tax bill, even if you reinvest immediately."
+      },
+      {
+        "id": "6aed0ae107f945cca9281043",
+        "status": "draft",
+        "first": "Your savings balance can stay flat while your buying power quietly shrinks."
+      },
+      {
+        "id": "6aed0adaf3498efda7561bf0",
+        "status": "draft",
+        "first": "Your employer may add retirement money, but only if you contribute."
+      },
+      {
+        "id": "6aed0ac8dbada656bedb4120",
+        "status": "draft",
+        "first": "On a credit card, APR and interest rate usually aren't two separate charges."
+      },
+      {
+        "id": "6aed0ac1c1e74b84e5b05a10",
+        "status": "draft",
+        "first": "Five favourite companies aren't automatically a diversified investment portfolio."
+      },
+      {
+        "id": "6aed0aba07f945cca927fcea",
+        "status": "draft",
+        "first": "Your emergency fund isn't a magic number. It's a runway."
+      },
+      {
+        "id": "6aed0ab17b7e47e8f4f265ed",
+        "status": "draft",
+        "first": "Your pay rise looks great. Your bank deposit looks less exciting."
+      },
+      {
+        "id": "6aed0a9707f945cca927e03c",
+        "status": "draft",
+        "first": "You don't need to guess next month's market to start investing."
+      },
+      {
+        "id": "6aed0a91dbada656bedb282f",
+        "status": "draft",
+        "first": "Two people owe ten grand. Their repayment order changes the cost."
+      },
+      {
+        "id": "6aed0a71dbada656bedae82d",
+        "status": "draft",
+        "first": "A Roth IRA isn't an investment. It's the account holding one."
+      },
+      {
+        "id": "6aecf11ccf99e575e90d196d",
+        "status": "draft",
+        "first": "Your credit score can drop even when you never miss a payment."
+      }
+    ],
+    "tiktok_aimyths": [
+      {
+        "id": "6aed0b4ac1e74b84e5b09211",
+        "status": "draft",
+        "first": "Your credit report isn't just a score. Read the details that feed it. Save this, review on"
+      },
+      {
+        "id": "6aed0b4307f945cca92839f5",
+        "status": "draft",
+        "first": "The best investing account order starts with what the money needs to do. Save this, list y"
+      },
+      {
+        "id": "6aed0b3bdbada656bedb7b81",
+        "status": "draft",
+        "first": "Refinancing a student loan can cut interest, but the cheapest-looking offer can still cost"
+      },
+      {
+        "id": "6aed0b2cf3498efda756482c",
+        "status": "draft",
+        "first": "Risk tolerance isn't whether you call yourself a bold investor. It's what you can live wit"
+      },
+      {
+        "id": "6aed0b24c1e74b84e5b07f57",
+        "status": "draft",
+        "first": "Five thousand dollars can earn very different interest depending on where you park it. Sav"
+      },
+      {
+        "id": "6aed0b1ddbada656bedb6e87",
+        "status": "draft",
+        "first": "You can invest in property without buying a whole house or chasing tenants yourself. Save "
+      },
+      {
+        "id": "6aed0b0b07f945cca9282150",
+        "status": "draft",
+        "first": "Paying the minimum can keep your card current while keeping you in debt for years. Save th"
+      },
+      {
+        "id": "6aed0b0386fe9b83795a10b8",
+        "status": "draft",
+        "first": "Your salary isn't your net worth. Here's the number that shows your financial position. Sa"
+      },
+      {
+        "id": "6aed0afcc1e74b84e5b074d7",
+        "status": "draft",
+        "first": "A great freelance month isn't permission to spend like every month will match it. Save thi"
+      },
+      {
+        "id": "6aed0aebdbada656bedb548a",
+        "status": "draft",
+        "first": "Selling an investment can create a tax bill, even if you reinvest immediately. Save this, "
+      },
+      {
+        "id": "6aed0ae4dbada656bedb4ea5",
+        "status": "draft",
+        "first": "Your savings balance can stay flat while your buying power quietly shrinks. Save this, che"
+      },
+      {
+        "id": "6aed0adc86fe9b837959fe04",
+        "status": "draft",
+        "first": "Your employer may add retirement money, but only if you contribute. Save this, find your f"
+      },
+      {
+        "id": "6aed0ac97b7e47e8f4f26f93",
+        "status": "draft",
+        "first": "On a credit card, APR and interest rate usually aren't two separate charges. Save this, ch"
+      },
+      {
+        "id": "6aed0ac3f3498efda75614af",
+        "status": "draft",
+        "first": "Five favourite companies aren't automatically a diversified investment portfolio. Save thi"
+      },
+      {
+        "id": "6aed0abbdbada656bedb3d72",
+        "status": "draft",
+        "first": "Your emergency fund isn't a magic number. It's a runway. Save this, total one month of ess"
+      },
+      {
+        "id": "6aed0aa1f3498efda75604e6",
+        "status": "draft",
+        "first": "Your pay rise looks great. Your bank deposit looks less exciting. Save this, label every d"
+      },
+      {
+        "id": "6aed0a9986fe9b837959d3a0",
+        "status": "draft",
+        "first": "You don't need to guess next month's market to start investing. Save this, check your fees"
+      },
+      {
+        "id": "6aed0a9286fe9b837959cc74",
+        "status": "draft",
+        "first": "Two people owe ten grand. Their repayment order changes the cost. Save this, list each bal"
+      },
+      {
+        "id": "6aed0a737b7e47e8f4f21b3e",
+        "status": "draft",
+        "first": "A Roth IRA isn't an investment. It's the account holding one. Save this, compare two provi"
+      },
+      {
+        "id": "6aecf11d5a4f8c0d3fa644ac",
+        "status": "draft",
+        "first": "Your credit score can drop even when you never miss a payment."
+      }
+    ],
+    "summary": "YES — 20 personal-finance draft posts sit on each of AI-Myths YT and TikTok (and also on HS). None are scheduled. None have dueAt set."
+  },
+  "promote_job_risk": {
+    "routine": "Promote AI-Myths Buffer drafts (AGI-created, ~20:30 Brisbane daily)",
+    "non_aimyths_drafts_on_aimyths_channels_count": 40,
+    "risk": "HIGH if the job promotes \"next draft by dueAt or creation order\" without filtering. Finance drafts currently have null dueAt; AI-Myths drafts #10-18 have dated dueAt — so dueAt-sorted promote of drafts WITH dueAt is safer. Creation-order or unfiltered list_posts draft promote could pick finance.",
+    "distinguishable": {
+      "by_batch_status_id": true,
+      "by_shorts_blob_url": true,
+      "by_dueAt": "partial — finance drafts have null dueAt; aimyths drafts have dates",
+      "by_text_topic": true
+    },
+    "recommendation": "Promote only post IDs listed in BATCH-STATUS.md (or assets with /shorts/ blob). Never promote undated drafts on these channels."
+  },
+  "releases_md": "<ask the user for …>",
+  "pagination_note": "Fetched 118 unique posts across list_posts pages + drafts-only query; pageInfos=[{'startCursor': 'YjNWdVpHVm1hVzVsWkE9PTphVFpoWldRd1lqUmhZekZsTnpSaU9EUmxOV0l3T1RJeE1RPT0=', 'endCursor': 'WkRFM09UWXhNVGt5TURBd01EQT06YVRaaFpXTXhaVEpqTnpnM04yVXdaV0ZpTWpkaFlUYzNPQT09', 'hasPreviousPage': False, 'hasNextPage': True}, {'startCursor': 'WkRFM09UWXlPRGcwTURBd01EQT06YVRaaFpXTmxNVEptT0RRMVpHTmxPV1kzTmpZMFptWmhPUT09', 'endCursor': 'WkRFM09UY3hOVFl3TURBd01EQT06YVRaaFpXTXhabUUzTTJSa1lqZ3haREl5TVRCaU0yTTJNZz09', 'hasPreviousPage': False, 'hasNextPage': False}, {'startCursor': 'WkRFM09UTTVNVGs0TVRnMk56VT06YVRaaFpXUXdZalJoWXpGbE56UmlPRFJsTldJd09USXhNUT09', 'endCursor': 'WkRFM09UTTROVGc0T1RZMk1EUT06YVRaaFpXTXhaRFV3T0RCbU4yWmtNRFV6TjJZek1UWTNOZz09', 'hasPreviousPage': False, 'hasNextPage': False}]"
+}

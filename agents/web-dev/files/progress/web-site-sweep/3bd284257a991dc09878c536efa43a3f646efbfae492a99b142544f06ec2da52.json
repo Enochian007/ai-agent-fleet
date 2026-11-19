@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "web-site-sweep",
+  "period": "2026-11-03",
+  "observed_at": "2026-11-03T06:51:52+10:00",
+  "work_id": "daily-site-health-sweep",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "Inventory holds one project, quantumapp, with no declared public paths or log surfaces, so there was nothing in scope to probe; digest written saying so.",
+  "artifacts": [
+    "health/health-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "Member answers the open web-inventory-refresh card naming quantumapp's code root or retiring it; web-inventory-refresh then declares paths for the sweep",
+  "next_check": "2026-11-04",
+  "verified_artifacts": [
+    {
+      "path": "health/health-latest.md",
+      "sha256": "c8823a6602fdf4212e9b5a30f82d0c9b284cabb36849a1ca884886e334112c67"
+    }
+  ]
+}

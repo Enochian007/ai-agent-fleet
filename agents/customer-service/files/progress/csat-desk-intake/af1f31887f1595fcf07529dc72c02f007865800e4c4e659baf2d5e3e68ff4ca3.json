@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "routine": "csat-desk-intake",
+  "period": "2026-10",
+  "observed_at": "2026-10-23T13:00:00+11:00",
+  "work_id": "first-run-install",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Strategy folder written from Dan's public demos, two public channels confirmed empty, eight cards seeded, dashboard built, schedule written for the parent to register",
+  "artifacts": [
+    "strategy/product.md",
+    "strategy/channels.md",
+    "strategy/themes.md",
+    "strategy/policy-limits.md",
+    "strategy/tone.md",
+    "tickets/tickets-latest.md",
+    "dashboard/index.html",
+    "schedule-commands.txt"
+  ],
+  "blockers": [
+    {
+      "key": "support-mailbox-missing",
+      "step": "channels",
+      "kind": "access",
+      "owner": "member",
+      "evidence": "strategy/channels.md",
+      "verified_at": "2026-10-23",
+      "next_action": "Dan names a support mailbox and signs in to it on this computer",
+      "next_check": "2026-10-26"
+    }
+  ],
+  "next_action": "Dan reads the triage and corrects or confirms the severity rules; parent registers the eight recurring tasks",
+  "next_check": "2026-10-26",
+  "verified_artifacts": [
+    {
+      "path": "strategy/product.md",
+      "sha256": "76dff34ec50b61ed238d0684c43f7e04def452d809bae550e9941cbb4cf50f42"
+    },
+    {
+      "path": "strategy/channels.md",
+      "sha256": "dcc3ee6e9736ab462de08d21cd6ef04acbe010cf8fa8eb051fa45392e1dd367f"
+    },
+    {
+      "path": "strategy/themes.md",
+      "sha256": "014ecae1225e45ea399b9a980b6adff0b3e791dd5ce67f807da00394f99d9a94"
+    },
+    {
+      "path": "strategy/policy-limits.md",
+      "sha256": "02cb20406ed304ef065cb0e3ac32fbfc684cee0a0604642fbb5e3490092fbbcc"
+    },
+    {
+      "path": "strategy/tone.md",
+      "sha256": "59c75c28e18be53cfe9494bb178fd7649b44da16ac8e06e9cd4a88c30ad471a2"
+    },
+    {
+      "path": "tickets/tickets-latest.md",
+      "sha256": "41f82bcf17143ce4d7c156ce41e29e09afbe47bcc2121b977c2687ad429f7def"
+    },
+    {
+      "path": "dashboard/index.html",
+      "sha256": "7e210e8dd534b4b0c6ee6ce8ab3667dd7024f7feeb1817bc5e4697bff209f495"
+    },
+    {
+      "path": "schedule-commands.txt",
+      "sha256": "dfa0c583904390769665ac8d2455284c6a3a4bec4a09f2d467b8719827a40423"
+    }
+  ]
+}

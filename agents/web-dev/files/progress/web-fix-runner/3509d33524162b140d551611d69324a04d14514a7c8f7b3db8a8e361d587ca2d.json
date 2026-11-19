@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "routine": "web-fix-runner",
+  "period": "2026-11-05",
+  "observed_at": "2026-11-05T08:28:54+10:00",
+  "work_id": "fix-runner-next-card",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unknown",
+  "summary": "web-standup marked no card next on board/board.json (29 cards, none of type fix open), so no change was drafted.",
+  "artifacts": [],
+  "blockers": [],
+  "next_action": "web-standup marks a fix card next; web-fix-runner drafts it on the next eligible weekday",
+  "next_check": "2026-11-06",
+  "verified_artifacts": []
+}

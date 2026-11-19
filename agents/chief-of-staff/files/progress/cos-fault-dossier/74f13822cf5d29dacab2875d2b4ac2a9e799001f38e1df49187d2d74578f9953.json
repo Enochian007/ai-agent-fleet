@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "routine": "cos-fault-dossier",
+  "period": "2026-11-03",
+  "observed_at": "2026-11-03T14:47:00+10:00",
+  "work_id": "fleet-fault-diagnosis",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Closed two Web Dev Employee silent-stop faults on their first ok records, so tomorrow's brief drops them",
+  "artifacts": [
+    "dossiers/dossier-web-dev-employee--web-standup--silent-stop.md",
+    "fleet/inbox.jsonl"
+  ],
+  "blockers": [],
+  "next_action": "cos-fleet-reconcile folds the two resolutions tomorrow; web-weekly-report checked after its first Friday fire 2026-11-06",
+  "next_check": "2026-11-04",
+  "verified_artifacts": [
+    {
+      "path": "dossiers/dossier-web-dev-employee--web-standup--silent-stop.md",
+      "sha256": "e5fd7c94c7ed8f94f1ca9187b0a9c3579cb331eb537e821bb98e14cc831c1a7d"
+    },
+    {
+      "path": "fleet/inbox.jsonl",
+      "sha256": "c335039dce79aca6604cbe435ea97a137e90d9b67d1d38af3c724ee363c1514d"
+    }
+  ]
+}

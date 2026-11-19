@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "routine": "ads-build-desk",
+  "period": "2026-11-09",
+  "observed_at": "2026-11-09T09:40:00+10:00",
+  "work_id": "build-desk-queue",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unknown",
+  "summary": "Board unchanged since 2026-11-06: no card owned by the build desk is workable; all wait on the member's offer, landing page, ad account or daily cap.",
+  "artifacts": [],
+  "blockers": [],
+  "next_action": "Member records offer, landing URL, ad account and daily cap in plan files (cards C-006, C-003, C-002); build desk resumes next weekday",
+  "next_check": "2026-11-10",
+  "verified_artifacts": []
+}

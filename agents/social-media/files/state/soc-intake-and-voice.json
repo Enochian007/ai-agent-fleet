@@ -1,0 +1,63 @@
+{
+ "last_period": "2026-11",
+ "started": "2026-11-02T13:50:31+10:00",
+ "complete": true,
+ "progress": [
+  "evidence-read",
+  "slots-seeded",
+  "drift-checked",
+  "kit-checked"
+ ],
+ "recipes": [],
+ "assumptions": [
+  "monthly pass run as a same day catch up at 13:51 Australia/Brisbane after the Sydney time registration skipped the 12:55 fire",
+  "no scorecard exists yet (soc-performance-review has never run), so no plan, pillar or voice file was changed; slots follow the intake pattern",
+  "publish allow list in plan/channels.md is still empty, so nothing publishes; that is the shipped state, not a fault",
+  "registered jobs could not be listed from inside the kit; soc-calendar-standup, soc-publish-run, soc-engagement-sweep and soc-performance-review have no run record at all, so their registration is unconfirmed",
+  "all eleven voice sample permalinks still listed by the DEV public API on 2026-11-02"
+ ],
+ "budget_minutes_used": 5,
+ "soc_root": "/workspace/social-media-employee",
+ "timezone_id_at_intake": "Australia/Sydney",
+ "first_run_completed_on": "2026-10-23",
+ "voice_built_on": "2026-10-23",
+ "voice_sample_urls": [
+  "https://dev.to/enochian007/quantum-cloud-builder-5hd8",
+  "https://dev.to/enochian007/quantum-os-38hl",
+  "https://dev.to/enochian007/untitled-563j",
+  "https://dev.to/enochian007/pleasedonate-10gk",
+  "https://dev.to/enochian007/dodecahedral-pegasus-os-dna-computing-system-4ae",
+  "https://dev.to/enochian007/quantum-os-52mo",
+  "https://dev.to/enochian007/aeon-33a6",
+  "https://dev.to/enochian007/i-ching-oracle-ai-28c4",
+  "https://dev.to/enochian007/madriax-enochian-32gp",
+  "https://dev.to/enochian007/hae-32pb",
+  "https://dev.to/enochian007/i-ching-22dj"
+ ],
+ "capability_notes": [
+  "shell.run, file read and write, web.fetch through curl and the harness fetch, web.search through the harness search: present",
+  "browser: a headless Chrome on this computer with no session of Dan's, so no signed in feed, notifications or analytics can be read",
+  "channel.schedule and channel.publish: no route; no social account is connected to this kit",
+  "schedule.register: no route from inside the kit; the parent Grok Bot session registers recurring tasks from schedule-commands.txt",
+  "brief.deliver: through the bot's own thread when a scheduled run posts",
+  "claude auth status: not applicable on Grok Bot"
+ ],
+ "installed_employees": [
+  "web-dev-employee",
+  "chief-of-staff-employee",
+  "seo-employee",
+  "ad-manager-employee",
+  "sales-employee",
+  "customer-service-employee"
+ ],
+ "registered_times": {
+  "soc-engagement-sweep": "05:45",
+  "soc-calendar-standup": "07:00",
+  "soc-publish-run": "07:45",
+  "soc-material-sweep": "08:05",
+  "soc-draft-queue": "09:10",
+  "soc-performance-review": "16:20 fri",
+  "soc-intake-and-voice": "12:55 days 1 to 7"
+ },
+ "contribution_cursor": "2026-11-02"
+}

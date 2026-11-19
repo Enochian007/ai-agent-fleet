@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "routine": "csat-inbox-sweep",
+  "period": "2026-11-05",
+  "observed_at": "2026-11-05T06:50:00+10:00",
+  "work_id": "daily-public-surface-sweep",
+  "expected": true,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "Re-read DEV comments and GitHub issues; both quiet, CodePen retried and still refused, digest rewritten for the reply desk and standup.",
+  "artifacts": [
+    "tickets/tickets-latest.md"
+  ],
+  "blockers": [
+    {
+      "key": "support-mailbox-unconnected",
+      "step": "sweep support-mailbox",
+      "kind": "input",
+      "owner": "Dan",
+      "evidence": "strategy/channels.md support-mailbox block",
+      "verified_at": "2026-11-05T06:49:00+10:00",
+      "next_action": "Dan names a support mailbox and connects it",
+      "next_check": "2026-11-06"
+    },
+    {
+      "key": "codepen-url-unresolved",
+      "step": "sweep codepen-comments",
+      "kind": "access",
+      "owner": "csat-inbox-sweep",
+      "evidence": "profile page returned 403 to a plain fetch on 2026-11-04",
+      "verified_at": "2026-11-05T06:49:00+10:00",
+      "next_action": "confirm the CodePen comment surface in a browser session",
+      "next_check": "2026-11-06"
+    }
+  ],
+  "next_action": "Next weekday sweep re-reads the same surfaces; Dan names a support mailbox to unlock the mailbox surface",
+  "next_check": "2026-11-06",
+  "verified_artifacts": [
+    {
+      "path": "tickets/tickets-latest.md",
+      "sha256": "12380b9be9bb016285d1863d83ef0d0abd06af82afb9722cfbda44e1c6c712fd"
+    }
+  ]
+}

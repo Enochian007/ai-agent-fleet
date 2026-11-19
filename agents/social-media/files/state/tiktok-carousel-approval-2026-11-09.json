@@ -1,0 +1,401 @@
+{
+  "recorded_at": "2026-11-09T07:35:05+10:00",
+  "approval_time_brisbane": "2026-11-09T07:33:00+10:00",
+  "source": "Dan direct user message t33u (parent citation pt33u), 2026-11-09 07:33 Australia/Brisbane (UTC+10)",
+  "exact_user_words": "Aprove 77 tiktok carousels fix blocked missing caption job",
+  "scope": "Existing 77 scheduled TikTok carousels only",
+  "channel": "TikTok @aimyths.explained",
+  "count": 77,
+  "status": "member-approved",
+  "buffer_actions_performed": [],
+  "schedule_evidence": "/workspace/tiktok-photo-reels/BUFFER-SCHEDULE.json",
+  "schedule_evidence_sha256": "27d2f00e56c40e6fe631048a89cfd0c9ce7852b6553f40aa7f6dff25f69c7cf4",
+  "live_buffer_rechecked": false,
+  "posts": [
+    {
+      "slug": "what-is-a-token",
+      "buffer_post_id": "6aef83e0004e4879a778cd62",
+      "existing_dueAt_brisbane": "2026-11-08T10:00:00+10:00"
+    },
+    {
+      "slug": "prompt-injection-hidden-text",
+      "buffer_post_id": "6aef83f451492b796ef9c98d",
+      "existing_dueAt_brisbane": "2026-11-08T17:00:00+10:00"
+    },
+    {
+      "slug": "context-window-forgets",
+      "buffer_post_id": "6aef83f9562f2e6de97aa0fd",
+      "existing_dueAt_brisbane": "2026-11-09T10:00:00+10:00"
+    },
+    {
+      "slug": "fractal-art-code-ai",
+      "buffer_post_id": "6aef83fdd6bbae6fa1aa8c11",
+      "existing_dueAt_brisbane": "2026-11-09T17:00:00+10:00"
+    },
+    {
+      "slug": "offline-ai-old-laptop",
+      "buffer_post_id": "6aef8407562f2e6de97aa9b3",
+      "existing_dueAt_brisbane": "2026-11-10T10:00:00+10:00"
+    },
+    {
+      "slug": "ollama-vs-lm-studio",
+      "buffer_post_id": "6aef840d562f2e6de97aac30",
+      "existing_dueAt_brisbane": "2026-11-10T17:00:00+10:00"
+    },
+    {
+      "slug": "ai-upscaling-invents-detail",
+      "buffer_post_id": "6aef8411229bf05daf6fbd5d",
+      "existing_dueAt_brisbane": "2026-11-11T10:00:00+10:00"
+    },
+    {
+      "slug": "webgpu-ai-in-browser",
+      "buffer_post_id": "6aef84159214322f6812ed2f",
+      "existing_dueAt_brisbane": "2026-11-11T17:00:00+10:00"
+    },
+    {
+      "slug": "no-code-ai-agent",
+      "buffer_post_id": "6aef841c004e4879a778e76a",
+      "existing_dueAt_brisbane": "2026-11-12T10:00:00+10:00"
+    },
+    {
+      "slug": "local-ai-voice-cloning",
+      "buffer_post_id": "6aef8420d6bbae6fa1aa97ba",
+      "existing_dueAt_brisbane": "2026-11-12T17:00:00+10:00"
+    },
+    {
+      "slug": "ai-noise-removal-phone",
+      "buffer_post_id": "6aef84249214322f6812f38d",
+      "existing_dueAt_brisbane": "2026-11-13T10:00:00+10:00"
+    },
+    {
+      "slug": "ai-spreadsheet-automation",
+      "buffer_post_id": "6aef842bd6bbae6fa1aa9a75",
+      "existing_dueAt_brisbane": "2026-11-13T17:00:00+10:00"
+    },
+    {
+      "slug": "pdf-to-podcast-ai",
+      "buffer_post_id": "6aef843451492b796ef9dd28",
+      "existing_dueAt_brisbane": "2026-11-14T10:00:00+10:00"
+    },
+    {
+      "slug": "hidden-cost-free-ai-tools",
+      "buffer_post_id": "6aef8439562f2e6de97abbe2",
+      "existing_dueAt_brisbane": "2026-11-14T17:00:00+10:00"
+    },
+    {
+      "slug": "ai-reads-error-messages",
+      "buffer_post_id": "6aef843e51492b796ef9e05f",
+      "existing_dueAt_brisbane": "2026-11-15T10:00:00+10:00"
+    },
+    {
+      "slug": "ai-vs-photoshop-bg-removal",
+      "buffer_post_id": "6aef8443d6bbae6fa1aaa70c",
+      "existing_dueAt_brisbane": "2026-11-15T17:00:00+10:00"
+    },
+    {
+      "slug": "recommendation-algorithms-profile",
+      "buffer_post_id": "6aef8448229bf05daf6fd780",
+      "existing_dueAt_brisbane": "2026-11-16T10:00:00+10:00"
+    },
+    {
+      "slug": "is-ai-conscious",
+      "buffer_post_id": "6aef844d51492b796ef9e65b",
+      "existing_dueAt_brisbane": "2026-11-16T17:00:00+10:00"
+    },
+    {
+      "slug": "spotting-deepfakes",
+      "buffer_post_id": "6aef84529214322f6813106e",
+      "existing_dueAt_brisbane": "2026-11-17T10:00:00+10:00"
+    },
+    {
+      "slug": "content-credentials",
+      "buffer_post_id": "6aef84579214322f6813122d",
+      "existing_dueAt_brisbane": "2026-11-17T17:00:00+10:00"
+    },
+    {
+      "slug": "why-ai-answers-vary",
+      "buffer_post_id": "6aef8467004e4879a7790d32",
+      "existing_dueAt_brisbane": "2026-11-18T10:00:00+10:00"
+    },
+    {
+      "slug": "ai-bad-at-maths",
+      "buffer_post_id": "6aef846c004e4879a7790e4f",
+      "existing_dueAt_brisbane": "2026-11-18T17:00:00+10:00"
+    },
+    {
+      "slug": "bigger-ai-not-always-better",
+      "buffer_post_id": "6aef8471d6bbae6fa1aabfa5",
+      "existing_dueAt_brisbane": "2026-11-19T10:00:00+10:00"
+    },
+    {
+      "slug": "no-magic-prompt",
+      "buffer_post_id": "6aef8475229bf05daf6fee2a",
+      "existing_dueAt_brisbane": "2026-11-19T17:00:00+10:00"
+    },
+    {
+      "slug": "voice-clone-scam-safe-word",
+      "buffer_post_id": "6aef847b9214322f68131dcc",
+      "existing_dueAt_brisbane": "2026-11-20T10:00:00+10:00"
+    },
+    {
+      "slug": "ai-phishing-no-typos",
+      "buffer_post_id": "6aef8480229bf05daf6ff61e",
+      "existing_dueAt_brisbane": "2026-11-20T17:00:00+10:00"
+    },
+    {
+      "slug": "rag-explained",
+      "buffer_post_id": "6aef848451492b796efa0338",
+      "existing_dueAt_brisbane": "2026-11-21T10:00:00+10:00"
+    },
+    {
+      "slug": "open-weights-vs-open-source",
+      "buffer_post_id": "6aef8489562f2e6de97ad81f",
+      "existing_dueAt_brisbane": "2026-11-21T17:00:00+10:00"
+    },
+    {
+      "slug": "how-ai-sees-images",
+      "buffer_post_id": "6aef84939214322f68132751",
+      "existing_dueAt_brisbane": "2026-11-22T10:00:00+10:00"
+    },
+    {
+      "slug": "ai-translation-limits",
+      "buffer_post_id": "6aef8498562f2e6de97adcbe",
+      "existing_dueAt_brisbane": "2026-11-22T17:00:00+10:00"
+    },
+    {
+      "slug": "ai-summaries-miss-details",
+      "buffer_post_id": "6aef849ed6bbae6fa1aad843",
+      "existing_dueAt_brisbane": "2026-11-23T10:00:00+10:00"
+    },
+    {
+      "slug": "ai-code-security",
+      "buffer_post_id": "6aef84a251492b796efa0ed0",
+      "existing_dueAt_brisbane": "2026-11-23T17:00:00+10:00"
+    },
+    {
+      "slug": "fine-tuning-vs-prompting",
+      "buffer_post_id": "6aef84a7004e4879a7792c1b",
+      "existing_dueAt_brisbane": "2026-11-24T10:00:00+10:00"
+    },
+    {
+      "slug": "ai-sycophancy",
+      "buffer_post_id": "6aef84ac004e4879a7792db4",
+      "existing_dueAt_brisbane": "2026-11-24T17:00:00+10:00"
+    },
+    {
+      "slug": "ai-hallucinations",
+      "buffer_post_id": "6aef84b151492b796efa1415",
+      "existing_dueAt_brisbane": "2026-11-25T10:00:00+10:00"
+    },
+    {
+      "slug": "ai-knowledge-cutoff",
+      "buffer_post_id": "6aef84b69214322f68133ac6",
+      "existing_dueAt_brisbane": "2026-11-25T17:00:00+10:00"
+    },
+    {
+      "slug": "does-chatgpt-remember-you",
+      "buffer_post_id": "6aef84c0229bf05daf701078",
+      "existing_dueAt_brisbane": "2026-11-26T17:00:00+10:00"
+    },
+    {
+      "slug": "ai-water-use",
+      "buffer_post_id": "6aef84c5229bf05daf701269",
+      "existing_dueAt_brisbane": "2026-11-27T10:00:00+10:00"
+    },
+    {
+      "slug": "ai-electricity-use",
+      "buffer_post_id": "6aef84ca229bf05daf701487",
+      "existing_dueAt_brisbane": "2026-11-27T17:00:00+10:00"
+    },
+    {
+      "slug": "turing-test-myth",
+      "buffer_post_id": "6aef84cfd6bbae6fa1aaef27",
+      "existing_dueAt_brisbane": "2026-11-28T10:00:00+10:00"
+    },
+    {
+      "slug": "ai-jobs-tasks-not-jobs",
+      "buffer_post_id": "6aef84d4004e4879a7794174",
+      "existing_dueAt_brisbane": "2026-11-28T17:00:00+10:00"
+    },
+    {
+      "slug": "chatgpt-training-on-chats",
+      "buffer_post_id": "6aef84d9562f2e6de97af418",
+      "existing_dueAt_brisbane": "2026-11-29T10:00:00+10:00"
+    },
+    {
+      "slug": "reasoning-models-explained",
+      "buffer_post_id": "6aef84ded6bbae6fa1aaf355",
+      "existing_dueAt_brisbane": "2026-11-29T17:00:00+10:00"
+    },
+    {
+      "slug": "ai-reasoning-not-faithful",
+      "buffer_post_id": "6aef84e351492b796efa3533",
+      "existing_dueAt_brisbane": "2026-11-30T10:00:00+10:00"
+    },
+    {
+      "slug": "ai-art-copyright",
+      "buffer_post_id": "6aef84edd6bbae6fa1aafab3",
+      "existing_dueAt_brisbane": "2026-11-30T17:00:00+10:00"
+    },
+    {
+      "slug": "ai-watermarks-synthid",
+      "buffer_post_id": "6aef84f251492b796efa3cd1",
+      "existing_dueAt_brisbane": "2026-12-01T10:00:00+10:00"
+    },
+    {
+      "slug": "ai-bias-training-data",
+      "buffer_post_id": "6aef84f7562f2e6de97b04b6",
+      "existing_dueAt_brisbane": "2026-12-01T17:00:00+10:00"
+    },
+    {
+      "slug": "face-recognition-errors",
+      "buffer_post_id": "6aef84fd004e4879a779530c",
+      "existing_dueAt_brisbane": "2026-12-02T10:00:00+10:00"
+    },
+    {
+      "slug": "ai-model-collapse",
+      "buffer_post_id": "6aef8501d6bbae6fa1aaffbc",
+      "existing_dueAt_brisbane": "2026-12-02T17:00:00+10:00"
+    },
+    {
+      "slug": "ai-guardrails-jailbreaks",
+      "buffer_post_id": "6aef850651492b796efa42d8",
+      "existing_dueAt_brisbane": "2026-12-03T10:00:00+10:00"
+    },
+    {
+      "slug": "neural-network-not-brain",
+      "buffer_post_id": "6aef850b9214322f68135d8b",
+      "existing_dueAt_brisbane": "2026-12-03T17:00:00+10:00"
+    },
+    {
+      "slug": "ai-vs-machine-learning",
+      "buffer_post_id": "6aef851051492b796efa443b",
+      "existing_dueAt_brisbane": "2026-12-04T10:00:00+10:00"
+    },
+    {
+      "slug": "embeddings-explained",
+      "buffer_post_id": "6aef851a9214322f681364ad",
+      "existing_dueAt_brisbane": "2026-12-04T17:00:00+10:00"
+    },
+    {
+      "slug": "attention-transformers",
+      "buffer_post_id": "6aef851e51492b796efa512f",
+      "existing_dueAt_brisbane": "2026-12-05T10:00:00+10:00"
+    },
+    {
+      "slug": "how-chatbots-trained",
+      "buffer_post_id": "6aef8523562f2e6de97b1624",
+      "existing_dueAt_brisbane": "2026-12-05T17:00:00+10:00"
+    },
+    {
+      "slug": "system-prompt-explained",
+      "buffer_post_id": "6aef852bd6bbae6fa1ab0a9b",
+      "existing_dueAt_brisbane": "2026-12-06T10:00:00+10:00"
+    },
+    {
+      "slug": "diffusion-image-generators",
+      "buffer_post_id": "6aef852d004e4879a779660d",
+      "existing_dueAt_brisbane": "2026-12-06T17:00:00+10:00"
+    },
+    {
+      "slug": "pasting-secrets-into-ai",
+      "buffer_post_id": "6aef8532562f2e6de97b1a89",
+      "existing_dueAt_brisbane": "2026-12-07T10:00:00+10:00"
+    },
+    {
+      "slug": "ai-health-advice",
+      "buffer_post_id": "6aef85389214322f68136d54",
+      "existing_dueAt_brisbane": "2026-12-07T17:00:00+10:00"
+    },
+    {
+      "slug": "self-driving-levels",
+      "buffer_post_id": "6aef853c51492b796efa5a02",
+      "existing_dueAt_brisbane": "2026-12-08T10:00:00+10:00"
+    },
+    {
+      "slug": "ai-weather-forecasting",
+      "buffer_post_id": "6aef854651492b796efa5b7a",
+      "existing_dueAt_brisbane": "2026-12-08T17:00:00+10:00"
+    },
+    {
+      "slug": "alphafold-protein-nobel",
+      "buffer_post_id": "6aef854bd6bbae6fa1ab1430",
+      "existing_dueAt_brisbane": "2026-12-09T10:00:00+10:00"
+    },
+    {
+      "slug": "ai-invented-1956",
+      "buffer_post_id": "6aef854f9214322f681371de",
+      "existing_dueAt_brisbane": "2026-12-09T17:00:00+10:00"
+    },
+    {
+      "slug": "eliza-effect",
+      "buffer_post_id": "6aef855451492b796efa5d43",
+      "existing_dueAt_brisbane": "2026-12-10T10:00:00+10:00"
+    },
+    {
+      "slug": "ai-fake-reviews",
+      "buffer_post_id": "6aef85599214322f68137305",
+      "existing_dueAt_brisbane": "2026-12-10T17:00:00+10:00"
+    },
+    {
+      "slug": "deepfake-celebrity-ads",
+      "buffer_post_id": "6aef855e9214322f681373fc",
+      "existing_dueAt_brisbane": "2026-12-11T10:00:00+10:00"
+    },
+    {
+      "slug": "robots-txt-ai-crawlers",
+      "buffer_post_id": "6aef8564004e4879a7796eec",
+      "existing_dueAt_brisbane": "2026-12-11T17:00:00+10:00"
+    },
+    {
+      "slug": "eu-ai-act-explained",
+      "buffer_post_id": "6aef8569004e4879a7796fb9",
+      "existing_dueAt_brisbane": "2026-12-12T10:00:00+10:00"
+    },
+    {
+      "slug": "why-ai-uses-gpus",
+      "buffer_post_id": "6aef8573229bf05daf704d78",
+      "existing_dueAt_brisbane": "2026-12-12T17:00:00+10:00"
+    },
+    {
+      "slug": "overfitting-explained",
+      "buffer_post_id": "6aef857951492b796efa62a3",
+      "existing_dueAt_brisbane": "2026-12-13T10:00:00+10:00"
+    },
+    {
+      "slug": "agi-no-definition",
+      "buffer_post_id": "6aef857d51492b796efa6365",
+      "existing_dueAt_brisbane": "2026-12-13T17:00:00+10:00"
+    },
+    {
+      "slug": "ai-games-deep-blue-alphago",
+      "buffer_post_id": "6aef85829214322f68137ace",
+      "existing_dueAt_brisbane": "2026-12-14T10:00:00+10:00"
+    },
+    {
+      "slug": "tokens-cost-more-languages",
+      "buffer_post_id": "6aef8587562f2e6de97b2ccf",
+      "existing_dueAt_brisbane": "2026-12-14T17:00:00+10:00"
+    },
+    {
+      "slug": "mixture-of-experts",
+      "buffer_post_id": "6aef858cd6bbae6fa1ab1fd8",
+      "existing_dueAt_brisbane": "2026-12-15T10:00:00+10:00"
+    },
+    {
+      "slug": "quantisation-explained",
+      "buffer_post_id": "6aef85919214322f68137c77",
+      "existing_dueAt_brisbane": "2026-12-15T17:00:00+10:00"
+    },
+    {
+      "slug": "ai-predictive-text-phone",
+      "buffer_post_id": "6aef8597562f2e6de97b2efb",
+      "existing_dueAt_brisbane": "2026-12-16T10:00:00+10:00"
+    },
+    {
+      "slug": "ai-emergent-abilities",
+      "buffer_post_id": "6aef859c229bf05daf70574f",
+      "existing_dueAt_brisbane": "2026-12-16T17:00:00+10:00"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "routine": "sales-followup-sweep",
+  "period": "2026-11-05",
+  "observed_at": "2026-11-05T13:49:00+10:00",
+  "work_id": "followup-sweep-2026-11-05",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "Quiet: no ledger row carries a sent date, so there are no replies to search and no follow ups due. No queued row is past the 5 day TTL.",
+  "artifacts": [],
+  "blockers": [],
+  "next_action": "Dan sends or skips queued first touches and ticks them; sales-desk-standup records sent dates",
+  "next_check": "2026-11-06",
+  "verified_artifacts": []
+}

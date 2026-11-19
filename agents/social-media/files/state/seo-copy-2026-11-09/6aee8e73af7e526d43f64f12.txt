@@ -1,0 +1,18 @@
+Open weights vs open source AI: open weights means the trained model can be downloaded and run, but the training data and full training code may stay private.
+
+Licences can limit commercial use, and the Open Source Initiative's 2024 definition of open source AI asks for far more openness. Read the licence, not just the label.
+
+Lots of AI models get called open source. Many of them aren't, at least not fully.
+
+Often what's released are the weights, the trained numbers that let you download and run the model yourself. Think of weights as the finished recipe, without the ingredients list or the kitchen. 
+
+1) open weights means you can run it, but the training data and the full training code may stay private.
+2) the licence matters. Some models limit commercial use or set rules on how you're allowed to use them. Read it before using a model in a product or a business.
+3) the Open Source Initiative published a definition of open source AI in 2024 that asks for far more openness.
+
+Before you build on a model, read the licence, not just the label.
+
+Sources:
+• Open Source Initiative, The Open Source AI Definition 1.0 (Oct 2024): https://opensource.org/ai/open-source-ai-definition
+
+#Shorts #AI #OpenSource #LLM #Tech

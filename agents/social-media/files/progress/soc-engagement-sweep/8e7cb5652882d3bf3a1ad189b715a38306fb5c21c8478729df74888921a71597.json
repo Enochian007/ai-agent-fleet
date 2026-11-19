@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "routine": "soc-engagement-sweep",
+  "period": "2026-11-04",
+  "observed_at": "2026-11-03T20:01:32.802Z",
+  "work_id": "engagement-monitor-dev",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "No post published by this Employee awaits a liveness check (ledger holds only drafted posts, publish allow list empty). Public DEV article list shows 0 comments on all 11 member posts. Empty reply queue written.",
+  "artifacts": [
+    "queue/2026-11-04-replies.md"
+  ],
+  "blockers": [
+    {
+      "key": "dev-notifications-session",
+      "step": "inbound:dev notifications and mentions",
+      "kind": "access",
+      "owner": "member",
+      "evidence": "no signed in DEV session on this computer, unchanged since 2026-10-23",
+      "verified_at": "2026-11-03T20:01:32.802Z",
+      "next_action": "Member signs in to DEV in the Grok Bot box browser if notifications should be swept",
+      "next_check": "next weekday run"
+    }
+  ],
+  "next_action": "soc-publish-run publishes once Dan writes a destination into the allow list; this routine then confirms liveness",
+  "next_check": "2026-11-05",
+  "verified_artifacts": [
+    {
+      "path": "queue/2026-11-04-replies.md",
+      "sha256": "b32ffc4ad20df1493cc87623a6ac27314cfa9076b707dd7603f69594aa45f57a"
+    }
+  ]
+}

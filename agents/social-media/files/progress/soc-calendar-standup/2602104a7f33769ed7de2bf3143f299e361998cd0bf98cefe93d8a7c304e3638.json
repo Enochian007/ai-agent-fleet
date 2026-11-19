@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "routine": "soc-calendar-standup",
+  "period": "2026-11-06",
+  "observed_at": "2026-11-06T07:09:32.046104+10:00",
+  "work_id": "morning-brief-2026-11-06",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Morning brief lists Buffer ai-detectors posts at 19:00/20:00 Brisbane and free-plan slot pressure; calendar reconciled S-009 missed S-010 drafted.",
+  "artifacts": [
+    "brief-latest.md",
+    "calendar/calendar.json",
+    "calendar/CALENDAR.md",
+    "soc-latest.md",
+    "briefs/brief-2026-11-06.md"
+  ],
+  "blockers": [
+    {
+      "key": "soc-engagement-sweep|dev-session",
+      "step": "engagement-surface",
+      "kind": "access",
+      "owner": "member",
+      "evidence": "runlog.jsonl engagement sweep 2026-11-06",
+      "verified_at": "2026-11-06T05:52:00+10:00",
+      "next_action": "Sign in to DEV on the box browser if inbound listening is wanted",
+      "next_check": "2026-11-07"
+    }
+  ],
+  "next_action": "Parent delivers brief to Dan; Promote drafts routine after tonight frees a Buffer slot",
+  "next_check": "2026-11-07",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "672f9a7a7e213998ec48cc1ab6721a6cfd26833af553bddb0a5710f09d174da5"
+    },
+    {
+      "path": "calendar/calendar.json",
+      "sha256": "47a0279abeac3db75c3d96231e4c1e33f65b39d347de2fe43f4e29a8939a901d"
+    },
+    {
+      "path": "calendar/CALENDAR.md",
+      "sha256": "2b6bb70ac0e2bd54bd07be86a67a1172ff5e28c07a444498f15b4d58b73e2d5b"
+    },
+    {
+      "path": "soc-latest.md",
+      "sha256": "3917616fb0653577be65dbae322c5fcf4f9109b64b25a98e3d5c506576fa3d4c"
+    },
+    {
+      "path": "briefs/brief-2026-11-06.md",
+      "sha256": "672f9a7a7e213998ec48cc1ab6721a6cfd26833af553bddb0a5710f09d174da5"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "routine": "web-inventory-refresh",
+  "period": "2026-10",
+  "observed_at": "2026-10-22T22:30:00+11:00",
+  "work_id": "first-run-install",
+  "expected": true,
+  "delivery": "advanced",
+  "business": "unmeasured",
+  "summary": "Inventory, policy, opening cards and dashboard written; provider fields wait on connections and the empty GitHub remote",
+  "artifacts": [
+    "inventory/projects.json",
+    "inventory/PROJECTS.md",
+    "policy/budgets.md",
+    "policy/safe-fix-rules.md",
+    "board/inbox.jsonl",
+    "dashboard/index.html"
+  ],
+  "blockers": [],
+  "next_action": "Member pushes QuantumApp code and connects host, registrar and database read only",
+  "next_check": "2026-11",
+  "verified_artifacts": [
+    {
+      "path": "inventory/projects.json",
+      "sha256": "2b6ed734f50d26e0f7ca4fb1349da1361439f3b2d2778f79b4d6024522a96622"
+    },
+    {
+      "path": "inventory/PROJECTS.md",
+      "sha256": "9c0e2c40502d0fa62fe179bd187f3e2f837c538bd6c3149f90f10ff00526530c"
+    },
+    {
+      "path": "policy/budgets.md",
+      "sha256": "76e59ea460d1603e14104d717a5fb261dfe98f82a73f27cdf97234abd78e7043"
+    },
+    {
+      "path": "policy/safe-fix-rules.md",
+      "sha256": "e544e374e70a7db7142bc4a581901f78b158b6cc0ea9eb94f9ebc92c5de4d098"
+    },
+    {
+      "path": "board/inbox.jsonl",
+      "sha256": "47c45cc77ebf7b452d03f948676ffe8d07207c0f7f7542057586fedd8bd89fc6"
+    },
+    {
+      "path": "dashboard/index.html",
+      "sha256": "dbc7ef7bd245c96f27d97271aade064a9cb55c755664351a6d3c0ae13bb3a246"
+    }
+  ]
+}

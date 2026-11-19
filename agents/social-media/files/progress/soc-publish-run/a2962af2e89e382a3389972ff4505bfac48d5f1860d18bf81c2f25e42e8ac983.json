@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "soc-publish-run",
+  "period": "2026-11-10",
+  "observed_at": "2026-11-10T08:04:00+10:00",
+  "work_id": "publish-allow-list-slots",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "Only slot due today (S-012 DEV) has a destination not on the publish allow list; nothing handed over.",
+  "artifacts": [
+    "calendar/calendar.json"
+  ],
+  "blockers": [],
+  "next_action": "Run again next weekday; publish only slots on the allow list.",
+  "next_check": "2026-11-11",
+  "verified_artifacts": [
+    {
+      "path": "calendar/calendar.json",
+      "sha256": "1ae833e5a5ede54505d9db10600ffb9ce491c6bb2a402da7833f666dd951ad71"
+    }
+  ]
+}

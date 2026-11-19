@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "routine": "soc-engagement-sweep",
+  "period": "2026-11-20",
+  "observed_at": "2026-11-20T05:47:00+10:00",
+  "work_id": "engagement-monitor-ai-myths-buffer",
+  "expected": true,
+  "delivery": "advanced",
+  "business": "unmeasured",
+  "summary": "5 posts 16 to 18 Nov confirmed live; counts for 51 posts recorded; YouTube and TikTok comments read; 1 reply posted and verified.",
+  "artifacts": [
+    "queue/2026-11-20-replies.md"
+  ],
+  "blockers": [],
+  "next_action": "Next weekday sweep",
+  "next_check": "2026-11-23"
+}

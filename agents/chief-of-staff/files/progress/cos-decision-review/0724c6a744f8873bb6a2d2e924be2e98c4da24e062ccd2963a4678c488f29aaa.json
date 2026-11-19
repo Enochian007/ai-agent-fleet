@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "routine": "cos-decision-review",
+  "period": "2026-10",
+  "observed_at": "2026-10-30T13:14:05+11:00",
+  "work_id": "monthly-decision-review",
+  "expected": true,
+  "delivery": "advanced",
+  "business": "unmeasured",
+  "summary": "Folded 3 decisions (all proposed 2026-10-23, none accepted); no outcome lines due; calibration refused at n/a (too few closed decisions); priorities ownership taken and seeded priorities marked derived, untested",
+  "artifacts": [
+    "charter/priorities.md",
+    "charter/CHANGELOG.md"
+  ],
+  "blockers": [
+    {
+      "key": "no-metrics-page-2026-10",
+      "step": "Step 4 effect verification",
+      "kind": "dependency",
+      "owner": "cos-metrics-review",
+      "evidence": "metrics/ folder absent; cos-metrics-review run 2026-10-29 failed",
+      "verified_at": "2026-10-30T13:14:05+11:00",
+      "next_action": "cos-metrics-review writes its first metrics page",
+      "next_check": "2026-11 decision review"
+    }
+  ],
+  "next_action": "Member ticks the 3 rows in decisions/REGISTER.md; review re-scores next month",
+  "next_check": "2026-11 last weekday",
+  "verified_artifacts": [
+    {
+      "path": "charter/priorities.md",
+      "sha256": "c93a949cd7edaa76474b17d4c34f99216cfaefa3b5a1bf0492925b826fa818ee"
+    },
+    {
+      "path": "charter/CHANGELOG.md",
+      "sha256": "a130b33f408f5ef214ad9710d4d4db7b20c9f549ee9d3bf0fafc8411873eae1c"
+    }
+  ]
+}

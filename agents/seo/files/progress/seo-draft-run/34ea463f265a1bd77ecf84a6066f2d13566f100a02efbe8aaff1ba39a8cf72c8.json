@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "routine": "seo-draft-run",
+  "period": "2026-11-04",
+  "observed_at": "2026-11-03T22:23:29.685Z",
+  "work_id": "C-003",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Change brief for atlas-game-studio crawl basics: robots.txt and sitemap.xml contents, a noindex header for the two sandbox pages, missing home page head tags and an h1, ready for Dan or Web Dev to apply",
+  "artifacts": [
+    "drafts/c-003-atlas-crawl-basics/brief.md",
+    "drafts/c-003-atlas-crawl-basics/meta.json"
+  ],
+  "blockers": [],
+  "next_action": "Dan or Web Dev applies the brief to /workspace/game-studio/release and redeploys; seo-index-sweep verifies live",
+  "next_check": "2026-11-05",
+  "verified_artifacts": [
+    {
+      "path": "drafts/c-003-atlas-crawl-basics/brief.md",
+      "sha256": "853759953118b0cb914433d07c06d5cfb9ecc65298829c25a0b48e5cfdd5fcb2"
+    },
+    {
+      "path": "drafts/c-003-atlas-crawl-basics/meta.json",
+      "sha256": "0e9a196f3a7a725bf0a8d2bc3911aa72ed475bc5c44542c3002966de0da44fbc"
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+{
+ "version": 1,
+ "generated_on": "2026-11-13",
+ "cards": [
+  {
+   "id": "C-001",
+   "title": "Name the site this Employee publishes to: its home page URL, and the repository and branch if its source is on GitHub",
+   "type": "verify",
+   "done_kind": "member-action",
+   "property": null,
+   "slug": null,
+   "owner": "member",
+   "depends_on": [],
+   "needs": [
+    "strategy/properties.md"
+   ],
+   "due": null,
+   "not_before": null,
+   "definition_of_done": "strategy/properties.md carries at least one property block, written by seo-intake-and-map from the URL the member named",
+   "artifact": "strategy/properties.md",
+   "status": "done",
+   "blocker": "",
+   "done": true,
+   "done_on": "2026-11-04",
+   "next": false,
+   "evidence": [
+    "https://api.github.com/users/Enochian007 (blog field empty, read 2026-10-22)",
+    "https://dev.to/api/users/by_username?url=enochian007 (website field empty, read 2026-10-22)",
+    "https://api.github.com/repos/Enochian007/QuantumApp (no commits, read 2026-10-22)"
+   ],
+   "worked": [
+    "2026-11-04 seo-standup: box ticked in board/WORK-BOARD.md, closed"
+   ],
+   "notes": [
+    "Reply with one line, the URL. If the business is not live yet, say so and the Employee waits rather than inventing one. Once a property exists: connect a read only Search Console and Analytics route, or sign in to both in the bot's browser, so the index sweep and rank review can run.",
+    "2026-11-03: Dan chose all three sites in chat (\"All\"): Atlas Game Design Studio, AstrologyPro, I Ching Oracle. Recorded in strategy/properties.md by an operator session the same day."
+   ]
+  },
+  {
+   "id": "C-002",
+   "title": "Create the eight seo- recurring tasks from schedule-commands.txt",
+   "type": "verify",
+   "done_kind": "member-action",
+   "property": null,
+   "slug": null,
+   "owner": "member",
+   "depends_on": [],
+   "needs": [
+    "schedule-commands.txt",
+    "SCHEDULE.md"
+   ],
+   "due": null,
+   "not_before": null,
+   "definition_of_done": "eight recurring tasks named exactly after the routine ids exist on the Grok Bot, each with the Shape B prompt and the cron in schedule-commands.txt",
+   "artifact": "schedule-commands.txt",
+   "status": "done",
+   "blocker": "",
+   "done": true,
+   "done_on": "2026-11-04",
+   "next": false,
+   "evidence": [],
+   "worked": [
+    "2026-11-04 seo-standup: box ticked in board/WORK-BOARD.md, closed"
+   ],
+   "notes": [
+    "Tick this once the tasks exist. The first scheduled fire, not this tick, proves they run: look for a runlog.jsonl line at the registered time from a run nobody started by hand.",
+    "2026-11-03: all eight seo- jobs exist as Grok Bot routines on Brisbane time (state/seo-intake-and-map.json schedule_registered, verified 2026-11-02). Ticked by an operator session on Dan's word."
+   ]
+  },
+  {
+   "title": "Prepare a sitemap.xml and robots.txt for atlas-game-studio as a local change brief for Web Dev; nothing deployed",
+   "type": "technical",
+   "done_kind": "local-artifact",
+   "property": "atlas-game-studio",
+   "slug": null,
+   "owner": "seo-draft-run",
+   "depends_on": [],
+   "needs": [
+    "strategy/properties.md"
+   ],
+   "due": null,
+   "not_before": null,
+   "definition_of_done": "A local brief in this kit lists the sitemap.xml and robots.txt contents for https://atlas-game-studio-lake.vercel.app and the head tags the home page is missing, ready for the member or Web Dev to apply; nothing is pushed or deployed",
+   "artifact": "drafts/c-003-atlas-crawl-basics/brief.md",
+   "status": "done",
+   "blocker": "",
+   "done": true,
+   "done_on": "2026-11-05",
+   "next": false,
+   "evidence": [
+    "https://atlas-game-studio-lake.vercel.app/robots.txt 404, read 2026-11-03",
+    "https://atlas-game-studio-lake.vercel.app/sitemap.xml 404, read 2026-11-03"
+   ],
+   "worked": [
+    {
+     "date": "2026-11-04",
+     "by": "seo-draft-run",
+     "outcome": "local change brief written (robots.txt, sitemap.xml, sandbox noindex header, home page head tags and h1); nothing deployed"
+    },
+    {
+     "date": "2026-11-05",
+     "by": "seo-standup",
+     "outcome": "box ticked in board/WORK-BOARD.md, closed"
+    }
+   ],
+   "notes": [
+    "Home page also lacks a meta description and an h1 and carries about 75 words of editor controls.",
+    "2026-11-04: applied and live. Dan approved in chat (t40u) that Web Dev apply this brief and redeploy; deployed as Vercel dpl_2BLqfUXTA3A3Ei4vce59tnjFc2vx and checked live the same day (robots.txt and sitemap.xml 200, sandbox pages send X-Robots-Tag noindex, home head tags and h1 present, /nexus/ head basics added). Record: /workspace/web-dev-employee/evidence/2026-11-04-c003/DEPLOY-RECORD.md. The verify card for seo-index-sweep stays open in board/inbox.jsonl."
+   ],
+   "id": "C-003",
+   "proposed_by": "seo-intake-and-map",
+   "proposed_on": "2026-11-03"
+  },
+  {
+   "title": "Prepare a sitemap.xml and robots.txt for astrology-pro as a local change brief for Web Dev; nothing deployed",
+   "type": "technical",
+   "done_kind": "local-artifact",
+   "property": "astrology-pro",
+   "slug": null,
+   "owner": "seo-draft-run",
+   "depends_on": [],
+   "needs": [
+    "strategy/properties.md"
+   ],
+   "due": null,
+   "not_before": null,
+   "definition_of_done": "A local brief in this kit lists the sitemap.xml and robots.txt contents for https://astrology-pro-ten.vercel.app and the head tags the home page is missing, ready for the member or Web Dev to apply; nothing is pushed or deployed",
+   "artifact": "drafts/c-004-astrology-crawl-basics/brief.md",
+   "status": "done",
+   "blocker": "",
+   "done": true,
+   "done_on": "2026-11-06",
+   "next": false,
+   "evidence": [
+    "https://astrology-pro-ten.vercel.app/robots.txt 404, read 2026-11-03",
+    "https://astrology-pro-ten.vercel.app/sitemap.xml 404, read 2026-11-03"
+   ],
+   "worked": [
+    "2026-11-05 seo-draft-run: change brief written to drafts/c-004-astrology-crawl-basics/brief.md, nothing deployed",
+    {
+     "date": "2026-11-06",
+     "by": "seo-standup",
+     "outcome": "closed on local evidence: drafts/c-004-astrology-crawl-basics/brief.md read, lists robots.txt, sitemap.xml and home page head tags; nothing deployed"
+    },
+    {
+     "on": "2026-11-06",
+     "by": "grok-bot-proactive",
+     "outcome": "live verify after deploy: robots.txt 200, sitemap.xml 200, head tags and JSON-LD present"
+    }
+   ],
+   "notes": [
+    "Home page has a meta description but no canonical or Open Graph tags.",
+    "2026-11-06: applied and live. Dan approved in chat that Web Dev apply this brief and redeploy; deployed as Vercel dpl_2FqxMrMCKFrGvMpYDPJs6QHY3H6S and checked live the same day (robots.txt and sitemap.xml 200, home head carries canonical, Open Graph and JSON-LD). Record: /workspace/web-dev-employee/evidence/2026-11-06-c004/DEPLOY-RECORD.md. Re-verified by proactive pass 2026-11-06 ~11:30 Brisbane.",
+    "2026-11-06: applied and live. Dan approved Web Dev apply + redeploy; dpl_2FqxMrMCKFrGvMpYDPJs6QHY3H6S. Record: /workspace/web-dev-employee/evidence/2026-11-06-c004/DEPLOY-RECORD.md."
+   ],
+   "id": "C-004",
+   "proposed_by": "seo-intake-and-map",
+   "proposed_on": "2026-11-03"
+  },
+  {
+   "title": "Prepare a sitemap.xml and robots.txt for iching-oracle as a local change brief for Web Dev; nothing deployed",
+   "type": "technical",
+   "done_kind": "local-artifact",
+   "property": "iching-oracle",
+   "slug": null,
+   "owner": "seo-draft-run",
+   "depends_on": [],
+   "needs": [
+    "strategy/properties.md"
+   ],
+   "due": null,
+   "not_before": null,
+   "definition_of_done": "A local brief in this kit lists the sitemap.xml and robots.txt contents for https://iching-oracle-kappa.vercel.app and the head tags the home page is missing, ready for the member or Web Dev to apply; nothing is pushed or deployed",
+   "artifact": "drafts/c-005-iching-crawl-basics/brief.md",
+   "status": "done",
+   "blocker": "",
+   "done": true,
+   "done_on": "2026-11-06",
+   "next": false,
+   "evidence": [
+    "https://iching-oracle-kappa.vercel.app/robots.txt 404, read 2026-11-03",
+    "https://iching-oracle-kappa.vercel.app/sitemap.xml 404, read 2026-11-03"
+   ],
+   "worked": [
+    {
+     "date": "2026-11-06",
+     "by": "seo-draft-run",
+     "outcome": "change brief written to drafts/c-005-iching-crawl-basics/brief.md, nothing deployed"
+    },
+    {
+     "on": "2026-11-06",
+     "by": "seo-draft-run",
+     "outcome": "change brief written to drafts/c-005-iching-crawl-basics/brief.md, nothing deployed"
+    }
+   ],
+   "notes": [
+    "The 64 hexagram texts are served only as JSON from /api/hexagrams/{number}; a crawlable page per hexagram is the largest single opening on this property. Home page lacks a meta description.",
+    "2026-11-06: brief ready at drafts/c-005-iching-crawl-basics/brief.md. Live robots.txt and sitemap.xml still 404. Waiting on Dan to approve Web Dev apply + redeploy (same path as C-003 and C-004).",
+    "2026-11-09: Dan HOLD on I Ching crawl fixes (answer to t103s810: 'Not yet, hold the I Ching crawl fixes'). C-005 brief is NOT applied; live robots.txt and sitemap.xml still 404. Do not re-ask for apply approval or assume the fixes are live until Dan lifts the hold.",
+    "2026-11-06: brief ready at drafts/c-005-iching-crawl-basics/brief.md. Live robots.txt and sitemap.xml still 404. Waiting on apply approval (same path as Atlas and AstrologyPro)."
+   ],
+   "id": "C-005",
+   "proposed_by": "seo-intake-and-map",
+   "proposed_on": "2026-11-03"
+  },
+  {
+   "title": "Propose where articles would live on each of the three sites (a /guides or /learn route), as a plan for the member; nothing built or published",
+   "type": "research",
+   "done_kind": "local-artifact",
+   "property": null,
+   "slug": null,
+   "owner": "seo-draft-run",
+   "depends_on": [],
+   "needs": [
+    "strategy/properties.md",
+    "strategy/topic-map.md"
+   ],
+   "due": null,
+   "not_before": null,
+   "definition_of_done": "A one page plan per property naming the route, the registry file and the sitemap source an article route would need, for the member to accept or refuse; publishing stays held in RELEASES.md",
+   "artifact": "drafts/c-006-article-routes-plan/plan.md",
+   "status": "done",
+   "blocker": "",
+   "done": true,
+   "done_on": "2026-11-09",
+   "next": false,
+   "evidence": [
+    "strategy/properties.md publish_route n/a on all three properties, 2026-11-03"
+   ],
+   "worked": [
+    {
+     "date": "2026-11-09",
+     "routine": "seo-draft-run",
+     "outcome": "one page plan per property written to drafts/c-006-article-routes-plan/plan.md for Dan to accept or refuse; nothing built or published"
+    }
+   ],
+   "notes": [
+    "The source folders are on the box without git, so any route is a Web Dev change the member approves first.",
+    "2026-11-09: Dan decided in chat (card t104s819): REJECTED all three proposed article routes (Atlas /guides/<slug>.html, AstrologyPro /guides/<slug>, I Ching /learn/<slug>). Do not create Web Dev implementation cards for them and do not propose alternative routes or re-ask. Atlas waits for its rename before its first article. I Ching starts with hexagram pages when work resumes; this is NOT approval to build hexagram pages now."
+   ],
+   "id": "C-006",
+   "proposed_by": "seo-intake-and-map",
+   "proposed_on": "2026-11-03",
+   "decision": {
+    "on": "2026-11-09",
+    "by": "Dan",
+    "routes": "rejected",
+    "atlas": "wait for rename before first article",
+    "iching": "start with hexagram pages when work resumes; held, not approved now"
+   }
+  },
+  {
+   "title": "Confirm robots.txt, sitemap.xml and home page head tags are live on atlas-game-studio after the C-003 brief is applied",
+   "type": "verify",
+   "done_kind": "local-artifact",
+   "property": "atlas-game-studio",
+   "slug": null,
+   "owner": "seo-index-sweep",
+   "depends_on": [
+    "C-003"
+   ],
+   "needs": [],
+   "due": null,
+   "not_before": null,
+   "definition_of_done": "https://atlas-game-studio-lake.vercel.app/robots.txt and /sitemap.xml return 200 with the brief contents, /sandbox.html sends X-Robots-Tag noindex, and the home page head carries the description, canonical and an h1",
+   "artifact": "drafts/c-003-atlas-crawl-basics/brief.md",
+   "status": "done",
+   "blocker": "",
+   "done": true,
+   "done_on": "2026-11-06",
+   "next": false,
+   "evidence": [
+    "drafts/c-003-atlas-crawl-basics/brief.md, 2026-11-04",
+    "https://atlas-game-studio-lake.vercel.app/robots.txt 200, read 2026-11-06",
+    "https://atlas-game-studio-lake.vercel.app/sitemap.xml 200, read 2026-11-06",
+    "/workspace/web-dev-employee/evidence/2026-11-04-c003/DEPLOY-RECORD.md"
+   ],
+   "worked": [
+    {
+     "on": "2026-11-06",
+     "by": "grok-bot-proactive",
+     "outcome": "definition_of_done met on live site; card closed"
+    }
+   ],
+   "notes": [
+    "2026-11-06: closed after live curl check; robots and sitemap 200 (index/requests.jsonl has no line; live check, see drafts/c-003-atlas-crawl-basics/brief.md). Prior deploy record from 2026-11-04 stands.",
+    "2026-11-06: live verify, robots.txt and sitemap.xml both 200."
+   ],
+   "id": "C-007",
+   "proposed_by": "seo-draft-run",
+   "proposed_on": "2026-11-04"
+  },
+  {
+   "title": "Deepen the topic map for atlas-game-studio: the 2026-W45 refill could defend only 4 of a 30 entry block",
+   "type": "research",
+   "done_kind": "local-artifact",
+   "property": "atlas-game-studio",
+   "slug": null,
+   "owner": "seo-intake-and-map",
+   "depends_on": [],
+   "needs": [
+    "strategy/topic-map.md",
+    "calendar/CALENDAR.md"
+   ],
+   "due": null,
+   "not_before": null,
+   "definition_of_done": "strategy/topic-map.md carries enough clusters with confirmed demand for this property that a refill can defend at least ten entries, or records why the property cannot support that yet",
+   "artifact": "strategy/topic-map.md",
+   "status": "todo",
+   "blocker": "",
+   "done": false,
+   "done_on": null,
+   "next": false,
+   "evidence": [
+    "calendar/CALENDAR.md block of 2026-11-04 (4 entries for atlas-game-studio), runlog seo-calendar-refill 2026-W45"
+   ],
+   "worked": [],
+   "notes": [
+    "No rank evidence exists yet and no article route exists on the property, so a longer queue would age before it could be published."
+   ],
+   "id": "C-008",
+   "proposed_by": "seo-calendar-refill",
+   "proposed_on": "2026-11-04"
+  },
+  {
+   "title": "Deepen the topic map for astrology-pro: the 2026-W45 refill could defend only 5 of a 30 entry block",
+   "type": "research",
+   "done_kind": "local-artifact",
+   "property": "astrology-pro",
+   "slug": null,
+   "owner": "seo-intake-and-map",
+   "depends_on": [],
+   "needs": [
+    "strategy/topic-map.md",
+    "calendar/CALENDAR.md"
+   ],
+   "due": null,
+   "not_before": null,
+   "definition_of_done": "strategy/topic-map.md carries enough clusters with confirmed demand for this property that a refill can defend at least ten entries, or records why the property cannot support that yet",
+   "artifact": "strategy/topic-map.md",
+   "status": "todo",
+   "blocker": "",
+   "done": false,
+   "done_on": null,
+   "next": false,
+   "evidence": [
+    "calendar/CALENDAR.md block of 2026-11-04 (5 entries for astrology-pro), runlog seo-calendar-refill 2026-W45"
+   ],
+   "worked": [],
+   "notes": [
+    "No rank evidence exists yet and no article route exists on the property, so a longer queue would age before it could be published."
+   ],
+   "id": "C-009",
+   "proposed_by": "seo-calendar-refill",
+   "proposed_on": "2026-11-04"
+  },
+  {
+   "title": "Deepen the topic map for iching-oracle: the 2026-W45 refill could defend only 5 of a 30 entry block",
+   "type": "research",
+   "done_kind": "local-artifact",
+   "property": "iching-oracle",
+   "slug": null,
+   "owner": "seo-intake-and-map",
+   "depends_on": [],
+   "needs": [
+    "strategy/topic-map.md",
+    "calendar/CALENDAR.md"
+   ],
+   "due": null,
+   "not_before": null,
+   "definition_of_done": "strategy/topic-map.md carries enough clusters with confirmed demand for this property that a refill can defend at least ten entries, or records why the property cannot support that yet",
+   "artifact": "strategy/topic-map.md",
+   "status": "todo",
+   "blocker": "",
+   "done": false,
+   "done_on": null,
+   "next": false,
+   "evidence": [
+    "calendar/CALENDAR.md block of 2026-11-04 (5 entries for iching-oracle), runlog seo-calendar-refill 2026-W45"
+   ],
+   "worked": [],
+   "notes": [
+    "No rank evidence exists yet and no article route exists on the property, so a longer queue would age before it could be published."
+   ],
+   "id": "C-010",
+   "proposed_by": "seo-calendar-refill",
+   "proposed_on": "2026-11-04"
+  },
+  {
+   "title": "Confirm robots.txt, sitemap.xml and home page head tags are live on astrology-pro after the C-004 brief is applied",
+   "type": "verify",
+   "done_kind": "local-artifact",
+   "property": "astrology-pro",
+   "slug": null,
+   "owner": "seo-index-sweep",
+   "depends_on": [
+    "C-004"
+   ],
+   "needs": [],
+   "due": null,
+   "not_before": null,
+   "definition_of_done": "https://astrology-pro-ten.vercel.app/robots.txt and /sitemap.xml return 200 with the brief contents, and the home page head carries the canonical, the Open Graph tags and the JSON-LD block",
+   "artifact": "drafts/c-004-astrology-crawl-basics/brief.md",
+   "status": "done",
+   "blocker": "",
+   "done": true,
+   "done_on": "2026-11-06",
+   "next": false,
+   "evidence": [
+    "drafts/c-004-astrology-crawl-basics/brief.md, 2026-11-05",
+    "https://astrology-pro-ten.vercel.app/robots.txt 200, read 2026-11-06",
+    "https://astrology-pro-ten.vercel.app/sitemap.xml 200, read 2026-11-06",
+    "home head: canonical, og:title, og:description, application/ld+json present, read 2026-11-06",
+    "/workspace/web-dev-employee/evidence/2026-11-06-c004/DEPLOY-RECORD.md"
+   ],
+   "worked": [
+    {
+     "on": "2026-11-06",
+     "by": "grok-bot-proactive",
+     "outcome": "definition_of_done met on live site; card closed"
+    }
+   ],
+   "notes": [
+    "2026-11-06: closed after live curl/HTML check; robots and sitemap 200 with brief contents; head tags present.",
+    "2026-11-06: live verify, robots.txt and sitemap.xml 200; home head has canonical, Open Graph and JSON-LD."
+   ],
+   "id": "C-011",
+   "proposed_by": "seo-draft-run",
+   "proposed_on": "2026-11-05"
+  },
+  {
+   "title": "Seed the answer map's buyer-question set for the three sites, from real user questions, and confirm the business facts answers would cite",
+   "type": "research",
+   "done_kind": "member-action",
+   "property": null,
+   "slug": "answer-map-question-set-v1",
+   "owner": "seo-intake-and-map",
+   "depends_on": [],
+   "needs": [
+    "AEO-PLAYBOOK.md",
+    "strategy/answer-map.md",
+    "strategy/properties.md",
+    "strategy/topic-map.md"
+   ],
+   "due": null,
+   "not_before": null,
+   "definition_of_done": "strategy/answer-map.md carries a versioned question set (v1) with id, exact question, audience, locale, intent, target URL, evidence source and status for each row, drawn from questions the member supplies or approves, plus member-confirmed audience, locale, engines to observe and pricing (Atlas's live structured data says isAccessibleForFree true while the map says pricing not established)",
+   "artifact": "strategy/answer-map.md",
+   "status": "todo",
+   "blocker": "",
+   "done": false,
+   "done_on": null,
+   "next": false,
+   "evidence": [
+    "tracking/answers/2026-11-05.md",
+    "strategy/answer-map.md (Buyer questions: none seeded, read 2026-11-05)",
+    "tracking/answers/evidence/2026-11-05/atlas-game-studio-lake-home.html"
+   ],
+   "worked": [],
+   "notes": [
+    "Source question id: none (no question set exists). Target URLs: the three home pages. Responsible party: the member supplies or approves the questions and audience; seo-intake-and-map writes the map. Acceptance check: seo-answer-visibility can sample at least one approved question per property next Thursday. Filed by seo-answer-visibility 2026-11-05; no questions invented."
+   ],
+   "id": "C-012",
+   "proposed_by": "seo-answer-visibility",
+   "proposed_on": "2026-11-05"
+  },
+  {
+   "title": "Confirm robots.txt, sitemap.xml and home page head tags are live on iching-oracle after the C-005 brief is applied",
+   "type": "verify",
+   "done_kind": "local-artifact",
+   "property": "iching-oracle",
+   "slug": null,
+   "owner": "seo-index-sweep",
+   "depends_on": [
+    "C-005"
+   ],
+   "needs": [],
+   "due": null,
+   "not_before": null,
+   "definition_of_done": "https://iching-oracle-kappa.vercel.app/robots.txt and /sitemap.xml return 200 with the brief contents, and the home page head carries the meta description, the canonical, the Open Graph tags and the JSON-LD block",
+   "artifact": "drafts/c-005-iching-crawl-basics/brief.md",
+   "status": "blocked",
+   "blocker": "held: Dan put I Ching crawl fixes on hold 2026-11-09; C-005 not applied",
+   "done": false,
+   "done_on": null,
+   "next": false,
+   "evidence": [
+    "drafts/c-005-iching-crawl-basics/brief.md, 2026-11-06"
+   ],
+   "worked": [
+    {
+     "date": "2026-11-10",
+     "routine": "seo-standup",
+     "outcome": "held on Dan's I Ching crawl hold of 2026-11-09, marked blocked so it is not listed as ready"
+    }
+   ],
+   "notes": [
+    "2026-11-09: Dan HOLD on I Ching crawl fixes (answer to t103s810: 'Not yet, hold the I Ching crawl fixes'). C-005 brief is NOT applied; live robots.txt and sitemap.xml still 404. Do not re-ask for apply approval or assume the fixes are live until Dan lifts the hold."
+   ],
+   "id": "C-013",
+   "proposed_by": "seo-draft-run"
+  }
+ ]
+}

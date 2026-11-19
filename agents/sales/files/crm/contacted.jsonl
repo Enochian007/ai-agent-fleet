@@ -1,0 +1,17 @@
+{"contact_id": "c-0002", "campaign": "iching-oracle-pilot", "channel": "email", "step": 1, "framework": "gap-question", "queued_on": "2026-10-23", "sent_on": null, "status": "queued", "by": "sales-first-touch-drafts"}
+{"contact_id": "c-0005", "campaign": "iching-oracle-pilot", "channel": "email", "step": 1, "framework": "observation", "queued_on": "2026-10-23", "sent_on": null, "status": "queued", "by": "sales-first-touch-drafts"}
+{"contact_id": "c-0003", "campaign": "iching-oracle-pilot", "channel": "email", "step": 1, "framework": "short-note", "queued_on": "2026-10-23", "sent_on": null, "status": "queued", "by": "sales-first-touch-drafts"}
+{"contact_id":"c-0001","campaign":"iching-oracle-pilot","channel":"email","step":1,"framework":"short-note","queued_on":"2026-11-03","sent_on":null,"status":"queued","by":"sales-first-touch-drafts"}
+{"contact_id":"c-0008","campaign":"iching-oracle-pilot","channel":"email","step":1,"framework":"builder-note","queued_on":"2026-11-03","sent_on":null,"status":"queued","by":"sales-first-touch-drafts"}
+{"contact_id":"c-0010","campaign":"iching-oracle-pilot","channel":"email","step":1,"framework":"short-note","queued_on":"2026-11-03","sent_on":null,"status":"queued","by":"sales-first-touch-drafts"}
+{"contact_id":"c-0011","campaign":"segment-2","channel":"email","step":1,"framework":"builder-note","queued_on":"2026-11-03","sent_on":null,"status":"queued","by":"sales-first-touch-drafts"}
+{"contact_id":"c-0002","campaign":"iching-oracle-pilot","channel":"email","step":1,"framework":"gap-question","queued_on":"2026-10-23","sent_on":null,"status":"dropped","by":"sales-followup-sweep"}
+{"contact_id":"c-0005","campaign":"iching-oracle-pilot","channel":"email","step":1,"framework":"observation","queued_on":"2026-10-23","sent_on":null,"status":"dropped","by":"sales-followup-sweep"}
+{"contact_id":"c-0003","campaign":"iching-oracle-pilot","channel":"email","step":1,"framework":"short-note","queued_on":"2026-10-23","sent_on":null,"status":"dropped","by":"sales-followup-sweep"}
+{"contact_id":"c-0015","campaign":"iching-oracle-pilot","channel":"email","step":1,"framework":"observation","queued_on":"2026-11-04","sent_on":null,"status":"queued","by":"sales-first-touch-drafts"}
+{"contact_id":"c-0016","campaign":"iching-oracle-pilot","channel":"email","step":1,"framework":"short-note","queued_on":"2026-11-04","sent_on":null,"status":"queued","by":"sales-first-touch-drafts"}
+{"contact_id":"c-0018","campaign":"segment-2","channel":"email","step":1,"framework":"gap-question","queued_on":"2026-11-05","sent_on":null,"status":"queued","by":"sales-first-touch-drafts"}
+{"contact_id":"c-0019","campaign":"segment-2","channel":"email","step":1,"framework":"builder-note","queued_on":"2026-11-05","sent_on":null,"status":"queued","by":"sales-first-touch-drafts"}
+{"contact_id": "c-0021", "campaign": "segment-1", "channel": "email", "step": 1, "framework": "observation", "queued_on": "2026-11-06", "sent_on": null, "status": "queued", "by": "sales-first-touch-drafts"}
+{"contact_id": "c-0022", "campaign": "segment-1", "channel": "email", "step": 1, "framework": "short-note", "queued_on": "2026-11-06", "sent_on": null, "status": "queued", "by": "sales-first-touch-drafts"}
+{"contact_id": "c-0020", "campaign": "segment-1", "channel": "email", "step": 1, "framework": "gap-question", "queued_on": "2026-11-06", "sent_on": null, "status": "queued", "by": "sales-first-touch-drafts"}

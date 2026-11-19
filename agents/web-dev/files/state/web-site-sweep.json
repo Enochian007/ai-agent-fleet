@@ -1,0 +1,120 @@
+{
+ "last_period": "2026-11-13",
+ "started": "2026-11-13T06:46:00+10:00",
+ "progress": [
+  {
+   "step": "plan",
+   "projects": [
+    "aeonpegasus",
+    "atlas-game-studio",
+    "iching-oracle",
+    "astrology-pro",
+    "aegis-pegasus",
+    "atlas-nexus"
+   ],
+   "at": "2026-11-13T06:50:00+10:00"
+  },
+  {
+   "project": "aeonpegasus",
+   "probe": "pass",
+   "log_surface": "host-runtime read via Vercel connector, 0 error lines",
+   "at": "2026-11-13T06:52:00+10:00"
+  },
+  {
+   "project": "atlas-game-studio",
+   "probe": "pass",
+   "log_surface": "host-runtime read via Vercel connector, 0 error lines",
+   "at": "2026-11-13T06:52:00+10:00"
+  },
+  {
+   "project": "iching-oracle",
+   "probe": "pass",
+   "log_surface": "host-runtime read via Vercel connector, 0 error lines",
+   "at": "2026-11-13T06:52:00+10:00"
+  },
+  {
+   "project": "astrology-pro",
+   "probe": "pass",
+   "log_surface": "host-runtime read via Vercel connector, 0 error lines",
+   "at": "2026-11-13T06:52:00+10:00"
+  },
+  {
+   "project": "aegis-pegasus",
+   "probe": "pass",
+   "log_surface": "host-runtime read via Vercel connector, 0 error lines",
+   "at": "2026-11-13T06:52:00+10:00"
+  },
+  {
+   "project": "atlas-nexus",
+   "probe": "pass",
+   "log_surface": "host-runtime read via Vercel connector, 0 error lines",
+   "at": "2026-11-13T06:52:00+10:00"
+  }
+ ],
+ "assumptions": [
+  "quantumapp declares no public paths or log surfaces, nothing probed; existing member card covers it",
+  "no budget declared for the six Vercel projects, perf recorded with budget null",
+  "Vercel hobby retention allows about 50 minutes, earlier errors since the 2026-11-10 cursor unreadable",
+  "build_id taken as newest production deployment in the Vercel listing"
+ ],
+ "budget_minutes_used": 6,
+ "logs_cursor": {
+  "aeonpegasus|host-runtime": "2026-11-13T06:47:00+10:00",
+  "atlas-game-studio|host-runtime": "2026-11-13T06:47:00+10:00",
+  "iching-oracle|host-runtime": "2026-11-13T06:47:00+10:00",
+  "astrology-pro|host-runtime": "2026-11-13T06:47:00+10:00",
+  "aegis-pegasus|host-runtime": "2026-11-13T06:47:00+10:00",
+  "atlas-nexus|host-runtime": "2026-11-13T06:47:00+10:00"
+ },
+ "incident_index": {},
+ "consecutive_failures": {
+  "aeonpegasus|https://aeonpegasus.vercel.app/": 0,
+  "atlas-game-studio|https://atlas-game-studio-lake.vercel.app/": 0,
+  "iching-oracle|https://iching-oracle-kappa.vercel.app/": 0,
+  "astrology-pro|https://astrology-pro-ten.vercel.app/": 0,
+  "aegis-pegasus|https://aegis-pegasus.vercel.app/": 0,
+  "atlas-nexus|https://atlas-nexus-blush.vercel.app/": 0
+ },
+ "cards_filed": [],
+ "project_cursor": 0,
+ "recipes": [],
+ "perf_baseline": {
+  "https://aeonpegasus.vercel.app/": {
+   "metric": "response time",
+   "value": 886,
+   "route": "probe time only",
+   "on": "2026-11-10"
+  },
+  "https://atlas-game-studio-lake.vercel.app/": {
+   "metric": "response time",
+   "value": 1106,
+   "route": "probe time only",
+   "on": "2026-11-10"
+  },
+  "https://iching-oracle-kappa.vercel.app/": {
+   "metric": "response time",
+   "value": 2638,
+   "route": "probe time only",
+   "on": "2026-11-10"
+  },
+  "https://astrology-pro-ten.vercel.app/": {
+   "metric": "response time",
+   "value": 1171,
+   "route": "probe time only",
+   "on": "2026-11-10"
+  },
+  "https://aegis-pegasus.vercel.app/": {
+   "metric": "response time",
+   "value": 1258,
+   "route": "probe time only",
+   "on": "2026-11-10"
+  },
+  "https://atlas-nexus-blush.vercel.app/": {
+   "metric": "response time",
+   "value": 1231,
+   "route": "probe time only",
+   "on": "2026-11-10"
+  }
+ },
+ "archive_last_run": null
+}

@@ -1,0 +1,21 @@
+{
+  "last_period": "2026-11-06",
+  "started": "2026-11-06T09:18:38+10:00",
+  "progress": [
+    "preflight",
+    "fold-drafts",
+    "nothing-ready"
+  ],
+  "assumptions": [],
+  "budget_minutes_used": 1,
+  "recipes": [],
+  "active_slug": null,
+  "checkpoint": "nothing-ready",
+  "published_this_run": [],
+  "declined": [],
+  "attempts": {},
+  "parked": [],
+  "proposed_keys": [],
+  "property_routes": {},
+  "claim_token": "<ask the user for …>"
+}

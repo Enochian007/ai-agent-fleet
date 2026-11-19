@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "routine": "cos-fleet-reconcile",
+  "period": "2026-11-03",
+  "observed_at": "2026-11-03T07:34:00+10:00",
+  "work_id": "fleet-reconcile-daily-brief",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "All seven Employees walked for the first time in one window; the web-site-sweep fault closed on its first scheduled record, two web-dev faults aged, and the Monday misses on the newly mapped Employees are recorded as single silences, not faults",
+  "artifacts": [
+    "brief-latest.md",
+    "fleet/fleet.json",
+    "cos-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "cos-fleet-reconcile checks tomorrow whether the routines silent on 2026-11-02 recorded on 2026-11-03",
+  "next_check": "2026-11-04",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "d3f3a22f62263e0b48c010efc97233c22a2cfae54a3a63fc2f18dd405bfd7f56"
+    },
+    {
+      "path": "fleet/fleet.json",
+      "sha256": "ec8d744029fe43c48bde2ba7be9519c4fe9f43c76c461e7cb1848ca16858fc37"
+    },
+    {
+      "path": "cos-latest.md",
+      "sha256": "b501ec558ef096bf9f16e274a3dd664409e4ee48cb08e2f86c3e16e4bccf64fa"
+    }
+  ]
+}

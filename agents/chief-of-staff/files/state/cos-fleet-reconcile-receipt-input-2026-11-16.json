@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "routine": "cos-fleet-reconcile",
+  "period": "2026-11-16",
+  "observed_at": "2026-11-16T07:40:17+10:00",
+  "work_id": "fleet-reconcile-2026-11-16",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Morning fleet reconcile wrote brief-latest.md, fleet/fleet.json and cos-latest.md. Ten routines were stopped-silently; nine silent-stop faults remain open, including the eight customer-service-employee and sales-employee weekday routines plus web-platform-guard. Two Friday weekly routines missed one period and are not yet faults.",
+  "artifacts": [
+    "brief-latest.md",
+    "briefs/brief-2026-11-16.md",
+    "fleet/fleet.json",
+    "cos-latest.md",
+    "decisions/REGISTER.md"
+  ],
+  "blockers": [],
+  "next_action": "Member ticks the ten open rows on decisions/REGISTER.md; social-media-employee notes the Buffer media host returned 402 DEPLOYMENT_DISABLED ahead of tonight's posts",
+  "next_check": "2026-11-17"
+}

@@ -1,0 +1,11 @@
+Ad Manager Employee schedule, written by ads-account-intake on 2026-10-23.
+Harness: Grok Bot recurring tasks. Timezone for every cron line: Australia/Sydney. One task per routine, named exactly after the routine id.
+Run prompt is the Shape B prompt from CAPABILITIES.md section 9.2a, with the kit path on this computer. Times come from SCHEDULE.md.
+
+ads-account-read | cron: 50 6 * * 1-5 | 06:50 Mon to Fri | prompt: Read /workspace/ad-manager-employee/routines/ads-account-read/SKILL.md and follow it.
+ads-desk-standup | cron: 35 7 * * 1-5 | 07:35 Mon to Fri | prompt: Read /workspace/ad-manager-employee/routines/ads-desk-standup/SKILL.md and follow it.
+ads-creative-studio | cron: 15 8 * * 1-5 | 08:15 Mon to Fri | prompt: Read /workspace/ad-manager-employee/routines/ads-creative-studio/SKILL.md and follow it.
+ads-build-desk | cron: 20 9 * * 1-5 | 09:20 Mon to Fri | prompt: Read /workspace/ad-manager-employee/routines/ads-build-desk/SKILL.md and follow it.
+ads-change-list | cron: 5 16 * * 5 | 16:05 Fri | prompt: Read /workspace/ad-manager-employee/routines/ads-change-list/SKILL.md and follow it.
+ads-account-intake | cron: 10 13 1-7 * * | 13:10 on days 1 to 7, the guard skips weekend dates and the month key allows one run | prompt: Read /workspace/ad-manager-employee/routines/ads-account-intake/SKILL.md and follow it.
+ads-creative-retro | cron: 0 14 25-31 * * | 14:00 on days 25 to 31, the guard runs only on a weekday in the last seven days | prompt: Read /workspace/ad-manager-employee/routines/ads-creative-retro/SKILL.md and follow it.

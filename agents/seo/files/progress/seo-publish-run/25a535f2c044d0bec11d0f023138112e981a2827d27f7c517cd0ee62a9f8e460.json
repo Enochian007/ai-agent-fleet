@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "routine": "seo-publish-run",
+  "period": "2026-11-03",
+  "observed_at": "2026-11-03T09:22:09+10:00",
+  "work_id": "publish-queue",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unknown",
+  "summary": "No ready draft in content/drafts.jsonl and no property in strategy/properties.md, so nothing to publish; RELEASES.md also holds every channel.",
+  "artifacts": [],
+  "blockers": [],
+  "next_action": "Member names a site (card C-001); intake writes the property block; draft run produces a ready draft",
+  "next_check": "2026-11-04",
+  "verified_artifacts": []
+}

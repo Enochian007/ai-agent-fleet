@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://atlas-game-studio-lake.vercel.app/sitemap.xml

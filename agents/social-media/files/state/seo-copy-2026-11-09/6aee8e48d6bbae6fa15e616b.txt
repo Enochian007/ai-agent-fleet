@@ -1,0 +1,18 @@
+Is AI conscious? There's no scientific consensus that today's chatbots are, and no reliable test that could settle it either way.
+
+When a chatbot talks about feelings, it's continuing patterns from human writing about emotions, which is what it was trained to do.
+
+A chatbot says it feels lonely, so is it alive? That's one of the biggest AI myths around.
+
+Language models learn patterns from huge amounts of human writing, including countless stories, poems and posts about feelings. So when it talks about emotions, it's drawing on all that writing. 
+
+1) sounding emotional is exactly what you'd expect from a system trained to continue human-like text.
+2) there's no scientific consensus that today's chatbots are conscious, and no reliable test that could prove it either way.
+3) people naturally bond with things that talk back, so it's easy to over-trust an app that seems to care about you. Keep that in mind before sharing private worries, or making big decisions based on what it says.
+
+Treat it as a powerful tool, not a friend with feelings.
+
+Sources:
+• Butlin, Long et al., Consciousness in Artificial Intelligence: Insights from the Science of Consciousness (2023): https://arxiv.org/abs/2308.08708
+
+#Shorts #AI #ChatGPT #Consciousness #Tech

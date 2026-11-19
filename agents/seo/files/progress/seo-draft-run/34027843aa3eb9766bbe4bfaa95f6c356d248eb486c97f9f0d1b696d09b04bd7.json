@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "routine": "seo-draft-run",
+  "period": "2026-11-03",
+  "observed_at": "2026-11-03T08:16:19+10:00",
+  "work_id": "draft-queue",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unknown",
+  "summary": "No card marked next by the standup because no property exists yet; research fallback found nothing to file without a property.",
+  "artifacts": [],
+  "blockers": [],
+  "next_action": "Member names a site (card C-001); seo-intake-and-map writes the property block; standup then marks a card next",
+  "next_check": "2026-11-04",
+  "verified_artifacts": []
+}

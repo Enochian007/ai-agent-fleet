@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "routine": "web-site-sweep",
+  "period": "2026-11-13",
+  "observed_at": "2026-11-13T06:55:00+10:00",
+  "work_id": "daily-site-health-sweep",
+  "expected": true,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "All six declared production paths answered 200 directly, host runtime logs showed no error or fatal lines in the last 50 minutes, production builds unchanged since 2026-11-10. Console errors and render perf not measured (no browser route). Unchanged healthy monitoring, so quiet.",
+  "artifacts": [
+    "health/health-latest.md",
+    "health/checks.jsonl"
+  ],
+  "blockers": [
+    {
+      "key": "web-site-sweep:no-browser-headless",
+      "step": "console errors and render perf on tracked paths",
+      "owner": "member",
+      "kind": "access",
+      "evidence": "no browser.headless route on this machine; probe time and connector logs only (2026-11-13)",
+      "verified_at": "2026-11-13T06:55:00+10:00",
+      "next_action": "member provides a headless browser route if console/render measurements are wanted",
+      "next_check": "2026-11-16"
+    }
+  ],
+  "next_action": "web-site-sweep repeats next weekday; member answers the open quantumapp inventory card",
+  "next_check": "2026-11-16",
+  "verified_artifacts": [
+    {
+      "path": "health/health-latest.md",
+      "sha256": "aa7e6d6682afd0830be00618f6002085736a17a2d865ed6a02c61447dc55d41b"
+    },
+    {
+      "path": "health/checks.jsonl",
+      "sha256": "4a8cb1b68a2cffbf362b34ef69abdb51389f78b3f6856663583d7f2826a9c598"
+    }
+  ]
+}

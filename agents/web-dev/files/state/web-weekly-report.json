@@ -1,0 +1,156 @@
+{
+  "last_period": "2026-W46",
+  "started": "2026-11-13T15:42:36+10:00",
+  "ended": "2026-11-13T15:43:33+10:00",
+  "progress": [
+    {
+      "unit": "window",
+      "window": "2026-11-09T00:00:00+10:00 to 2026-11-13T15:42:36+10:00",
+      "at": "2026-11-13T15:42:36+10:00"
+    },
+    {
+      "unit": "fold-checks",
+      "lines": 18,
+      "projects": 6,
+      "at": "2026-11-13T15:43:33+10:00"
+    },
+    {
+      "unit": "fold-incidents",
+      "lines": 0,
+      "at": "2026-11-13T15:43:33+10:00"
+    },
+    {
+      "unit": "fold-runlog",
+      "at": "2026-11-13T15:43:33+10:00"
+    },
+    {
+      "unit": "step5",
+      "fix": null,
+      "stop": null,
+      "at": "2026-11-13T15:43:33+10:00"
+    },
+    {
+      "unit": "replay",
+      "status": "n/a (replay not run)",
+      "at": "2026-11-13T15:43:33+10:00"
+    },
+    {
+      "unit": "report",
+      "path": "reports/report-2026-W46.md",
+      "at": "2026-11-13T15:43:33+10:00"
+    }
+  ],
+  "assumptions": [
+    "changes/, deps/ and platform/ absent; blocks scored n/a (ledger not present).",
+    "No browser tool on this harness; Step 6 skipped, browser-lock.json never written.",
+    "No incidents and no stop candidate qualified, so no cards filed; cards_filed unchanged.",
+    "Window runs 2026-11-09 to the run start; sweep ran 3 mornings (no records 11-11, 11-12)."
+  ],
+  "budget_minutes_used": 1.0,
+  "series": {
+    "projects": {
+      "aegis-pegasus": {
+        "median_response_ms": {
+          "2026-W45": 1278,
+          "2026-W46": 887
+        },
+        "failed_paths": {
+          "2026-W45": 0,
+          "2026-W46": 0
+        }
+      },
+      "aeonpegasus": {
+        "median_response_ms": {
+          "2026-W45": 921,
+          "2026-W46": 886
+        },
+        "failed_paths": {
+          "2026-W45": 0,
+          "2026-W46": 0
+        }
+      },
+      "astrology-pro": {
+        "median_response_ms": {
+          "2026-W45": 1057,
+          "2026-W46": 590
+        },
+        "failed_paths": {
+          "2026-W45": 0,
+          "2026-W46": 0
+        }
+      },
+      "atlas-game-studio": {
+        "median_response_ms": {
+          "2026-W45": 1151,
+          "2026-W46": 829
+        },
+        "failed_paths": {
+          "2026-W45": 0,
+          "2026-W46": 0
+        }
+      },
+      "atlas-nexus": {
+        "median_response_ms": {
+          "2026-W45": 1531,
+          "2026-W46": 1231
+        },
+        "failed_paths": {
+          "2026-W45": 0,
+          "2026-W46": 0
+        }
+      },
+      "iching-oracle": {
+        "median_response_ms": {
+          "2026-W45": 2301,
+          "2026-W46": 2249
+        },
+        "failed_paths": {
+          "2026-W45": 0,
+          "2026-W46": 0
+        }
+      }
+    },
+    "kit": {
+      "incidents_opened": {
+        "2026-W45": 0,
+        "2026-W46": 0
+      },
+      "incidents_closed": {
+        "2026-W45": 0,
+        "2026-W46": 0
+      },
+      "incidents_regressed": {
+        "2026-W45": 0,
+        "2026-W46": 0
+      },
+      "incidents_still_open": {
+        "2026-W45": 0,
+        "2026-W46": 0
+      },
+      "sweep_ok_or_partial": {
+        "2026-W45": 4,
+        "2026-W46": 3
+      }
+    }
+  },
+  "cards_filed": [],
+  "green_streak": {
+    "aegis-pegasus|https://aegis-pegasus.vercel.app/": 2,
+    "aeonpegasus|https://aeonpegasus.vercel.app/": 2,
+    "astrology-pro|https://astrology-pro-ten.vercel.app/": 2,
+    "atlas-game-studio|https://atlas-game-studio-lake.vercel.app/": 2,
+    "atlas-nexus|https://atlas-nexus-blush.vercel.app/": 2,
+    "iching-oracle|https://iching-oracle-kappa.vercel.app/": 2
+  },
+  "replay_results": {},
+  "priority_last_set": [
+    "quantumapp",
+    "aeonpegasus",
+    "atlas-game-studio",
+    "iching-oracle",
+    "astrology-pro",
+    "aegis-pegasus",
+    "atlas-nexus"
+  ],
+  "weeks_scored": 2
+}

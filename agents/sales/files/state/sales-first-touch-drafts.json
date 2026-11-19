@@ -1,0 +1,96 @@
+{
+ "last_period": "2026-11-06",
+ "started": "2026-11-06T08:38:40+10:00",
+ "progress": [
+  "state-written",
+  "claim 308ff65e",
+  "alreadyHave-built (11 contacts)",
+  "selected 3 (c-0021, c-0022, c-0020)",
+  "drafted F-09",
+  "drafted F-10",
+  "drafted F-11",
+  "ledgers-appended",
+  "mailbox-handoff-pending (executor has no browser; accounts.md names no mailbox)",
+  "mailbox-skipped (strategy/accounts.md ## Mailbox n/a not settled)",
+  "runlog-and-claim-closing"
+ ],
+ "recipes": [],
+ "assumptions": [
+  "daily_target absent, used shipped default 5",
+  "caps absent, used shipped default; unused, no mailbox phase in this executor",
+  "field_caps absent, used shipped defaults",
+  "qualified_on absent on rows, ordered by read_on then tests_passed count",
+  "campaign taken from prospect row as segment-1",
+  "strategy/accounts.md Mailbox is n/a (not settled); parent may still compose if a session mailbox exists"
+ ],
+ "budget_minutes_used": 4,
+ "skeletonLog": [
+  {
+   "date": "2026-10-23",
+   "channel": "email",
+   "frameworks": [
+    "gap-question",
+    "observation",
+    "short-note"
+   ]
+  },
+  {
+   "date": "2026-11-03",
+   "channel": "email",
+   "framework": "short-note"
+  },
+  {
+   "date": "2026-11-03",
+   "channel": "email",
+   "framework": "builder-note"
+  },
+  {
+   "date": "2026-11-03",
+   "channel": "email",
+   "framework": "short-note"
+  },
+  {
+   "date": "2026-11-03",
+   "channel": "email",
+   "framework": "builder-note"
+  },
+  {
+   "date": "2026-11-04",
+   "channel": "email",
+   "framework": "observation"
+  },
+  {
+   "date": "2026-11-04",
+   "channel": "email",
+   "framework": "short-note"
+  },
+  {
+   "date": "2026-11-05",
+   "channel": "email",
+   "framework": "gap-question"
+  },
+  {
+   "date": "2026-11-05",
+   "channel": "email",
+   "framework": "builder-note"
+  },
+  {
+   "date": "2026-11-06",
+   "channel": "email",
+   "framework": "observation"
+  },
+  {
+   "date": "2026-11-06",
+   "channel": "email",
+   "framework": "short-note"
+  },
+  {
+   "date": "2026-11-06",
+   "channel": "email",
+   "framework": "gap-question"
+  }
+ ],
+ "next_entry_number": 12,
+ "mailbox_drafted": [],
+ "drafts_count_before": null
+}

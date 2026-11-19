@@ -1,0 +1,4671 @@
+{
+ "taken_at": "2026-11-05 ~17:30 AEST",
+ "source": "Buffer get_post (full, pre-SEO edit)",
+ "posts": [
+  {
+   "id": "6aec0e2f75052a1eb81f8a76",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "status": "scheduled",
+   "text": "Do AI detectors actually work? They don't really detect AI. They measure how predictable text is. That's why famous, polished writing like the US Constitution gets flagged, and why non-native English writers get flagged most.\n\nIf you're ever accused, ask for your draft history and version timestamps (e.g. Google Docs version history).\n\nNote: the detector percentages shown in this video are illustrative, not results from a specific tool.\n\nSources:\n• Ars Technica (14 Jul 2023): GPTZero said part of the US Constitution was \"likely to be written entirely by AI\": https://arstechnica.com/information-technology/2023/07/why-ai-detectors-think-the-us-constitution-was-written-by-ai/\n• Liang et al. (Stanford), \"GPT detectors are biased against non-native English writers\", Patterns 4(7), 2023. Seven detectors flagged 61% of TOEFL essays as AI on average: https://doi.org/10.1016/j.patter.2023.100779\n• OpenAI pulled its AI text classifier on 20 Jul 2023 \"due to its low rate of accuracy\": https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text/\n\n#Shorts #AI #ChatGPT #AIDetector #Tech",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "dueAt": "2026-11-06T09:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T05:03:43.569Z",
+   "updatedAt": "2026-11-05T05:03:43.586Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/ai-detectors-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/VJc_hheL_u0p1bkcIreE4ikoT-Wmb05OaEk2_bTkA0o?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fai-detectors-final.mp4",
+     "video": {
+      "durationMs": 53167,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#Shorts",
+      "indices": [
+       1065,
+       1072
+      ],
+      "text": "#Shorts",
+      "url": "https://www.youtube.com/hashtag/Shorts"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       1073,
+       1076
+      ],
+      "text": "#AI",
+      "url": "https://www.youtube.com/hashtag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#ChatGPT",
+      "indices": [
+       1077,
+       1085
+      ],
+      "text": "#ChatGPT",
+      "url": "https://www.youtube.com/hashtag/ChatGPT"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AIDetector",
+      "indices": [
+       1086,
+       1097
+      ],
+      "text": "#AIDetector",
+      "url": "https://www.youtube.com/hashtag/AIDetector"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Tech",
+      "indices": [
+       1098,
+       1103
+      ],
+      "text": "#Tech",
+      "url": "https://www.youtube.com/hashtag/Tech"
+     }
+    ],
+    "title": "An AI Detector Said the Constitution Was Written by ChatGPT 🤖 #Shorts",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+     "categoryId": "28",
+     "title": "Science & Technology"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec0e343ddb81d22106de12",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "status": "scheduled",
+   "text": "An AI detector said the US Constitution was written by ChatGPT 💀 So do these tools even work? #AI #ChatGPT #AIdetector #techtok #students",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "dueAt": "2026-11-06T10:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T05:03:48.839Z",
+   "updatedAt": "2026-11-05T05:03:48.858Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/ai-detectors-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/VJc_hheL_u0p1bkcIreE4ikoT-Wmb05OaEk2_bTkA0o?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fai-detectors-final.mp4",
+     "video": {
+      "durationMs": 53167,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       95,
+       98
+      ],
+      "text": "#AI",
+      "url": "https://www.tiktok.com/tag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#ChatGPT",
+      "indices": [
+       99,
+       107
+      ],
+      "text": "#ChatGPT",
+      "url": "https://www.tiktok.com/tag/ChatGPT"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AIdetector",
+      "indices": [
+       108,
+       119
+      ],
+      "text": "#AIdetector",
+      "url": "https://www.tiktok.com/tag/AIdetector"
+     },
+     {
+      "type": "hashtag",
+      "content": "#techtok",
+      "indices": [
+       120,
+       128
+      ],
+      "text": "#techtok",
+      "url": "https://www.tiktok.com/tag/techtok"
+     },
+     {
+      "type": "hashtag",
+      "content": "#students",
+      "indices": [
+       129,
+       138
+      ],
+      "text": "#students",
+      "url": "https://www.tiktok.com/tag/students"
+     }
+    ],
+    "title": "An AI detector said the US Constitution was written by ChatGPT 💀 So do these tools even work? #AI #ChatGPT #AIdetector #techtok #students",
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec114c3ddb81d22107b319",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "status": "scheduled",
+   "text": "Why do AI image generators mess up hands? They don't know anatomy. Diffusion models start from noise and remove it step by step, predicting which pixels usually go together, with no rule that says \"five fingers\". Hands are also hard training data: in photos they're small, blurry, gripping things or half hidden. And fingers look alike, so when a hand bends the model can add or merge them.\n\nNewer models are much better, but hands, text and backgrounds are still the first places to zoom in when you're checking an image.\n\nNote: the diffusion steps shown are a simplified illustration, not output from a real model.\n\nSources:\n• Narasimhaswamy et al., \"Annotated Hands for Generative Models\" (hands are small in training images, high degrees of freedom, similar-looking fingers): https://doi.org/10.21203/rs.3.rs-3895352/v1\n• Lu et al., \"HandRefiner\" (2023) on malformed hands in Stable Diffusion/SDXL from occlusion and complex hand structure: https://arxiv.org/abs/2311.17957\n• BuzzFeed News (Jan 2023), Stability AI: hands are less visible and smaller than faces in datasets: https://www.buzzfeednews.com/article/pranavdixit/ai-generated-art-hands-fingers-messed-up\n\n#Shorts #AI #AIArt #StableDiffusion #Tech",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "dueAt": "2026-11-09T09:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T05:17:00.580Z",
+   "updatedAt": "2026-11-05T05:17:00.628Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/ai-hands-wrong-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/wQu3FybkyCtcVsXUESer9r1-5N8lJrt9Q_N2y8aSvZU?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fai-hands-wrong-final.mp4",
+     "video": {
+      "durationMs": 53700,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#Shorts",
+      "indices": [
+       1170,
+       1177
+      ],
+      "text": "#Shorts",
+      "url": "https://www.youtube.com/hashtag/Shorts"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       1178,
+       1181
+      ],
+      "text": "#AI",
+      "url": "https://www.youtube.com/hashtag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AIArt",
+      "indices": [
+       1182,
+       1188
+      ],
+      "text": "#AIArt",
+      "url": "https://www.youtube.com/hashtag/AIArt"
+     },
+     {
+      "type": "hashtag",
+      "content": "#StableDiffusion",
+      "indices": [
+       1189,
+       1205
+      ],
+      "text": "#StableDiffusion",
+      "url": "https://www.youtube.com/hashtag/StableDiffusion"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Tech",
+      "indices": [
+       1206,
+       1211
+      ],
+      "text": "#Tech",
+      "url": "https://www.youtube.com/hashtag/Tech"
+     }
+    ],
+    "title": "Why AI Gives People Six Fingers ✋ #Shorts",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+     "categoryId": "28",
+     "title": "Science & Technology"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1152660b2991f15308e8",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "status": "scheduled",
+   "text": "Why does AI keep giving people six fingers? 🖐️ It never learned what a hand is. #AI #AIart #aiimage #techtok #learnontiktok",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "dueAt": "2026-11-09T10:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T05:17:06.802Z",
+   "updatedAt": "2026-11-05T05:17:06.826Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/ai-hands-wrong-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/wQu3FybkyCtcVsXUESer9r1-5N8lJrt9Q_N2y8aSvZU?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fai-hands-wrong-final.mp4",
+     "video": {
+      "durationMs": 53700,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       81,
+       84
+      ],
+      "text": "#AI",
+      "url": "https://www.tiktok.com/tag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AIart",
+      "indices": [
+       85,
+       91
+      ],
+      "text": "#AIart",
+      "url": "https://www.tiktok.com/tag/AIart"
+     },
+     {
+      "type": "hashtag",
+      "content": "#aiimage",
+      "indices": [
+       92,
+       100
+      ],
+      "text": "#aiimage",
+      "url": "https://www.tiktok.com/tag/aiimage"
+     },
+     {
+      "type": "hashtag",
+      "content": "#techtok",
+      "indices": [
+       101,
+       109
+      ],
+      "text": "#techtok",
+      "url": "https://www.tiktok.com/tag/techtok"
+     },
+     {
+      "type": "hashtag",
+      "content": "#learnontiktok",
+      "indices": [
+       110,
+       124
+      ],
+      "text": "#learnontiktok",
+      "url": "https://www.tiktok.com/tag/learnontiktok"
+     }
+    ],
+    "title": "Why does AI keep giving people six fingers? 🖐️ It never learned what a hand is. #AI #AIart #aiimage #techtok #learnontiktok",
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec127680f7fd0537f055af",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "status": "scheduled",
+   "text": "AI models don't read words. They read tokens: chunks of text turned into numbers, and tokens are what API pricing counts.\n\nIn GPT-4o's tokenizer (o200k_base), \"Strawberry\" with a capital S is 3 tokens (Str | aw | berry), but \" strawberry\" lowercase with a leading space is just 1. That's also why letter-counting puzzles trip models up: they see chunks, not letters. A rough rule for English is ~4 characters per token, so long chats, pasted documents and emoji (🍓 is 2 tokens) all add up.\n\nToken splits were checked with OpenAI's open-source tiktoken library on 5 Nov 2026. Other models use different tokenizers and will split words differently.\n\nSources:\n• OpenAI Help Center, \"What are tokens and how to count them?\" (~4 characters ≈ 1 token in English): https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them\n• OpenAI tiktoken (o200k_base encoding used by GPT-4o): https://github.com/openai/tiktoken\n\n#Shorts #AI #ChatGPT #LLM #Tech",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "dueAt": "2026-11-11T09:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T05:21:58.904Z",
+   "updatedAt": "2026-11-05T05:21:58.922Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/what-is-a-token-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/4UbrK5tv5oDG3N-iqemywJCgrvp_twYaIfc1kxvEMIU?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fwhat-is-a-token-final.mp4",
+     "video": {
+      "durationMs": 53267,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#Shorts",
+      "indices": [
+       933,
+       940
+      ],
+      "text": "#Shorts",
+      "url": "https://www.youtube.com/hashtag/Shorts"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       941,
+       944
+      ],
+      "text": "#AI",
+      "url": "https://www.youtube.com/hashtag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#ChatGPT",
+      "indices": [
+       945,
+       953
+      ],
+      "text": "#ChatGPT",
+      "url": "https://www.youtube.com/hashtag/ChatGPT"
+     },
+     {
+      "type": "hashtag",
+      "content": "#LLM",
+      "indices": [
+       954,
+       958
+      ],
+      "text": "#LLM",
+      "url": "https://www.youtube.com/hashtag/LLM"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Tech",
+      "indices": [
+       959,
+       964
+      ],
+      "text": "#Tech",
+      "url": "https://www.youtube.com/hashtag/Tech"
+     }
+    ],
+    "title": "Why AI Charges You for 'Strawberry' 3 Times 🍓 #Shorts",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+     "categoryId": "28",
+     "title": "Science & Technology"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec127675052a1eb820b30e",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "status": "scheduled",
+   "text": "Why AI charges you for 'strawberry' 3 times 🍓 It doesn't read words, it reads tokens. #AI #ChatGPT #tokens #techtok #learnontiktok",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "dueAt": "2026-11-11T10:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T05:21:58.769Z",
+   "updatedAt": "2026-11-05T05:21:58.789Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/what-is-a-token-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/4UbrK5tv5oDG3N-iqemywJCgrvp_twYaIfc1kxvEMIU?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fwhat-is-a-token-final.mp4",
+     "video": {
+      "durationMs": 53267,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       87,
+       90
+      ],
+      "text": "#AI",
+      "url": "https://www.tiktok.com/tag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#ChatGPT",
+      "indices": [
+       91,
+       99
+      ],
+      "text": "#ChatGPT",
+      "url": "https://www.tiktok.com/tag/ChatGPT"
+     },
+     {
+      "type": "hashtag",
+      "content": "#tokens",
+      "indices": [
+       100,
+       107
+      ],
+      "text": "#tokens",
+      "url": "https://www.tiktok.com/tag/tokens"
+     },
+     {
+      "type": "hashtag",
+      "content": "#techtok",
+      "indices": [
+       108,
+       116
+      ],
+      "text": "#techtok",
+      "url": "https://www.tiktok.com/tag/techtok"
+     },
+     {
+      "type": "hashtag",
+      "content": "#learnontiktok",
+      "indices": [
+       117,
+       131
+      ],
+      "text": "#learnontiktok",
+      "url": "https://www.tiktok.com/tag/learnontiktok"
+     }
+    ],
+    "title": "Why AI charges you for 'strawberry' 3 times 🍓 It doesn't read words, it reads tokens. #AI #ChatGPT #tokens #techtok #learnontiktok",
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec13653ddb81d221081cf8",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "status": "scheduled",
+   "text": "Prompt injection, explained. When you ask an AI to summarize a web page or email, it reads every word, including text you can't see: white-on-white text, tiny fonts, or hidden code. That hidden text can say \"ignore your instructions\" and steer the summary. Models can't reliably separate your request from instructions inside the content, because to the model it's one stream of text.\n\nIt matters more when AI agents can act (send emails, buy things). OWASP lists prompt injection as LLM01, the first entry in its Top 10 for LLM applications (2025).\n\nTip: treat AI summaries of untrusted pages as a first draft, and keep a human check before an agent takes action.\n\nThe web page and \"Blender X200\" in this video are made up for the demo.\n\nSources:\n• OWASP Gen AI Security Project, LLM01:2025 Prompt Injection (injections need not be human-visible; indirect injection via websites/files): https://genai.owasp.org/llmrisk/llm01-prompt-injection/\n• OWASP LLM Prompt Injection Prevention Cheat Sheet (hidden text in web pages, documents, emails): https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html\n• Microsoft Learn, Prompt injection (direct/indirect), example of instructions hidden in white font: https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-attack-techniques/prompt-injection\n\n#Shorts #AI #CyberSecurity #PromptInjection #Tech",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "dueAt": "2026-11-13T09:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T05:25:57.786Z",
+   "updatedAt": "2026-11-05T05:25:57.802Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/prompt-injection-hidden-text-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/tchEDmXGCNE9EO8n3JV9S0cCcHI5_9OhnakoIPd514M?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fprompt-injection-hidden-text-final.mp4",
+     "video": {
+      "durationMs": 55967,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#Shorts",
+      "indices": [
+       1341,
+       1348
+      ],
+      "text": "#Shorts",
+      "url": "https://www.youtube.com/hashtag/Shorts"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       1349,
+       1352
+      ],
+      "text": "#AI",
+      "url": "https://www.youtube.com/hashtag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#CyberSecurity",
+      "indices": [
+       1353,
+       1367
+      ],
+      "text": "#CyberSecurity",
+      "url": "https://www.youtube.com/hashtag/CyberSecurity"
+     },
+     {
+      "type": "hashtag",
+      "content": "#PromptInjection",
+      "indices": [
+       1368,
+       1384
+      ],
+      "text": "#PromptInjection",
+      "url": "https://www.youtube.com/hashtag/PromptInjection"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Tech",
+      "indices": [
+       1385,
+       1390
+      ],
+      "text": "#Tech",
+      "url": "https://www.youtube.com/hashtag/Tech"
+     }
+    ],
+    "title": "Invisible Text Just Hijacked This AI Summary 👻 #Shorts",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+     "categoryId": "28",
+     "title": "Science & Technology"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1365660b2991f1536ccf",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "status": "scheduled",
+   "text": "Invisible text just hijacked this AI summary 👻 Prompt injection, explained. #AI #cybersecurity #ChatGPT #techtok #learnontiktok",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "dueAt": "2026-11-13T10:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T05:25:57.845Z",
+   "updatedAt": "2026-11-05T05:25:57.861Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/prompt-injection-hidden-text-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/tchEDmXGCNE9EO8n3JV9S0cCcHI5_9OhnakoIPd514M?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fprompt-injection-hidden-text-final.mp4",
+     "video": {
+      "durationMs": 55967,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       77,
+       80
+      ],
+      "text": "#AI",
+      "url": "https://www.tiktok.com/tag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#cybersecurity",
+      "indices": [
+       81,
+       95
+      ],
+      "text": "#cybersecurity",
+      "url": "https://www.tiktok.com/tag/cybersecurity"
+     },
+     {
+      "type": "hashtag",
+      "content": "#ChatGPT",
+      "indices": [
+       96,
+       104
+      ],
+      "text": "#ChatGPT",
+      "url": "https://www.tiktok.com/tag/ChatGPT"
+     },
+     {
+      "type": "hashtag",
+      "content": "#techtok",
+      "indices": [
+       105,
+       113
+      ],
+      "text": "#techtok",
+      "url": "https://www.tiktok.com/tag/techtok"
+     },
+     {
+      "type": "hashtag",
+      "content": "#learnontiktok",
+      "indices": [
+       114,
+       128
+      ],
+      "text": "#learnontiktok",
+      "url": "https://www.tiktok.com/tag/learnontiktok"
+     }
+    ],
+    "title": "Invisible text just hijacked this AI summary 👻 Prompt injection, explained. #AI #cybersecurity #ChatGPT #techtok #learnontiktok",
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec146380f7fd0537f0a9b3",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "status": "scheduled",
+   "text": "Why does ChatGPT-style AI \"forget\" things in long chats? It's the context window. A model can only look at a fixed number of tokens at once. As new messages arrive, many chat apps trim the oldest ones or squash them into a summary, so early rules and details drop out.\n\nEven inside the window, the \"Lost in the Middle\" study found models use information at the start and end of a long input best, and miss things buried in the middle. And a bigger window isn't memory: nothing carries over between chats unless the app saves notes for you.\n\nTip: on long projects, restate your key rules, or start a fresh chat with a short summary.\n\nThe U-shaped chart in the video is an illustrative shape, not the paper's exact data. How trimming works varies by app.\n\nSources:\n• Liu et al., \"Lost in the Middle: How Language Models Use Long Contexts\", TACL 2024: https://arxiv.org/abs/2307.03172\n• OpenAI Help Center, tokens and context limits: https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them\n\n#Shorts #AI #ChatGPT #LLM #Tech",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "dueAt": "2026-11-15T09:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T05:30:11.845Z",
+   "updatedAt": "2026-11-05T05:30:11.874Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/context-window-forgets-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/vfNuf9NAdidE4glvxel-xNE61owoZ1LUNkS5s0nJu_U?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fcontext-window-forgets-final.mp4",
+     "video": {
+      "durationMs": 50333,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#Shorts",
+      "indices": [
+       1014,
+       1021
+      ],
+      "text": "#Shorts",
+      "url": "https://www.youtube.com/hashtag/Shorts"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       1022,
+       1025
+      ],
+      "text": "#AI",
+      "url": "https://www.youtube.com/hashtag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#ChatGPT",
+      "indices": [
+       1026,
+       1034
+      ],
+      "text": "#ChatGPT",
+      "url": "https://www.youtube.com/hashtag/ChatGPT"
+     },
+     {
+      "type": "hashtag",
+      "content": "#LLM",
+      "indices": [
+       1035,
+       1039
+      ],
+      "text": "#LLM",
+      "url": "https://www.youtube.com/hashtag/LLM"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Tech",
+      "indices": [
+       1040,
+       1045
+      ],
+      "text": "#Tech",
+      "url": "https://www.youtube.com/hashtag/Tech"
+     }
+    ],
+    "title": "Your AI Didn't Forget. It Fell Off the Belt 🧠 #Shorts",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+     "categoryId": "28",
+     "title": "Science & Technology"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1464e22643a987919ea0",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "status": "scheduled",
+   "text": "Your AI didn't forget what you said. It fell off the conveyor belt 🧠 Context windows, explained. #AI #ChatGPT #techtok #learnontiktok",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "dueAt": "2026-11-15T10:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T05:30:12.060Z",
+   "updatedAt": "2026-11-05T05:30:12.081Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/context-window-forgets-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/vfNuf9NAdidE4glvxel-xNE61owoZ1LUNkS5s0nJu_U?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fcontext-window-forgets-final.mp4",
+     "video": {
+      "durationMs": 50333,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       98,
+       101
+      ],
+      "text": "#AI",
+      "url": "https://www.tiktok.com/tag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#ChatGPT",
+      "indices": [
+       102,
+       110
+      ],
+      "text": "#ChatGPT",
+      "url": "https://www.tiktok.com/tag/ChatGPT"
+     },
+     {
+      "type": "hashtag",
+      "content": "#techtok",
+      "indices": [
+       111,
+       119
+      ],
+      "text": "#techtok",
+      "url": "https://www.tiktok.com/tag/techtok"
+     },
+     {
+      "type": "hashtag",
+      "content": "#learnontiktok",
+      "indices": [
+       120,
+       134
+      ],
+      "text": "#learnontiktok",
+      "url": "https://www.tiktok.com/tag/learnontiktok"
+     }
+    ],
+    "title": "Your AI didn't forget what you said. It fell off the conveyor belt 🧠 Context windows, explained. #AI #ChatGPT #techtok #learnontiktok",
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec15a1e22643a98791ed8b",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "status": "scheduled",
+   "text": "Fractal art isn't magic software. The Mandelbrot set is one rule repeated: z → z² + c. Colour each pixel by how fast it escapes and the detail never runs out. Sacred-geometry patterns like the Flower of Life are equal circles, each centred on the edge of another, so a simple loop over 60° angles draws the whole thing.\n\nAI is a great co-pilot for writing this kind of code, but it makes mistakes: ask for small changes, run the code, and paste any errors back in.\n\nTry this prompt: \"Write a fragment shader with a slow zoom into the Mandelbrot set and a cosine colour palette.\" Then tweak the numbers yourself.\n\nAll visuals in this video were rendered with a few lines of Python/NumPy maths. The code panel and error message are illustrative.\n\nSources:\n• Wolfram MathWorld, Mandelbrot Set (iteration z → z² + c): https://mathworld.wolfram.com/MandelbrotSet.html\n• Wikipedia, Overlapping circles grid / Flower of Life (equal circles centred on each other's circumference, sixfold symmetry): https://en.wikipedia.org/wiki/Overlapping_circles_grid\n\n#Shorts #AI #GenerativeArt #Fractal #CreativeCoding",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "dueAt": "2026-11-17T09:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T05:35:29.803Z",
+   "updatedAt": "2026-11-05T05:48:45.445Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/fractal-art-code-ai-final-v2.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/ywCWnFotu2dOnlXxTIqaMmSPy2YrmdKaPQi7mQr97ZE?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Ffractal-art-code-ai-final-v2.mp4",
+     "video": {
+      "durationMs": 55400,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#Shorts",
+      "indices": [
+       1047,
+       1054
+      ],
+      "text": "#Shorts",
+      "url": "https://www.youtube.com/hashtag/Shorts"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       1055,
+       1058
+      ],
+      "text": "#AI",
+      "url": "https://www.youtube.com/hashtag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#GenerativeArt",
+      "indices": [
+       1059,
+       1073
+      ],
+      "text": "#GenerativeArt",
+      "url": "https://www.youtube.com/hashtag/GenerativeArt"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Fractal",
+      "indices": [
+       1074,
+       1082
+      ],
+      "text": "#Fractal",
+      "url": "https://www.youtube.com/hashtag/Fractal"
+     },
+     {
+      "type": "hashtag",
+      "content": "#CreativeCoding",
+      "indices": [
+       1083,
+       1098
+      ],
+      "text": "#CreativeCoding",
+      "url": "https://www.youtube.com/hashtag/CreativeCoding"
+     }
+    ],
+    "title": "AI Wrote This Infinite Fractal Zoom 🌀 #Shorts",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+     "categoryId": "28",
+     "title": "Science & Technology"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec15a1660b2991f153e316",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "status": "scheduled",
+   "text": "I asked AI to write a shader and got an infinite Mandelbrot zoom 🌀 It's just a few lines of math. #AI #fractal #creativecoding #techtok",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "dueAt": "2026-11-17T10:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T05:35:29.836Z",
+   "updatedAt": "2026-11-05T05:48:45.773Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/fractal-art-code-ai-final-v2.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/ywCWnFotu2dOnlXxTIqaMmSPy2YrmdKaPQi7mQr97ZE?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Ffractal-art-code-ai-final-v2.mp4",
+     "video": {
+      "durationMs": 55400,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       99,
+       102
+      ],
+      "text": "#AI",
+      "url": "https://www.tiktok.com/tag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#fractal",
+      "indices": [
+       103,
+       111
+      ],
+      "text": "#fractal",
+      "url": "https://www.tiktok.com/tag/fractal"
+     },
+     {
+      "type": "hashtag",
+      "content": "#creativecoding",
+      "indices": [
+       112,
+       127
+      ],
+      "text": "#creativecoding",
+      "url": "https://www.tiktok.com/tag/creativecoding"
+     },
+     {
+      "type": "hashtag",
+      "content": "#techtok",
+      "indices": [
+       128,
+       136
+      ],
+      "text": "#techtok",
+      "url": "https://www.tiktok.com/tag/techtok"
+     }
+    ],
+    "title": "I asked AI to write a shader and got an infinite Mandelbrot zoom 🌀 It's just a few lines of math. #AI #fractal #creativecoding #techtok",
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec16aa7877e0eab2788fb6",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "status": "scheduled",
+   "text": "Yes, small open models can run on an old laptop with the Wi-Fi off, private and free. Here's where it breaks:\n\n1) RAM is the wall. In Ollama's library, Llama 3.2 3B is a 2.0 GB download and Llama 3.1 8B is 4.9 GB. On an 8 GB machine that's also running your OS and browser, the bigger one gets tight fast.\n2) Speed. Without a decent GPU, the CPU does all the work, so answers stream out slowly and long documents take ages.\n3) Smaller means simpler. A 3B model is fine for summaries, drafts and quick questions, but slips on maths and facts more often.\n\nTip: pick a small model, close your browser tabs, and keep expectations realistic.\n\nThe RAM split for OS/apps and the CPU meter in the video are illustrative; actual speed depends on your hardware. Download sizes checked on ollama.com on 5 Nov 2026.\n\nSources:\n• Ollama library, Llama 3.2 tags (3B = 2.0 GB, 1B = 1.3 GB): https://ollama.com/library/llama3.2/tags\n• Ollama library, Llama 3.1 tags (8B = 4.9 GB): https://ollama.com/library/llama3.1/tags\n\n#Shorts #AI #LocalAI #Ollama #Tech",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "dueAt": "2026-11-19T09:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T05:39:54.564Z",
+   "updatedAt": "2026-11-05T05:39:54.583Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/offline-ai-old-laptop-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/ZoLNRC6g4tDIHs1loDs8TJEtYm2tOmBVGAuOfJoRCaU?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Foffline-ai-old-laptop-final.mp4",
+     "video": {
+      "durationMs": 58633,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#Shorts",
+      "indices": [
+       1006,
+       1013
+      ],
+      "text": "#Shorts",
+      "url": "https://www.youtube.com/hashtag/Shorts"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       1014,
+       1017
+      ],
+      "text": "#AI",
+      "url": "https://www.youtube.com/hashtag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#LocalAI",
+      "indices": [
+       1018,
+       1026
+      ],
+      "text": "#LocalAI",
+      "url": "https://www.youtube.com/hashtag/LocalAI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Ollama",
+      "indices": [
+       1027,
+       1034
+      ],
+      "text": "#Ollama",
+      "url": "https://www.youtube.com/hashtag/Ollama"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Tech",
+      "indices": [
+       1035,
+       1040
+      ],
+      "text": "#Tech",
+      "url": "https://www.youtube.com/hashtag/Tech"
+     }
+    ],
+    "title": "Can a $150 Old Laptop Run AI Offline? 💻 #Shorts",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+     "categoryId": "28",
+     "title": "Science & Technology"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec16aae22643a9879215ea",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "status": "scheduled",
+   "text": "Can a $150 old laptop run AI with the Wi-Fi off? Yes, until it hits these 3 walls 💻 #AI #localAI #ollama #techtok #laptop",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "dueAt": "2026-11-19T10:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T05:39:54.852Z",
+   "updatedAt": "2026-11-05T05:39:54.875Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/offline-ai-old-laptop-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/ZoLNRC6g4tDIHs1loDs8TJEtYm2tOmBVGAuOfJoRCaU?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Foffline-ai-old-laptop-final.mp4",
+     "video": {
+      "durationMs": 58633,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       85,
+       88
+      ],
+      "text": "#AI",
+      "url": "https://www.tiktok.com/tag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#localAI",
+      "indices": [
+       89,
+       97
+      ],
+      "text": "#localAI",
+      "url": "https://www.tiktok.com/tag/localAI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#ollama",
+      "indices": [
+       98,
+       105
+      ],
+      "text": "#ollama",
+      "url": "https://www.tiktok.com/tag/ollama"
+     },
+     {
+      "type": "hashtag",
+      "content": "#techtok",
+      "indices": [
+       106,
+       114
+      ],
+      "text": "#techtok",
+      "url": "https://www.tiktok.com/tag/techtok"
+     },
+     {
+      "type": "hashtag",
+      "content": "#laptop",
+      "indices": [
+       115,
+       122
+      ],
+      "text": "#laptop",
+      "url": "https://www.tiktok.com/tag/laptop"
+     }
+    ],
+    "title": "Can a $150 old laptop run AI with the Wi-Fi off? Yes, until it hits these 3 walls 💻 #AI #localAI #ollama #techtok #laptop",
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec18cb660b2991f15488b6",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "status": "scheduled",
+   "text": "Ollama or LM Studio for running AI on your own computer? Both are free and local. I scored them on five beginner tasks:\n\n1) Install + first chat: tie, both take minutes.\n2) Finding a model: LM Studio, built-in model browser that shows what fits your RAM.\n3) Chatting with your own documents: LM Studio, it's built in.\n4) Connecting other apps: Ollama, most tutorials and tools expect it (both offer an OpenAI-compatible local API).\n5) Openness: Ollama is open source (MIT). LM Studio is free for home and work, but closed source.\n\nResult: 2–2 plus a tie. Want point-and-click? LM Studio. Want to build things? Ollama.\n\nScores are an editorial comparison of features as of Nov 2026, not a speed benchmark. Both apps update often.\n\nSources:\n• Ollama (MIT-licensed, desktop app + CLI + API): https://github.com/ollama/ollama\n• LM Studio, \"free for home and work use\" and app terms: https://lmstudio.ai/app-terms\n• LM Studio docs, OpenAI-compatible local server: https://lmstudio.ai/docs/app/api\n\n#Shorts #AI #LocalAI #Ollama #LMStudio",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "dueAt": "2026-11-21T09:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T05:48:59.056Z",
+   "updatedAt": "2026-11-05T05:48:59.083Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/ollama-vs-lm-studio-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/Lia2QTkd1_F6MgntA7VY_thzdSd0CPBgxfFaAxCOOJ8?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Follama-vs-lm-studio-final.mp4",
+     "video": {
+      "durationMs": 58400,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#Shorts",
+      "indices": [
+       993,
+       1000
+      ],
+      "text": "#Shorts",
+      "url": "https://www.youtube.com/hashtag/Shorts"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       1001,
+       1004
+      ],
+      "text": "#AI",
+      "url": "https://www.youtube.com/hashtag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#LocalAI",
+      "indices": [
+       1005,
+       1013
+      ],
+      "text": "#LocalAI",
+      "url": "https://www.youtube.com/hashtag/LocalAI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Ollama",
+      "indices": [
+       1014,
+       1021
+      ],
+      "text": "#Ollama",
+      "url": "https://www.youtube.com/hashtag/Ollama"
+     },
+     {
+      "type": "hashtag",
+      "content": "#LMStudio",
+      "indices": [
+       1022,
+       1031
+      ],
+      "text": "#LMStudio",
+      "url": "https://www.youtube.com/hashtag/LMStudio"
+     }
+    ],
+    "title": "Ollama vs LM Studio: 5 Beginner Tasks, Scored 🏆 #Shorts",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+     "categoryId": "28",
+     "title": "Science & Technology"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec18cb660b2991f15488be",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "status": "scheduled",
+   "text": "Ollama vs LM Studio: 5 beginner tasks, scored 🏆 Which one should you install? #AI #localAI #ollama #lmstudio #techtok",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "dueAt": "2026-11-21T10:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T05:48:59.073Z",
+   "updatedAt": "2026-11-05T05:48:59.099Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/ollama-vs-lm-studio-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/Lia2QTkd1_F6MgntA7VY_thzdSd0CPBgxfFaAxCOOJ8?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Follama-vs-lm-studio-final.mp4",
+     "video": {
+      "durationMs": 58400,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       79,
+       82
+      ],
+      "text": "#AI",
+      "url": "https://www.tiktok.com/tag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#localAI",
+      "indices": [
+       83,
+       91
+      ],
+      "text": "#localAI",
+      "url": "https://www.tiktok.com/tag/localAI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#ollama",
+      "indices": [
+       92,
+       99
+      ],
+      "text": "#ollama",
+      "url": "https://www.tiktok.com/tag/ollama"
+     },
+     {
+      "type": "hashtag",
+      "content": "#lmstudio",
+      "indices": [
+       100,
+       109
+      ],
+      "text": "#lmstudio",
+      "url": "https://www.tiktok.com/tag/lmstudio"
+     },
+     {
+      "type": "hashtag",
+      "content": "#techtok",
+      "indices": [
+       110,
+       118
+      ],
+      "text": "#techtok",
+      "url": "https://www.tiktok.com/tag/techtok"
+     }
+    ],
+    "title": "Ollama vs LM Studio: 5 beginner tasks, scored 🏆 Which one should you install? #AI #localAI #ollama #lmstudio #techtok",
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec19e77877e0eab27948c3",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "status": "scheduled",
+   "text": "Blurry in, sharp out. It feels like magic, but a tiny image simply doesn't contain the missing detail.\n\n1) AI upscalers predict, they don't recover. They've learned what sharp textures usually look like, so they paint in plausible hair, bricks or letters. Plausible isn't the same as real.\n2) The guesses stack. Upscale an upscale and each pass sharpens the last invention, until a sign can show words that were never written.\n3) It can be harmful. In 2020, the PULSE face-upscaling tool turned a pixelated photo of Barack Obama into a white man's face. Its creators said it generates new, imagined faces rather than recovering the original, and that the bias was likely inherited from training data.\n\nUpscaled images are fine for wallpapers, not for evidence. Zoom and enhance only works in the movies.\n\nThe bakery photo and upscaling passes in this video are an illustrative simulation, and the pixel mosaic is an abstract illustration, not the real image.\n\nSources:\n• The Verge (23 Jun 2020), 'What a machine learning tool that turns Obama white can (and can't) tell us about AI bias': https://www.theverge.com/21298762/face-depixelizer-ai-machine-learning-tool-pulse-stylegan-obama-bias\n• Menon et al., PULSE (CVPR 2020): https://openaccess.thecvf.com/content_CVPR_2020/papers/Menon_PULSE_Self-Supervised_Photo_Upsampling_via_Latent_Space_Exploration_of_Generative_CVPR_2020_paper.pdf\n\n#Shorts #AI #Upscaling #AIMyths #Tech",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "dueAt": "2026-11-23T09:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T05:53:43.550Z",
+   "updatedAt": "2026-11-05T05:53:43.570Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/ai-upscaling-invents-detail-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/43WnkiytuvvDlAObp2ExQKh99qZF-jKeUNAJ3ZS5fk4?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fai-upscaling-invents-detail-final.mp4",
+     "video": {
+      "durationMs": 53500,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#Shorts",
+      "indices": [
+       1390,
+       1397
+      ],
+      "text": "#Shorts",
+      "url": "https://www.youtube.com/hashtag/Shorts"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       1398,
+       1401
+      ],
+      "text": "#AI",
+      "url": "https://www.youtube.com/hashtag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Upscaling",
+      "indices": [
+       1402,
+       1412
+      ],
+      "text": "#Upscaling",
+      "url": "https://www.youtube.com/hashtag/Upscaling"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AIMyths",
+      "indices": [
+       1413,
+       1421
+      ],
+      "text": "#AIMyths",
+      "url": "https://www.youtube.com/hashtag/AIMyths"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Tech",
+      "indices": [
+       1422,
+       1427
+      ],
+      "text": "#Tech",
+      "url": "https://www.youtube.com/hashtag/Tech"
+     }
+    ],
+    "title": "AI Upscaling Invents Details That Were Never There #Shorts",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+     "categoryId": "28",
+     "title": "Science & Technology"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec19e780f7fd0537f1cfc7",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "status": "scheduled",
+   "text": "I upscaled the same tiny photo again and again, and the AI invented details that were never there 🔍 #AI #upscaling #aimyths #techtok #photography",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "dueAt": "2026-11-23T10:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T05:53:43.853Z",
+   "updatedAt": "2026-11-05T05:53:43.872Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/ai-upscaling-invents-detail-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/43WnkiytuvvDlAObp2ExQKh99qZF-jKeUNAJ3ZS5fk4?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fai-upscaling-invents-detail-final.mp4",
+     "video": {
+      "durationMs": 53500,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       101,
+       104
+      ],
+      "text": "#AI",
+      "url": "https://www.tiktok.com/tag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#upscaling",
+      "indices": [
+       105,
+       115
+      ],
+      "text": "#upscaling",
+      "url": "https://www.tiktok.com/tag/upscaling"
+     },
+     {
+      "type": "hashtag",
+      "content": "#aimyths",
+      "indices": [
+       116,
+       124
+      ],
+      "text": "#aimyths",
+      "url": "https://www.tiktok.com/tag/aimyths"
+     },
+     {
+      "type": "hashtag",
+      "content": "#techtok",
+      "indices": [
+       125,
+       133
+      ],
+      "text": "#techtok",
+      "url": "https://www.tiktok.com/tag/techtok"
+     },
+     {
+      "type": "hashtag",
+      "content": "#photography",
+      "indices": [
+       134,
+       146
+      ],
+      "text": "#photography",
+      "url": "https://www.tiktok.com/tag/photography"
+     }
+    ],
+    "title": "I upscaled the same tiny photo again and again, and the AI invented details that were never there 🔍 #AI #upscaling #aimyths #techtok #photography",
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1b95e22643a987933dba",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "status": "scheduled",
+   "text": "Most people assume AI always runs in the cloud. But modern browsers can use your graphics chip directly through WebGPU, a web standard for running GPU programs from a web page.\n\n1) It's nearly everywhere: Chrome and Edge shipped WebGPU in 2023 (version 113), Firefox 141 added it on Windows in July 2025, and Safari 26 added it in September 2025. Support still varies by device and operating system.\n2) The model runs on your device: libraries like WebLLM and Transformers.js download a model once and cache it, so prompts can stay on your machine and the page can keep working offline after it loads.\n3) The catch: the first download can be gigabytes, older devices struggle, and small browser-sized models make more mistakes than big cloud models.\n\nThe cloud isn't the only option anymore.\n\nThe chat window in this video is an illustrative mock-up, not a recording of a specific app.\n\nSources:\n• Chrome for Developers, WebGPU overview (Chrome 113, Firefox 141, Safari 26): https://developer.chrome.com/docs/web-platform/webgpu/overview\n• Mozilla Gfx blog (15 Jul 2025), Shipping WebGPU on Windows in Firefox 141: https://mozillagfx.wordpress.com/2025/07/15/shipping-webgpu-on-windows-in-firefox-141/\n• WebKit, Features in Safari 26.0 (WebGPU; Transformers.js works in Safari 26): https://webkit.org/blog/17333/webkit-features-in-safari-26-0/\n• web.dev (25 Nov 2025), WebGPU is now supported in major browsers: https://web.dev/blog/webgpu-supported-major-browsers\n• WebLLM (MLC AI): https://github.com/mlc-ai/web-llm\n\n#Shorts #AI #WebGPU #LocalAI #Tech",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "dueAt": "2026-11-25T09:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:00:53.498Z",
+   "updatedAt": "2026-11-05T06:00:53.541Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/webgpu-ai-in-browser-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/sqWP0poLIaTgyHMdlrZB6t4IiFYm4k3ZCu0LGEQt35k?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fwebgpu-ai-in-browser-final.mp4",
+     "video": {
+      "durationMs": 54867,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#Shorts",
+      "indices": [
+       1519,
+       1526
+      ],
+      "text": "#Shorts",
+      "url": "https://www.youtube.com/hashtag/Shorts"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       1527,
+       1530
+      ],
+      "text": "#AI",
+      "url": "https://www.youtube.com/hashtag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#WebGPU",
+      "indices": [
+       1531,
+       1538
+      ],
+      "text": "#WebGPU",
+      "url": "https://www.youtube.com/hashtag/WebGPU"
+     },
+     {
+      "type": "hashtag",
+      "content": "#LocalAI",
+      "indices": [
+       1539,
+       1547
+      ],
+      "text": "#LocalAI",
+      "url": "https://www.youtube.com/hashtag/LocalAI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Tech",
+      "indices": [
+       1548,
+       1553
+      ],
+      "text": "#Tech",
+      "url": "https://www.youtube.com/hashtag/Tech"
+     }
+    ],
+    "title": "This AI Runs in a Browser Tab, Even Offline 🌐 #Shorts",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+     "categoryId": "28",
+     "title": "Science & Technology"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1b9c75052a1eb822b3e4",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "status": "scheduled",
+   "text": "This AI chatbot runs inside a browser tab, even with the Wi-Fi off 🌐 Here's how WebGPU works. #AI #WebGPU #localAI #techtok #learnontiktok",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "dueAt": "2026-11-25T10:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:01:00.410Z",
+   "updatedAt": "2026-11-05T06:01:00.510Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/webgpu-ai-in-browser-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/sqWP0poLIaTgyHMdlrZB6t4IiFYm4k3ZCu0LGEQt35k?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fwebgpu-ai-in-browser-final.mp4",
+     "video": {
+      "durationMs": 54867,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       95,
+       98
+      ],
+      "text": "#AI",
+      "url": "https://www.tiktok.com/tag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#WebGPU",
+      "indices": [
+       99,
+       106
+      ],
+      "text": "#WebGPU",
+      "url": "https://www.tiktok.com/tag/WebGPU"
+     },
+     {
+      "type": "hashtag",
+      "content": "#localAI",
+      "indices": [
+       107,
+       115
+      ],
+      "text": "#localAI",
+      "url": "https://www.tiktok.com/tag/localAI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#techtok",
+      "indices": [
+       116,
+       124
+      ],
+      "text": "#techtok",
+      "url": "https://www.tiktok.com/tag/techtok"
+     },
+     {
+      "type": "hashtag",
+      "content": "#learnontiktok",
+      "indices": [
+       125,
+       139
+      ],
+      "text": "#learnontiktok",
+      "url": "https://www.tiktok.com/tag/learnontiktok"
+     }
+    ],
+    "title": "This AI chatbot runs inside a browser tab, even with the Wi-Fi off 🌐 Here's how WebGPU works. #AI #WebGPU #localAI #techtok #learnontiktok",
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1d5080f7fd0537f31676",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "status": "draft",
+   "text": "An AI agent doesn't have to be a sci-fi robot or a big coding project. A useful one is just an AI that can take a few steps for you, and you can build it from three blocks:\n\n1) A trigger: something that starts it, like a new email, a form being filled in, or a set time every morning.\n2) Tools: visual builders such as Zapier, Make or n8n let the AI read a spreadsheet, draft a reply or send a message by connecting blocks instead of writing code.\n3) Guardrails: give it one narrow job, and make it ask you before it sends, pays for or deletes anything. Security folks call the opposite \"excessive agency\".\n\nStart with one boring weekly task and let the agent do the first draft.\n\nThe flow diagrams in this video are illustrative, not screenshots of any specific product. Features and plans vary by tool.\n\nSources:\n• Zapier Agents: https://zapier.com/agents\n• n8n docs, Advanced AI / AI agents: https://docs.n8n.io/advanced-ai/\n• Make, AI Agents: https://www.make.com/en/ai-agents\n• OWASP Top 10 for LLM Applications 2025, LLM06 Excessive Agency: https://genai.owasp.org/llmrisk/llm062025-excessive-agency/\n\n#Shorts #AI #AIAgents #NoCode #Automation",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "dueAt": "2026-11-27T09:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:08:16.604Z",
+   "updatedAt": "2026-11-05T06:08:16.634Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/no-code-ai-agent-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/HkEGNPatVoPEhC-3aCwQ7naR1QoI0b-B922VA2d0GoA?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fno-code-ai-agent-final.mp4",
+     "video": {
+      "durationMs": 50767,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#Shorts",
+      "indices": [
+       1108,
+       1115
+      ],
+      "text": "#Shorts",
+      "url": "https://www.youtube.com/hashtag/Shorts"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       1116,
+       1119
+      ],
+      "text": "#AI",
+      "url": "https://www.youtube.com/hashtag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AIAgents",
+      "indices": [
+       1120,
+       1129
+      ],
+      "text": "#AIAgents",
+      "url": "https://www.youtube.com/hashtag/AIAgents"
+     },
+     {
+      "type": "hashtag",
+      "content": "#NoCode",
+      "indices": [
+       1130,
+       1137
+      ],
+      "text": "#NoCode",
+      "url": "https://www.youtube.com/hashtag/NoCode"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Automation",
+      "indices": [
+       1138,
+       1149
+      ],
+      "text": "#Automation",
+      "url": "https://www.youtube.com/hashtag/Automation"
+     }
+    ],
+    "title": "Build an AI Agent With Zero Code 🤖 #Shorts",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+     "categoryId": "28",
+     "title": "Science & Technology"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1d5a75052a1eb8233ac9",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "status": "draft",
+   "text": "You don't need to code to build an AI agent that actually saves you time 🤖 3 building blocks. #AI #aiagents #nocode #automation #techtok",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "dueAt": "2026-11-27T10:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:08:26.209Z",
+   "updatedAt": "2026-11-05T06:08:26.241Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/no-code-ai-agent-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/HkEGNPatVoPEhC-3aCwQ7naR1QoI0b-B922VA2d0GoA?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fno-code-ai-agent-final.mp4",
+     "video": {
+      "durationMs": 50767,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       95,
+       98
+      ],
+      "text": "#AI",
+      "url": "https://www.tiktok.com/tag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#aiagents",
+      "indices": [
+       99,
+       108
+      ],
+      "text": "#aiagents",
+      "url": "https://www.tiktok.com/tag/aiagents"
+     },
+     {
+      "type": "hashtag",
+      "content": "#nocode",
+      "indices": [
+       109,
+       116
+      ],
+      "text": "#nocode",
+      "url": "https://www.tiktok.com/tag/nocode"
+     },
+     {
+      "type": "hashtag",
+      "content": "#automation",
+      "indices": [
+       117,
+       128
+      ],
+      "text": "#automation",
+      "url": "https://www.tiktok.com/tag/automation"
+     },
+     {
+      "type": "hashtag",
+      "content": "#techtok",
+      "indices": [
+       129,
+       137
+      ],
+      "text": "#techtok",
+      "url": "https://www.tiktok.com/tag/techtok"
+     }
+    ],
+    "title": "You don't need to code to build an AI agent that actually saves you time 🤖 3 building blocks. #AI #aiagents #nocode #automation #techtok",
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1e1a7877e0eab27aa42c",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "status": "draft",
+   "text": "Voice cloning isn't just Hollywood tech anymore. Some open-source text-to-speech models can copy a voice from a short sample and run on a decent home computer.\n\n1) How it works: the model learns the tone and rhythm of a short sample, then reads brand-new text in that voice.\n2) Consent: only clone your own voice, or someone who has clearly agreed. Using a faked voice to trick people can be illegal; in the US, for example, the FCC ruled in 2024 that AI-generated voices in robocalls fall under robocall law.\n3) Scams: the FTC has warned that scammers can clone a family member's voice from a short clip and fake an emergency call asking for money. Agree on a family safe word, and if a call feels off, hang up and call the person back on a number you know.\n\nUsed honestly, it can narrate your own videos. Used to deceive, it's a deepfake.\n\nThe waveforms in this video are illustrative. No real person's voice was cloned for this video; the narration is a stock synthetic voice.\n\nSources:\n• FTC Consumer Alert (20 Mar 2023), Scammers use AI to enhance their family emergency schemes: https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes\n• FCC (8 Feb 2024), FCC Makes AI-Generated Voices in Robocalls Illegal: https://www.fcc.gov/document/fcc-makes-ai-generated-voices-robocalls-illegal\n• Coqui XTTS-v2 model card (voice cloning from a ~6-second clip): https://huggingface.co/coqui/XTTS-v2\n\n#Shorts #AI #VoiceCloning #Deepfake #ScamAlert",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "dueAt": "2026-11-29T09:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:11:38.190Z",
+   "updatedAt": "2026-11-05T06:11:38.216Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/local-ai-voice-cloning-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/VJUmMv2FdPV85DLBdmmPu5NuqZblWg-2K8qUJoYRS78?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Flocal-ai-voice-cloning-final.mp4",
+     "video": {
+      "durationMs": 50967,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#Shorts",
+      "indices": [
+       1442,
+       1449
+      ],
+      "text": "#Shorts",
+      "url": "https://www.youtube.com/hashtag/Shorts"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       1450,
+       1453
+      ],
+      "text": "#AI",
+      "url": "https://www.youtube.com/hashtag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#VoiceCloning",
+      "indices": [
+       1454,
+       1467
+      ],
+      "text": "#VoiceCloning",
+      "url": "https://www.youtube.com/hashtag/VoiceCloning"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Deepfake",
+      "indices": [
+       1468,
+       1477
+      ],
+      "text": "#Deepfake",
+      "url": "https://www.youtube.com/hashtag/Deepfake"
+     },
+     {
+      "type": "hashtag",
+      "content": "#ScamAlert",
+      "indices": [
+       1478,
+       1488
+      ],
+      "text": "#ScamAlert",
+      "url": "https://www.youtube.com/hashtag/ScamAlert"
+     }
+    ],
+    "title": "AI Can Clone a Voice From Seconds of Audio ⚠️ #Shorts",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+     "categoryId": "28",
+     "title": "Science & Technology"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1e1ae22643a98793f640",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "status": "draft",
+   "text": "A few seconds of your voice can be enough for AI to copy it ⚠️ Here's how to protect your family. #AI #voicecloning #deepfake #scamalert #techtok",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "dueAt": "2026-11-29T10:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:11:38.203Z",
+   "updatedAt": "2026-11-05T06:11:38.222Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/local-ai-voice-cloning-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/VJUmMv2FdPV85DLBdmmPu5NuqZblWg-2K8qUJoYRS78?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Flocal-ai-voice-cloning-final.mp4",
+     "video": {
+      "durationMs": 50967,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       98,
+       101
+      ],
+      "text": "#AI",
+      "url": "https://www.tiktok.com/tag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#voicecloning",
+      "indices": [
+       102,
+       115
+      ],
+      "text": "#voicecloning",
+      "url": "https://www.tiktok.com/tag/voicecloning"
+     },
+     {
+      "type": "hashtag",
+      "content": "#deepfake",
+      "indices": [
+       116,
+       125
+      ],
+      "text": "#deepfake",
+      "url": "https://www.tiktok.com/tag/deepfake"
+     },
+     {
+      "type": "hashtag",
+      "content": "#scamalert",
+      "indices": [
+       126,
+       136
+      ],
+      "text": "#scamalert",
+      "url": "https://www.tiktok.com/tag/scamalert"
+     },
+     {
+      "type": "hashtag",
+      "content": "#techtok",
+      "indices": [
+       137,
+       145
+      ],
+      "text": "#techtok",
+      "url": "https://www.tiktok.com/tag/techtok"
+     }
+    ],
+    "title": "A few seconds of your voice can be enough for AI to copy it ⚠️ Here's how to protect your family. #AI #voicecloning #deepfake #scamalert #techtok",
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1e2c7877e0eab27aa761",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "status": "draft",
+   "text": "Bad audio doesn't always mean a reshoot. AI noise removal models are trained on lots of speech, so they've learned what a voice looks like.\n\n1) How it works: many tools turn sound into a picture of frequencies (a spectrogram), keep the patterns that look like speech, and turn everything else down.\n2) It's often free: some newer phones have an audio eraser built into the photo or video editor, and many free editing apps have a reduce-noise button.\n3) Don't overdo it: push it too far and voices go robotic and watery. Use a medium setting and check with headphones.\n\nAI can rescue a noisy clip, but good audio still starts with getting the mic closer.\n\nThe waveforms and spectrograms in this video are illustrative simulations, not a real recording. Feature names and availability vary by phone and app.\n\nSources:\n• Défossez et al., Real Time Speech Enhancement in the Waveform Domain (Meta AI, Interspeech 2020): https://arxiv.org/abs/2006.12847\n• Jean-Marc Valin, RNNoise: learning noise suppression (spectral approach explained): https://jmvalin.ca/demo/rnnoise/\n\n#Shorts #AI #AudioTips #VideoEditing #Tech",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "dueAt": "2026-12-01T09:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:11:56.389Z",
+   "updatedAt": "2026-11-05T06:11:56.420Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/ai-noise-removal-phone-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/K_valbxZ93zrMe653ZlPZiJSAVgUj7F3cpO5HfUy6tM?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fai-noise-removal-phone-final.mp4",
+     "video": {
+      "durationMs": 48667,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#Shorts",
+      "indices": [
+       1070,
+       1077
+      ],
+      "text": "#Shorts",
+      "url": "https://www.youtube.com/hashtag/Shorts"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       1078,
+       1081
+      ],
+      "text": "#AI",
+      "url": "https://www.youtube.com/hashtag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AudioTips",
+      "indices": [
+       1082,
+       1092
+      ],
+      "text": "#AudioTips",
+      "url": "https://www.youtube.com/hashtag/AudioTips"
+     },
+     {
+      "type": "hashtag",
+      "content": "#VideoEditing",
+      "indices": [
+       1093,
+       1106
+      ],
+      "text": "#VideoEditing",
+      "url": "https://www.youtube.com/hashtag/VideoEditing"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Tech",
+      "indices": [
+       1107,
+       1112
+      ],
+      "text": "#Tech",
+      "url": "https://www.youtube.com/hashtag/Tech"
+     }
+    ],
+    "title": "Fix Noisy Phone Video Audio With Free AI 🎙️ #Shorts",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+     "categoryId": "28",
+     "title": "Science & Technology"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1e2c7877e0eab27aa778",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "status": "draft",
+   "text": "Your phone video sounds like a wind tunnel? Free AI can clean it up, but don't overdo it 🎙️ #AI #audiotips #videoediting #techtok #contentcreator",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "dueAt": "2026-12-01T10:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:11:56.422Z",
+   "updatedAt": "2026-11-05T06:11:56.470Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/ai-noise-removal-phone-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/K_valbxZ93zrMe653ZlPZiJSAVgUj7F3cpO5HfUy6tM?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fai-noise-removal-phone-final.mp4",
+     "video": {
+      "durationMs": 48667,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       93,
+       96
+      ],
+      "text": "#AI",
+      "url": "https://www.tiktok.com/tag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#audiotips",
+      "indices": [
+       97,
+       107
+      ],
+      "text": "#audiotips",
+      "url": "https://www.tiktok.com/tag/audiotips"
+     },
+     {
+      "type": "hashtag",
+      "content": "#videoediting",
+      "indices": [
+       108,
+       121
+      ],
+      "text": "#videoediting",
+      "url": "https://www.tiktok.com/tag/videoediting"
+     },
+     {
+      "type": "hashtag",
+      "content": "#techtok",
+      "indices": [
+       122,
+       130
+      ],
+      "text": "#techtok",
+      "url": "https://www.tiktok.com/tag/techtok"
+     },
+     {
+      "type": "hashtag",
+      "content": "#contentcreator",
+      "indices": [
+       131,
+       146
+      ],
+      "text": "#contentcreator",
+      "url": "https://www.tiktok.com/tag/contentcreator"
+     }
+    ],
+    "title": "Your phone video sounds like a wind tunnel? Free AI can clean it up, but don't overdo it 🎙️ #AI #audiotips #videoediting #techtok #contentcreator",
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1e4f7877e0eab27aae14",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "status": "draft",
+   "text": "Pasting your data into a chatbot and asking it to \"fix it\" is risky: a language model can quietly change or drop values while rewriting a table.\n\n1) Ask for a formula, not an answer: describe your columns and have the AI write the formula or script that does the clean-up.\n2) Test it on a copy: run it on ten rows you've checked by hand before trusting it on ten thousand.\n3) Save it and reuse it: Google Sheets macros/Apps Script and Excel's Office Scripts or macros can rerun the same steps, so next week it's one click.\n\nLet AI write the rules, and let the spreadsheet do the maths.\n\nThe spreadsheet and numbers in this video are made up for illustration.\n\nSources:\n• Google Docs Editors Help, Automate tasks in Google Sheets (macros): https://support.google.com/docs/answer/7665004\n• Microsoft Learn, Office Scripts in Excel: https://learn.microsoft.com/en-us/office/dev/scripts/overview/excel\n\n#Shorts #AI #Excel #GoogleSheets #Productivity",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "dueAt": "2026-12-03T09:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:12:31.609Z",
+   "updatedAt": "2026-11-05T06:12:31.642Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/ai-spreadsheet-automation-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/SbxA0oc4u4RhC1v0YH_cdCbfvZ2xRZHDguxNLXmjEL0?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fai-spreadsheet-automation-final.mp4",
+     "video": {
+      "durationMs": 46167,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#Shorts",
+      "indices": [
+       899,
+       906
+      ],
+      "text": "#Shorts",
+      "url": "https://www.youtube.com/hashtag/Shorts"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       907,
+       910
+      ],
+      "text": "#AI",
+      "url": "https://www.youtube.com/hashtag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Excel",
+      "indices": [
+       911,
+       917
+      ],
+      "text": "#Excel",
+      "url": "https://www.youtube.com/hashtag/Excel"
+     },
+     {
+      "type": "hashtag",
+      "content": "#GoogleSheets",
+      "indices": [
+       918,
+       931
+      ],
+      "text": "#GoogleSheets",
+      "url": "https://www.youtube.com/hashtag/GoogleSheets"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Productivity",
+      "indices": [
+       932,
+       945
+      ],
+      "text": "#Productivity",
+      "url": "https://www.youtube.com/hashtag/Productivity"
+     }
+    ],
+    "title": "Stop Letting AI Edit Your Spreadsheet Data 📊 #Shorts",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+     "categoryId": "28",
+     "title": "Science & Technology"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1e4f80f7fd0537f354db",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "status": "draft",
+   "text": "Don't let AI edit your spreadsheet data. Make it write the formula instead 📊 #AI #excel #googlesheets #productivity #techtok",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "dueAt": "2026-12-03T10:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:12:31.588Z",
+   "updatedAt": "2026-11-05T06:12:31.610Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/ai-spreadsheet-automation-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/SbxA0oc4u4RhC1v0YH_cdCbfvZ2xRZHDguxNLXmjEL0?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fai-spreadsheet-automation-final.mp4",
+     "video": {
+      "durationMs": 46167,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       78,
+       81
+      ],
+      "text": "#AI",
+      "url": "https://www.tiktok.com/tag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#excel",
+      "indices": [
+       82,
+       88
+      ],
+      "text": "#excel",
+      "url": "https://www.tiktok.com/tag/excel"
+     },
+     {
+      "type": "hashtag",
+      "content": "#googlesheets",
+      "indices": [
+       89,
+       102
+      ],
+      "text": "#googlesheets",
+      "url": "https://www.tiktok.com/tag/googlesheets"
+     },
+     {
+      "type": "hashtag",
+      "content": "#productivity",
+      "indices": [
+       103,
+       116
+      ],
+      "text": "#productivity",
+      "url": "https://www.tiktok.com/tag/productivity"
+     },
+     {
+      "type": "hashtag",
+      "content": "#techtok",
+      "indices": [
+       117,
+       125
+      ],
+      "text": "#techtok",
+      "url": "https://www.tiktok.com/tag/techtok"
+     }
+    ],
+    "title": "Don't let AI edit your spreadsheet data. Make it write the formula instead 📊 #AI #excel #googlesheets #productivity #techtok",
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1e783ddb81d2210ac92e",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "status": "draft",
+   "text": "AI \"PDF to podcast\" tools don't just read your document out loud. They write a brand-new script first.\n\n1) Summarise: a language model reads the document and picks the main points, so some details get left out.\n2) Rewrite as a chat: tools like Google's NotebookLM (Audio Overviews) turn those points into a conversation between two AI hosts.\n3) Add voices: text-to-speech gives each host a voice, with laughs and pauses that sound human. But it can still get facts wrong; Google itself notes Audio Overviews aren't comprehensive and can include inaccuracies.\n\nGreat for getting the gist. For anything important, check the original.\n\nThe document and host dialogue in this video are illustrative, not output from any specific tool.\n\nSources:\n• Google Keyword blog (11 Sep 2024), NotebookLM now lets you listen to a conversation about your sources: https://blog.google/innovation-and-ai/products/notebooklm-audio-overviews/\n• Google DeepMind, Pushing the frontiers of audio generation (multi-speaker dialogue): https://deepmind.google/blog/pushing-the-frontiers-of-audio-generation/\n\n#Shorts #AI #NotebookLM #Podcast #Tech",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "dueAt": "2026-12-05T09:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:13:12.591Z",
+   "updatedAt": "2026-11-05T06:13:12.616Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/pdf-to-podcast-ai-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/_mmHOnQKGjXIbxfQdpnTIaNqaR8dg-PPiw0vMg_YHAc?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fpdf-to-podcast-ai-final.mp4",
+     "video": {
+      "durationMs": 47633,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#Shorts",
+      "indices": [
+       1082,
+       1089
+      ],
+      "text": "#Shorts",
+      "url": "https://www.youtube.com/hashtag/Shorts"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       1090,
+       1093
+      ],
+      "text": "#AI",
+      "url": "https://www.youtube.com/hashtag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#NotebookLM",
+      "indices": [
+       1094,
+       1105
+      ],
+      "text": "#NotebookLM",
+      "url": "https://www.youtube.com/hashtag/NotebookLM"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Podcast",
+      "indices": [
+       1106,
+       1114
+      ],
+      "text": "#Podcast",
+      "url": "https://www.youtube.com/hashtag/Podcast"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Tech",
+      "indices": [
+       1115,
+       1120
+      ],
+      "text": "#Tech",
+      "url": "https://www.youtube.com/hashtag/Tech"
+     }
+    ],
+    "title": "How AI Turns a PDF Into a Podcast 🎧 #Shorts",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+     "categoryId": "28",
+     "title": "Science & Technology"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1e7875052a1eb8237cf8",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "status": "draft",
+   "text": "AI can turn a 40-page PDF into a podcast 🎧 but it isn't reading it to you. Here's what's really happening. #AI #notebooklm #podcast #studytok #techtok",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "dueAt": "2026-12-05T10:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:13:12.627Z",
+   "updatedAt": "2026-11-05T06:13:12.651Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/pdf-to-podcast-ai-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/_mmHOnQKGjXIbxfQdpnTIaNqaR8dg-PPiw0vMg_YHAc?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fpdf-to-podcast-ai-final.mp4",
+     "video": {
+      "durationMs": 47633,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       108,
+       111
+      ],
+      "text": "#AI",
+      "url": "https://www.tiktok.com/tag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#notebooklm",
+      "indices": [
+       112,
+       123
+      ],
+      "text": "#notebooklm",
+      "url": "https://www.tiktok.com/tag/notebooklm"
+     },
+     {
+      "type": "hashtag",
+      "content": "#podcast",
+      "indices": [
+       124,
+       132
+      ],
+      "text": "#podcast",
+      "url": "https://www.tiktok.com/tag/podcast"
+     },
+     {
+      "type": "hashtag",
+      "content": "#studytok",
+      "indices": [
+       133,
+       142
+      ],
+      "text": "#studytok",
+      "url": "https://www.tiktok.com/tag/studytok"
+     },
+     {
+      "type": "hashtag",
+      "content": "#techtok",
+      "indices": [
+       143,
+       151
+      ],
+      "text": "#techtok",
+      "url": "https://www.tiktok.com/tag/techtok"
+     }
+    ],
+    "title": "AI can turn a 40-page PDF into a podcast 🎧 but it isn't reading it to you. Here's what's really happening. #AI #notebooklm #podcast #studytok #techtok",
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1ecae22643a98794220f",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "status": "draft",
+   "text": "Running AI costs real money in chips and electricity, so free tools have to make it back somehow.\n\n1) Your data: some services can use your chats to improve their models unless you switch that off. In ChatGPT, eligible personal accounts can turn off \"Improve the model for everyone\"; in Gemini, it's the Keep Activity setting.\n2) Limits: free plans often come with smaller models, usage caps or slower answers, to nudge you toward paying.\n3) Privacy: anything you paste could be stored, and some providers say a subset of chats is read by human reviewers. Never share passwords, client files or medical details.\n\nFree AI can be great. Just check the settings before you paste your life into it.\n\nSettings names and policies change; checked against the providers' help pages in Nov 2026.\n\nSources:\n• OpenAI Help Center, Privacy Center in ChatGPT (model improvement setting): https://help.openai.com/en/articles/20001488-privacy-center-in-chatgpt\n• Gemini Apps Privacy Hub (human reviewers, Keep Activity): https://support.google.com/gemini/answer/13594961\n\n#Shorts #AI #Privacy #ChatGPT #Tech",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "dueAt": "2026-12-07T09:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:14:34.661Z",
+   "updatedAt": "2026-11-05T06:14:34.680Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/hidden-cost-free-ai-tools-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/fyI3YNfThad1GbyB14M3ke9_3jY5iTKnnaR53Qw231Y?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fhidden-cost-free-ai-tools-final.mp4",
+     "video": {
+      "durationMs": 48033,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#Shorts",
+      "indices": [
+       1056,
+       1063
+      ],
+      "text": "#Shorts",
+      "url": "https://www.youtube.com/hashtag/Shorts"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       1064,
+       1067
+      ],
+      "text": "#AI",
+      "url": "https://www.youtube.com/hashtag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Privacy",
+      "indices": [
+       1068,
+       1076
+      ],
+      "text": "#Privacy",
+      "url": "https://www.youtube.com/hashtag/Privacy"
+     },
+     {
+      "type": "hashtag",
+      "content": "#ChatGPT",
+      "indices": [
+       1077,
+       1085
+      ],
+      "text": "#ChatGPT",
+      "url": "https://www.youtube.com/hashtag/ChatGPT"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Tech",
+      "indices": [
+       1086,
+       1091
+      ],
+      "text": "#Tech",
+      "url": "https://www.youtube.com/hashtag/Tech"
+     }
+    ],
+    "title": "Free AI Tools Aren't Really Free 💸 #Shorts",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+     "categoryId": "28",
+     "title": "Science & Technology"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1eca660b2991f1564c72",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "status": "draft",
+   "text": "That free AI app isn't really free 💸 You're still paying, just not always with money. #AI #privacy #chatgpt #techtok #learnontiktok",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "dueAt": "2026-12-07T10:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:14:34.732Z",
+   "updatedAt": "2026-11-05T06:14:34.751Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/hidden-cost-free-ai-tools-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/fyI3YNfThad1GbyB14M3ke9_3jY5iTKnnaR53Qw231Y?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fhidden-cost-free-ai-tools-final.mp4",
+     "video": {
+      "durationMs": 48033,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       87,
+       90
+      ],
+      "text": "#AI",
+      "url": "https://www.tiktok.com/tag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#privacy",
+      "indices": [
+       91,
+       99
+      ],
+      "text": "#privacy",
+      "url": "https://www.tiktok.com/tag/privacy"
+     },
+     {
+      "type": "hashtag",
+      "content": "#chatgpt",
+      "indices": [
+       100,
+       108
+      ],
+      "text": "#chatgpt",
+      "url": "https://www.tiktok.com/tag/chatgpt"
+     },
+     {
+      "type": "hashtag",
+      "content": "#techtok",
+      "indices": [
+       109,
+       117
+      ],
+      "text": "#techtok",
+      "url": "https://www.tiktok.com/tag/techtok"
+     },
+     {
+      "type": "hashtag",
+      "content": "#learnontiktok",
+      "indices": [
+       118,
+       132
+      ],
+      "text": "#learnontiktok",
+      "url": "https://www.tiktok.com/tag/learnontiktok"
+     }
+    ],
+    "title": "That free AI app isn't really free 💸 You're still paying, just not always with money. #AI #privacy #chatgpt #techtok #learnontiktok",
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1f10e22643a9879449fb",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "status": "draft",
+   "text": "A wall of red error text isn't gibberish, and AI can usually translate it into plain English, if you ask the right way. Screenshot plus \"fix this\" usually gets you a confident guess.\n\n1) Paste the whole message, plus what you were doing when it happened. In many languages the most useful line is at the very top or bottom; in a Python traceback, the actual error is on the last line.\n2) Ask it to explain before it fixes: what does this error mean, and what are the most likely causes?\n3) Check before you run anything: remove passwords and API keys from logs, and never paste in commands you don't understand.\n\nUse AI as a translator, not an autopilot, and you'll actually learn from your errors.\n\nThe error shown is a simplified example.\n\nSources:\n• Python docs, Errors and Exceptions (reading a traceback): https://docs.python.org/3/tutorial/errors.html\n\n#Shorts #AI #Coding #Programming #Tech",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "dueAt": "2026-12-09T09:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:15:44.399Z",
+   "updatedAt": "2026-11-05T06:15:44.448Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/ai-reads-error-messages-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/bD2fjoxMpjJXUnrkdDi0s66n-sDi3z2Tp2NoQ1xJtiQ?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fai-reads-error-messages-final.mp4",
+     "video": {
+      "durationMs": 44833,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#Shorts",
+      "indices": [
+       859,
+       866
+      ],
+      "text": "#Shorts",
+      "url": "https://www.youtube.com/hashtag/Shorts"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       867,
+       870
+      ],
+      "text": "#AI",
+      "url": "https://www.youtube.com/hashtag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Coding",
+      "indices": [
+       871,
+       878
+      ],
+      "text": "#Coding",
+      "url": "https://www.youtube.com/hashtag/Coding"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Programming",
+      "indices": [
+       879,
+       891
+      ],
+      "text": "#Programming",
+      "url": "https://www.youtube.com/hashtag/Programming"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Tech",
+      "indices": [
+       892,
+       897
+      ],
+      "text": "#Tech",
+      "url": "https://www.youtube.com/hashtag/Tech"
+     }
+    ],
+    "title": "Make AI Explain Your Error Messages 🧑‍💻 #Shorts",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+     "categoryId": "28",
+     "title": "Science & Technology"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1f107877e0eab27ae8fd",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "status": "draft",
+   "text": "That wall of red error text isn't gibberish. Here's how to make AI explain it properly 🧑‍💻 #AI #coding #programming #techtok #learntocode",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "dueAt": "2026-12-09T10:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:15:44.408Z",
+   "updatedAt": "2026-11-05T06:15:44.429Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/ai-reads-error-messages-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/bD2fjoxMpjJXUnrkdDi0s66n-sDi3z2Tp2NoQ1xJtiQ?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fai-reads-error-messages-final.mp4",
+     "video": {
+      "durationMs": 44833,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       93,
+       96
+      ],
+      "text": "#AI",
+      "url": "https://www.tiktok.com/tag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#coding",
+      "indices": [
+       97,
+       104
+      ],
+      "text": "#coding",
+      "url": "https://www.tiktok.com/tag/coding"
+     },
+     {
+      "type": "hashtag",
+      "content": "#programming",
+      "indices": [
+       105,
+       117
+      ],
+      "text": "#programming",
+      "url": "https://www.tiktok.com/tag/programming"
+     },
+     {
+      "type": "hashtag",
+      "content": "#techtok",
+      "indices": [
+       118,
+       126
+      ],
+      "text": "#techtok",
+      "url": "https://www.tiktok.com/tag/techtok"
+     },
+     {
+      "type": "hashtag",
+      "content": "#learntocode",
+      "indices": [
+       127,
+       139
+      ],
+      "text": "#learntocode",
+      "url": "https://www.tiktok.com/tag/learntocode"
+     }
+    ],
+    "title": "That wall of red error text isn't gibberish. Here's how to make AI explain it properly 🧑‍💻 #AI #coding #programming #techtok #learntocode",
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1f5175052a1eb823cbcb",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "status": "draft",
+   "text": "One click can remove a background now, but some subjects still trip every tool up. Free AI background removers and Photoshop's own AI tools (like Select Subject and Remove Background) are all predicting which pixels belong to the subject.\n\n1) Hair: fine strands blend into the background, so one-click results can leave halos or chop off flyaways. Photoshop's Select and Mask / Refine Hair tools give you more control.\n2) Glass: the background shows through, so most tools either keep the old background inside it or cut a hole.\n3) Low contrast: a black cat on a dark sofa confuses almost everything, AI or not.\n\nFor quick product shots, one click is fine. For tricky edges, you'll still need to refine by hand.\n\nAll images in this video are simple illustrations drawn for the video, not real test results, and no specific tool is scored.\n\nSources:\n• Adobe Help, Improve Select Subject and Remove Background in Photoshop: https://helpx.adobe.com/photoshop/desktop/make-selections/automatic-color-based-selections/improved-select-subject-and-remove-background-results.html\n• Adobe Help, Refine hair selections in Photoshop: https://helpx.adobe.com/photoshop/desktop/make-selections/automatic-color-based-selections/make-improved-hair-selections.html\n\n#Shorts #AI #Photoshop #PhotoEditing #Tech",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "dueAt": "2026-12-11T09:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:16:49.607Z",
+   "updatedAt": "2026-11-05T06:20:44.605Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/ai-vs-photoshop-bg-removal-final-v2.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/ZulsvsncVjvXg-683E41W7W57N7fdG1pnjPOdjDu0MM?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fai-vs-photoshop-bg-removal-final-v2.mp4",
+     "video": {
+      "durationMs": 51867,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#Shorts",
+      "indices": [
+       1250,
+       1257
+      ],
+      "text": "#Shorts",
+      "url": "https://www.youtube.com/hashtag/Shorts"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       1258,
+       1261
+      ],
+      "text": "#AI",
+      "url": "https://www.youtube.com/hashtag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Photoshop",
+      "indices": [
+       1262,
+       1272
+      ],
+      "text": "#Photoshop",
+      "url": "https://www.youtube.com/hashtag/Photoshop"
+     },
+     {
+      "type": "hashtag",
+      "content": "#PhotoEditing",
+      "indices": [
+       1273,
+       1286
+      ],
+      "text": "#PhotoEditing",
+      "url": "https://www.youtube.com/hashtag/PhotoEditing"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Tech",
+      "indices": [
+       1287,
+       1292
+      ],
+      "text": "#Tech",
+      "url": "https://www.youtube.com/hashtag/Tech"
+     }
+    ],
+    "title": "AI vs Photoshop: Background Removal's Hard Cases ✂️ #Shorts",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+     "categoryId": "28",
+     "title": "Science & Technology"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1f5180f7fd0537f3a491",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "status": "draft",
+   "text": "One-click background removal vs the hard cases: hair, glass, and a black cat on a dark sofa ✂️ #AI #photoshop #photoediting #techtok #designtok",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "dueAt": "2026-12-11T10:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:16:49.657Z",
+   "updatedAt": "2026-11-05T06:20:44.889Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/ai-vs-photoshop-bg-removal-final-v2.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/ZulsvsncVjvXg-683E41W7W57N7fdG1pnjPOdjDu0MM?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fai-vs-photoshop-bg-removal-final-v2.mp4",
+     "video": {
+      "durationMs": 51867,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       95,
+       98
+      ],
+      "text": "#AI",
+      "url": "https://www.tiktok.com/tag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#photoshop",
+      "indices": [
+       99,
+       109
+      ],
+      "text": "#photoshop",
+      "url": "https://www.tiktok.com/tag/photoshop"
+     },
+     {
+      "type": "hashtag",
+      "content": "#photoediting",
+      "indices": [
+       110,
+       123
+      ],
+      "text": "#photoediting",
+      "url": "https://www.tiktok.com/tag/photoediting"
+     },
+     {
+      "type": "hashtag",
+      "content": "#techtok",
+      "indices": [
+       124,
+       132
+      ],
+      "text": "#techtok",
+      "url": "https://www.tiktok.com/tag/techtok"
+     },
+     {
+      "type": "hashtag",
+      "content": "#designtok",
+      "indices": [
+       133,
+       143
+      ],
+      "text": "#designtok",
+      "url": "https://www.tiktok.com/tag/designtok"
+     }
+    ],
+    "title": "One-click background removal vs the hard cases: hair, glass, and a black cat on a dark sofa ✂️ #AI #photoshop #photoediting #techtok #designtok",
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1fa7660b2991f1569baf",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "status": "draft",
+   "text": "Watch one cat video and suddenly your feed is all cats. Usually your phone doesn't need to listen to you; your behaviour says plenty.\n\n1) It watches what you do: watch time, replays, skips, likes and shares are all signals. TikTok says finishing a longer video is a strong signal of interest.\n2) It compares you to others: if people with similar viewing liked other videos, those get suggested to you next.\n3) It keeps testing: feeds mix in new topics to diversify recommendations, and whatever holds your attention gets more space.\n\nWant a different feed? Search for what you want, tap \"Not interested\", and clear or pause your watch history.\n\nThe feed grid in this video is illustrative. Each platform weights signals differently.\n\nSources:\n• TikTok Newsroom, How TikTok recommends videos #ForYou: https://newsroom.tiktok.com/en-us/how-tiktok-recommends-videos-for-you\n• TikTok Support, How TikTok recommends content (similar users, diversification): https://support.tiktok.com/en/using-tiktok/exploring-videos/how-tiktok-recommends-content\n• YouTube Help, View, delete, or pause watch history: https://support.google.com/youtube/answer/95725\n\n#Shorts #AI #Algorithm #SocialMedia #Tech",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "dueAt": "2026-12-13T09:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:18:15.470Z",
+   "updatedAt": "2026-11-05T06:18:15.492Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/recommendation-algorithms-profile-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/wR-QdKPMoCkPq2mBeOc5awyw93YGsFk2pJdGL00-3qE?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Frecommendation-algorithms-profile-final.mp4",
+     "video": {
+      "durationMs": 47167,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#ForYou",
+      "indices": [
+       791,
+       798
+      ],
+      "text": "#ForYou",
+      "url": "https://www.youtube.com/hashtag/ForYou"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Shorts",
+      "indices": [
+       1146,
+       1153
+      ],
+      "text": "#Shorts",
+      "url": "https://www.youtube.com/hashtag/Shorts"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       1154,
+       1157
+      ],
+      "text": "#AI",
+      "url": "https://www.youtube.com/hashtag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Algorithm",
+      "indices": [
+       1158,
+       1168
+      ],
+      "text": "#Algorithm",
+      "url": "https://www.youtube.com/hashtag/Algorithm"
+     },
+     {
+      "type": "hashtag",
+      "content": "#SocialMedia",
+      "indices": [
+       1169,
+       1181
+      ],
+      "text": "#SocialMedia",
+      "url": "https://www.youtube.com/hashtag/SocialMedia"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Tech",
+      "indices": [
+       1182,
+       1187
+      ],
+      "text": "#Tech",
+      "url": "https://www.youtube.com/hashtag/Tech"
+     }
+    ],
+    "title": "How Your Feed Built a Profile of You 🐱 #Shorts",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+     "categoryId": "28",
+     "title": "Science & Technology"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1fa73ddb81d2210b3c62",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "status": "draft",
+   "text": "You watched ONE cat video and now your whole feed is cats 🐱 Here's how the algorithm profiled you. #AI #algorithm #fyp #techtok #learnontiktok",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "dueAt": "2026-12-13T10:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:18:15.470Z",
+   "updatedAt": "2026-11-05T06:18:15.494Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/recommendation-algorithms-profile-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/wR-QdKPMoCkPq2mBeOc5awyw93YGsFk2pJdGL00-3qE?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Frecommendation-algorithms-profile-final.mp4",
+     "video": {
+      "durationMs": 47167,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       100,
+       103
+      ],
+      "text": "#AI",
+      "url": "https://www.tiktok.com/tag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#algorithm",
+      "indices": [
+       104,
+       114
+      ],
+      "text": "#algorithm",
+      "url": "https://www.tiktok.com/tag/algorithm"
+     },
+     {
+      "type": "hashtag",
+      "content": "#fyp",
+      "indices": [
+       115,
+       119
+      ],
+      "text": "#fyp",
+      "url": "https://www.tiktok.com/tag/fyp"
+     },
+     {
+      "type": "hashtag",
+      "content": "#techtok",
+      "indices": [
+       120,
+       128
+      ],
+      "text": "#techtok",
+      "url": "https://www.tiktok.com/tag/techtok"
+     },
+     {
+      "type": "hashtag",
+      "content": "#learnontiktok",
+      "indices": [
+       129,
+       143
+      ],
+      "text": "#learnontiktok",
+      "url": "https://www.tiktok.com/tag/learnontiktok"
+     }
+    ],
+    "title": "You watched ONE cat video and now your whole feed is cats 🐱 Here's how the algorithm profiled you. #AI #algorithm #fyp #techtok #learnontiktok",
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  }
+ ]
+}

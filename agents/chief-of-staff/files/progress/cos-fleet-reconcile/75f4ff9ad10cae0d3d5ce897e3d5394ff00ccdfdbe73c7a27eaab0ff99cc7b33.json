@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "routine": "cos-fleet-reconcile",
+  "period": "2026-10-22",
+  "observed_at": "2026-10-22T22:37:15+11:00",
+  "work_id": "fleet-reconcile-daily",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "First fleet reconcile: both Employees mapped and classified, baseline stated as no history, brief written for the member.",
+  "artifacts": [
+    "brief-latest.md",
+    "fleet/fleet.json",
+    "cos-latest.md",
+    "decisions/REGISTER.md"
+  ],
+  "blockers": [],
+  "next_action": "cos-fleet-reconcile walks the fleet again at the first scheduled weekday fire",
+  "next_check": "2026-10-23",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "87c0b31ef4f5a1e11eddef5df18a2549453fabf17833e3d015b814f6887d9768"
+    },
+    {
+      "path": "fleet/fleet.json",
+      "sha256": "84ed424a9e2751843ca7f5b486ab9aca2f2946c3c57f17d0083fcb62826cb266"
+    },
+    {
+      "path": "cos-latest.md",
+      "sha256": "0281cfd6286875975ddd5f1fd63e20e5ab05ad83e3ddb3fdfda7082cc70bb4f8"
+    },
+    {
+      "path": "decisions/REGISTER.md",
+      "sha256": "caa869098f51fb2de4310f3a4ce1bf47354db32ed8681424abe852406057615b"
+    }
+  ]
+}

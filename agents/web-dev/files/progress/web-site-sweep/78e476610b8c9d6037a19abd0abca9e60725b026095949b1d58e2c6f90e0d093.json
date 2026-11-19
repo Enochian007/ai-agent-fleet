@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "routine": "web-site-sweep",
+  "period": "2026-11-16",
+  "observed_at": "2026-11-16T06:57:00+10:00",
+  "work_id": "morning-sweep",
+  "expected": true,
+  "delivery": "completed",
+  "business": "worse",
+  "summary": "Probed six sites: all return 402 DEPLOYMENT_DISABLED; ledgers and digest written.",
+  "result_evidence": "health/health-latest.md",
+  "artifacts": [
+    "health/health-latest.md",
+    "health/checks.jsonl",
+    "health/incidents.jsonl"
+  ],
+  "blockers": [],
+  "next_action": "Dan checks Vercel billing/plan",
+  "next_check": "2026-11-17",
+  "verified_artifacts": [
+    {
+      "path": "health/health-latest.md",
+      "sha256": "30b83eb7e45a2e06d6cc0bafbb83da1e113fc062d4977855ffa8921846096dab"
+    },
+    {
+      "path": "health/checks.jsonl",
+      "sha256": "38838c4f416590f4920646402672c8db3ad461f09bbfa5df1224dcdc84884697"
+    },
+    {
+      "path": "health/incidents.jsonl",
+      "sha256": "69a581686fecd19c8df16b624253e9f6d774f5a399382959b0d27ac8bf524c93"
+    }
+  ]
+}

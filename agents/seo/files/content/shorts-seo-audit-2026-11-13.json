@@ -1,0 +1,126 @@
+{
+ "schema": 1,
+ "generated_at": "2026-11-13T09:30:00+10:00",
+ "timezone": "Australia/Brisbane",
+ "channel": {
+  "name": "AI-Myths Explained",
+  "youtube": "@AIMythsExplained",
+  "tiktok": "@aimyths.explained"
+ },
+ "data_sources": {
+  "youtube_autocomplete": {
+   "status": "worked"
+  },
+  "google_autocomplete": {
+   "status": "worked"
+  },
+  "google_trends": {
+   "explore": "not_usable",
+   "note": "HTTP 429 this run; volumes n/a."
+  },
+  "raw": "evidence/shorts-2026-11-13/autocomplete.json"
+ },
+ "method": {
+  "volume_policy": "Never invent search volumes. All volume fields are n/a.",
+  "files_not_modified": [
+   "/workspace/shorts/**",
+   "Buffer posts/drafts"
+  ]
+ },
+ "excluded_slugs": {
+  "discarded_by_dan_t47u_2026-11-10 (Pattern Myths, do not schedule)": [
+   "adversarial-pattern-not-magic",
+   "ai-beauty-score-not-phi",
+   "ai-fibonacci-trading-myth",
+   "ai-sacred-geometry-not-a-message",
+   "deepdream-not-hidden-code",
+   "feature-viz-not-the-ais-mind",
+   "hat-tile-computer-proof"
+  ],
+  "not_rendered_yet (beats.json + FACT-CHECK.md only; SEO copy already proposed in shorts-topic-briefs-2026-11-10.md; audit when rendered)": [
+   "ai-fake-citations",
+   "ai-image-text-spelling",
+   "ai-notetaker-privacy",
+   "ai-water-use",
+   "gemini-vs-chatgpt",
+   "perplexity-vs-google"
+  ],
+  "not_a_short (tooling/log folders)": [
+   "_hs_mirror",
+   "_engine2",
+   "pattern-myths-2026-11-10",
+   "tts"
+  ]
+ },
+ "shorts": [
+  {
+   "slug": "chatgpt-temporary-chat-private",
+   "post_date": null,
+   "platforms": null,
+   "priority": 1,
+   "scheduling": {
+    "status": "not scheduled: no BATCH-STATUS.md row, no Buffer post id recorded, no meta.json",
+    "final_video": "publish/final-short-v2.mp4 (built 2026-11-13 05:59, QA pass_all true; review copy only)",
+    "script_json": false,
+    "script_source": "beats.json + FACT-CHECK.md (PASS, locked 2026-11-10)",
+    "post_copy_md": false
+   },
+   "current": {
+    "note": "no post-copy.md; prior proposal in shorts-topic-briefs-2026-11-10.md (title 'Is ChatGPT Temporary Chat Private? Not Quite 🔒 #Shorts')"
+   },
+   "search": {
+    "primary_query": "chatgpt temporary chat",
+    "alt_queries": [
+     "is chatgpt temporary chat private",
+     "chatgpt temporary chat privacy",
+     "does chatgpt temporary chat save data",
+     "does chatgpt temporary chat train models",
+     "chatgpt temporary chat 30 days"
+    ],
+    "volume": "n/a",
+    "volume_reason": "Google Trends explore HTTP 429; no Search Console data for YouTube queries.",
+    "confirmed_by": [
+     "google_autocomplete",
+     "youtube_autocomplete"
+    ],
+    "autocomplete_samples": {
+     "google": [
+      "chatgpt temporary chat",
+      "chatgpt temporary chat privacy",
+      "chatgpt temporary chat history",
+      "chatgpt temporary chat gone",
+      "chatgpt temporary chat link",
+      "chatgpt temporary chat to permanent",
+      "is chatgpt temporary chat private",
+      "is chatgpt temporary chat private reddit",
+      "is chatgpt temporary chat really private",
+      "is chatgpt temporary chat actually private"
+     ],
+     "youtube": [
+      "chatgpt temporary chat",
+      "chatgpt temporary chat problem",
+      "chatgpt temporary chat settings",
+      "chatgpt temporary chat not working"
+     ]
+    },
+    "notes": "YouTube autocomplete confirms the head term only; 'is ... private' long tail is Google-only (YouTube empty)."
+   },
+   "proposed": {
+    "yt_title": "ChatGPT Temporary Chat: Is It Private? Not Quite 🔒 #Shorts",
+    "yt_title_chars": 58,
+    "yt_desc_line1": "Is ChatGPT Temporary Chat private? It stays out of your chat history, won't create or update memories, and isn't used to train OpenAI's models.",
+    "yt_desc_line2": "But OpenAI says it may keep a copy for up to 30 days for safety, and with GPTs that use actions, data sent to a third party follows that party's own policy.",
+    "yt_hashtags": [
+     "#Shorts",
+     "#ChatGPT",
+     "#AI",
+     "#Privacy",
+     "#Tech"
+    ],
+    "tt_caption": "Temporary Chat isn't a shredder 🔒 What ChatGPT may keep, and for how long #chatgpt #AI #privacy #techtok #learnontiktok"
+   },
+   "caveats": "Personal ChatGPT accounts only (Business/Enterprise/Edu differ). Use 'may keep a copy for up to 30 days', never 'deleted after 30 days'. No claim humans read chats. Not-for-training applies while the chat stays temporary. Help page wording should be re-read before posting (checked 2026-11-10).",
+   "changed_from_brief": "Title now leads with the head keyword 'ChatGPT Temporary Chat' (YouTube-confirmed); line 2 swapped the 'save the chat' point for the GPT-actions point because the final script dropped the save beat."
+  }
+ ]
+}

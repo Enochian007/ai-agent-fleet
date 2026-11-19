@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "soc-draft-queue",
+  "period": "2026-11-10",
+  "observed_at": "2026-11-10T09:18:24+10:00",
+  "work_id": "dev-slot-S-013",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Drafted tomorrow's DEV slot S-013 (p-1) as a short note pointing at the original I Ching post; link fetched 200 today and copy-check passed on body and entry. No new material, so it is thin by design.",
+  "artifacts": [
+    "queue/2026-11-10-dev.md"
+  ],
+  "blockers": [],
+  "next_action": "soc-calendar-standup reads the hold box tomorrow; DEV is not on the publish allow list so nothing goes out automatically",
+  "next_check": "2026-11-11",
+  "verified_artifacts": [
+    {
+      "path": "queue/2026-11-10-dev.md",
+      "sha256": "cf1d0a6d7974cd983e002c0d316671a5c69f66460b24a961b09d391da0f28ab3"
+    }
+  ]
+}

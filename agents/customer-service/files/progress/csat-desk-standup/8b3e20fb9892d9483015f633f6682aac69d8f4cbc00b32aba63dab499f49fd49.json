@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "routine": "csat-desk-standup",
+  "period": "2026-11-05",
+  "observed_at": "2026-11-05T07:57:28+10:00",
+  "work_id": "daily-desk-standup",
+  "expected": true,
+  "delivery": "advanced",
+  "business": "unmeasured",
+  "summary": "Reconciled an empty desk, retired two superseded blockers, flagged the sweep and churn watch as stalled on the missing support mailbox, and put one precise request to Dan in the brief to name or rule out that mailbox.",
+  "artifacts": [
+    "brief-latest.md",
+    "csat-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "Dan names the support mailbox in strategy/channels.md or writes none; standup reconciles ticks next weekday",
+  "next_check": "2026-11-06",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "2002d7745b4dd2042583852759b284370fbd8a4a78d3c9b01afdfd7aa70f7fce"
+    },
+    {
+      "path": "csat-latest.md",
+      "sha256": "340d21b0d658686f652f43886fe0109492cd752155ac4c54383c84dd1d430017"
+    }
+  ]
+}

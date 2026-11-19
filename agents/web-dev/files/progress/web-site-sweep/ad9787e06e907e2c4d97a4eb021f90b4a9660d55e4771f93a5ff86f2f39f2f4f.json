@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "routine": "web-site-sweep",
+  "period": "2026-11-05",
+  "observed_at": "2026-11-05T06:58:00+10:00",
+  "work_id": "daily-site-health-sweep",
+  "expected": true,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "All six declared production paths answered 200 directly and every host runtime log surface showed no error or fatal lines in the retained half hour; one new atlas-game-studio production build recorded. Unchanged healthy monitoring, so quiet.",
+  "artifacts": [
+    "health/health-latest.md",
+    "health/checks.jsonl"
+  ],
+  "blockers": [],
+  "next_action": "web-site-sweep repeats the sweep next weekday; member answers the open quantumapp inventory card",
+  "next_check": "2026-11-06",
+  "verified_artifacts": [
+    {
+      "path": "health/health-latest.md",
+      "sha256": "768f6ba4d551b739e00e097b59542fa5ff36ffae29672db1bde20345afd2cac5"
+    },
+    {
+      "path": "health/checks.jsonl",
+      "sha256": "2ac5b840d370914ccb828b7ea0cba51afb1e1ca0011af712147966e324e08794"
+    }
+  ]
+}

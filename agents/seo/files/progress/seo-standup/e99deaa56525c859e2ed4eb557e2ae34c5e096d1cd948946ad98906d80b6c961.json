@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "routine": "seo-standup",
+  "period": "2026-10-22",
+  "observed_at": "2026-10-22T22:39:54+11:00",
+  "work_id": "morning-brief-2026-10-22",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "First brief written: board created with the two opening member cards, no article work possible until a property is named",
+  "artifacts": [
+    "brief-latest.md",
+    "board/board.json",
+    "board/WORK-BOARD.md",
+    "seo-latest.md"
+  ],
+  "blockers": [
+    {
+      "key": "no-property",
+      "step": "calendar promotion",
+      "kind": "input",
+      "owner": "member",
+      "evidence": "strategy/properties.md",
+      "verified_at": "2026-10-22T22:39:54+11:00",
+      "next_action": "member names the site URL (card C-001)",
+      "next_check": "next weekday standup"
+    }
+  ],
+  "next_action": "member answers C-001 and creates the recurring tasks (C-002)",
+  "next_check": "2026-10-23 standup",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "7d8adbb60aceed75ba84c85da01ef730181718869cc653366b689c2281a04909"
+    },
+    {
+      "path": "board/board.json",
+      "sha256": "376925cf013c9f3077b830eeb3d260be2c0a14e004a3b6994d603c5295f4684f"
+    },
+    {
+      "path": "board/WORK-BOARD.md",
+      "sha256": "a6d33baebf27f61b9d3fd762fcc6912c72ee8045dfbbcaaf05d41cdfed6a4e2a"
+    },
+    {
+      "path": "seo-latest.md",
+      "sha256": "3238f2da079fc39fa13d668860ce8dd56e33318b50623be29fac64802f05f134"
+    }
+  ]
+}

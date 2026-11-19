@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "routine": "web-site-sweep",
+  "period": "2026-11-06",
+  "observed_at": "2026-11-06T06:52:00+10:00",
+  "work_id": "daily-site-health-sweep",
+  "expected": true,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "All six declared production paths answered 200 directly and every host runtime log surface showed no error or fatal lines in the retained half hour; production builds unchanged since yesterday. Unchanged healthy monitoring, so quiet.",
+  "artifacts": [
+    "health/health-latest.md",
+    "health/checks.jsonl"
+  ],
+  "blockers": [],
+  "next_action": "web-site-sweep repeats the sweep next weekday; member answers the open quantumapp inventory card",
+  "next_check": "2026-11-09",
+  "verified_artifacts": [
+    {
+      "path": "health/health-latest.md",
+      "sha256": "01ac47e02c65b6225fc2584d9a624a1b29e73291f67df819d1fecc97ed4e1331"
+    },
+    {
+      "path": "health/checks.jsonl",
+      "sha256": "26507513e90bef0c51a4787c620db6486c488b2c369b33b17ce06783df24a538"
+    }
+  ]
+}

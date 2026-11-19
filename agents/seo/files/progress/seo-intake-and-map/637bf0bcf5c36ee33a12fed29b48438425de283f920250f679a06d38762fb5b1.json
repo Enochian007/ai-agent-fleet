@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "routine": "seo-intake-and-map",
+  "period": "2026-10",
+  "observed_at": "2026-10-22T22:40:13+11:00",
+  "work_id": "first-intake",
+  "expected": true,
+  "delivery": "advanced",
+  "business": "unmeasured",
+  "summary": "Strategy folder, ledgers, calendar header, answer map and opening cards written; no property found, so no pillar, calendar entry or draft",
+  "artifacts": [
+    "strategy/properties.md",
+    "strategy/topic-map.md",
+    "strategy/voice.md",
+    "strategy/answer-map.md",
+    "calendar/CALENDAR.md",
+    "schedule-commands.txt"
+  ],
+  "blockers": [
+    {
+      "key": "no-property",
+      "step": "property discovery",
+      "kind": "input",
+      "owner": "member",
+      "evidence": "strategy/properties.md",
+      "verified_at": "2026-10-22T22:40:13+11:00",
+      "next_action": "member names the site URL (card C-001)",
+      "next_check": "next monthly intake or a by hand rerun once the URL is named"
+    }
+  ],
+  "next_action": "member names the site; then rerun intake for that property",
+  "next_check": "2026-11 first weekday",
+  "verified_artifacts": [
+    {
+      "path": "strategy/properties.md",
+      "sha256": "6d4e2ee802d50e95c030352b97866dde74231a69ba00f2e5f03ee990058e53d5"
+    },
+    {
+      "path": "strategy/topic-map.md",
+      "sha256": "6592bcd89e8dc13b9651b558e1c6d044ae7a3c76c7ebc26ca913c922250d8ecd"
+    },
+    {
+      "path": "strategy/voice.md",
+      "sha256": "9a2118a5687e64120a96569fb04dae9e82c0729246905ccb6b3b7fed0f7345dd"
+    },
+    {
+      "path": "strategy/answer-map.md",
+      "sha256": "abc03abf1485ae77b9dc369ef47cd4548b37346fcbf28e1bcc8685534fccf552"
+    },
+    {
+      "path": "calendar/CALENDAR.md",
+      "sha256": "08662c78477c27e4c21aa47841ffc48abe92c85d18a4e9bae283e41b46e1d88e"
+    },
+    {
+      "path": "schedule-commands.txt",
+      "sha256": "48121aae969007bde53a0d87587ca2e6b040fa62f4a99ba7c459d43b88e9d76c"
+    }
+  ]
+}

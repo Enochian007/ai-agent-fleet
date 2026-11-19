@@ -1,0 +1,66 @@
+{
+ "last_period": "2026-11-16",
+ "started": "2026-11-16T08:22:00+10:00",
+ "progress": [
+  "ledger-folded",
+  "source:own-work",
+  "source:own-inbound",
+  "source:DEV Community posts",
+  "source:GitHub gists",
+  "source:GitHub repositories",
+  "source:DEV codepen tag"
+ ],
+ "recipes": [],
+ "assumptions": [
+  "first material run by hand at install, own-published only",
+  "2026-11-03: own-published items older than their published expiry were not captured, since a line would be expired on arrival",
+  "2026-11-10: own-work file mtimes moved to 2026-11-06 but carry no authored date or commit, so nothing was captured; cursor advanced",
+  "2026-11-16: DEV codepen tag API returned nothing, treated as empty; no browser, quiet run"
+ ],
+ "budget_minutes_used": 3,
+ "source_cursor": 0,
+ "sources_state": {
+  "DEV Community posts": {
+   "page_cursor": 1,
+   "consecutive_empty": 6,
+   "disabled": false,
+   "kind": "own-published",
+   "last_item_id": "3759448",
+   "last_ok": "2026-11-10"
+  },
+  "GitHub gists": {
+   "page_cursor": 1,
+   "consecutive_empty": 6,
+   "disabled": false,
+   "kind": "own-published",
+   "last_item_id": "a08e4fa111fb9a7de79ce15ec41c4be8",
+   "last_ok": "2026-11-10"
+  },
+  "GitHub repositories": {
+   "page_cursor": 1,
+   "consecutive_empty": 5,
+   "disabled": false,
+   "kind": "own-published",
+   "last_item_id": "antigravity-sdk-python",
+   "last_ok": "2026-11-10"
+  },
+  "DEV codepen tag": {
+   "page_cursor": 1,
+   "consecutive_empty": 6,
+   "disabled": false,
+   "kind": "audience-places",
+   "last_item_id": null,
+   "last_ok": "2026-11-10"
+  }
+ },
+ "own_work_cursor": {
+  "/workspace/ai-legion/ai-legion-codepen.html": "mtime 2026-11-06",
+  "/workspace/pegasus/ai-commands.js": "mtime 2026-11-06"
+ },
+ "caps": {
+  "sources_per_run": 5,
+  "page_loads": 16,
+  "items_per_source": 12,
+  "new_lines": 10
+ }
+}

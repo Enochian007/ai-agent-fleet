@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "routine": "web-site-sweep",
+  "period": "2026-11-09",
+  "observed_at": "2026-11-09T06:55:00+10:00",
+  "work_id": "daily-site-health-sweep",
+  "expected": true,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "All six declared production paths answered 200 directly and every host runtime log surface showed no error or fatal lines in the retained half hour. astrology-pro has a new production build since the 2026-11-06 sweep. Otherwise unchanged healthy monitoring, so quiet.",
+  "artifacts": [
+    "health/health-latest.md",
+    "health/checks.jsonl"
+  ],
+  "blockers": [],
+  "next_action": "web-site-sweep repeats the sweep next weekday; member answers the open quantumapp inventory card",
+  "next_check": "2026-11-10",
+  "verified_artifacts": [
+    {
+      "path": "health/health-latest.md",
+      "sha256": "023255e6b90fa4243e549799c71f8b6633f625fe652833beffe40e4bc1f59fe2"
+    },
+    {
+      "path": "health/checks.jsonl",
+      "sha256": "e168a935ffe2b12e4c9fa60e51076b47f92adb6b0f6bbe33160e12a11388e536"
+    }
+  ]
+}

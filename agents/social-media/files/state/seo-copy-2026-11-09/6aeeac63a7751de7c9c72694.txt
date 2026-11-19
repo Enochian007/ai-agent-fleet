@@ -1,0 +1,19 @@
+What is a knowledge cutoff? Every AI model learns from data collected up to a cutoff date, so anything after that isn't in its memory.
+
+Some apps can search the web and show clickable links. Without search, a model may fill the gap with older information that only sounds current, so check live sources and dates.
+
+Ask a chatbot about this morning's news and it might answer confidently, even if it has no idea what actually happened.
+
+A model's training has a cutoff date. That limits its built-in knowledge, not information you supply in the chat or through connected tools. 
+
+1) some apps can search the web, even automatically. Check the linked sources and their dates, not just the chatbot's confident wording.
+2) without reliable current context, a model may fill the gap with older information that only sounds current. It won't always tell you it's guessing.
+3) prices, laws, sports results and software versions change fast, so those are the riskiest things to trust. A confident tone tells you nothing about how current an answer is.
+
+Look for live sources and dates before you trust anything recent.
+
+Sources:
+• OpenAI Help Center, ChatGPT search: https://help.openai.com/en/articles/9237897-chatgpt-search
+• OpenAI model docs (knowledge cutoff listed per model): https://platform.openai.com/docs/models
+
+#Shorts #AI #ChatGPT #Tech #AIMyths

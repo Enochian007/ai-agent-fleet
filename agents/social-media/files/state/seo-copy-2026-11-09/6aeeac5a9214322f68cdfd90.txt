@@ -1,0 +1,19 @@
+Why does AI hallucinate? Chatbots don't look facts up by default; they predict likely next words, so they can invent things with total confidence.
+
+Models are trained to produce likely-sounding text, and guessing often gets rewarded over saying 'I don't know'. Real lawyers have been sanctioned for filing AI-invented cases, so check sources.
+
+Without live sources, a chatbot can invent facts with total confidence. Even a polished answer can be wrong.
+
+That's called a hallucination: a fake quote, a made-up statistic, or a court case that never existed. It can look just as polished as a real answer. 
+
+1) it happens because models are trained to produce likely-sounding text, and guessing often gets rewarded more than saying I don't know.
+2) it's more common with niche topics, exact numbers, and recent events the model barely saw in training. Those are the gaps where it's most tempted to fill in the blanks.
+3) real lawyers have been sanctioned for filing AI-invented cases, so always ask for sources and open them yourself.
+
+Use AI for drafts and ideas, then verify anything that matters.
+
+Sources:
+• OpenAI, Why language models hallucinate (Sep 2025): https://openai.com/index/why-language-models-hallucinate/
+• Mata v. Avianca, Inc., No. 22-cv-1461 (S.D.N.Y. June 22, 2023) sanctions order: https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2022cv01461/575368/54/
+
+#Shorts #AI #ChatGPT #Hallucination #Tech

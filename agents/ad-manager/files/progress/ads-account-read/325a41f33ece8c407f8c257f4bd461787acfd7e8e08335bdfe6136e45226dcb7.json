@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "routine": "ads-account-read",
+  "period": "2026-11-16",
+  "observed_at": "2026-11-16T06:58:34+10:00",
+  "work_id": "daily-account-read",
+  "expected": false,
+  "delivery": "blocked",
+  "business": "unknown",
+  "summary": "No ad account is recorded or connected, so nothing was read; state written and findings carried forward unchanged. Fallback preparation skipped: plan/offer.md still holds no offer, buy URL, or landing URL to build on.",
+  "artifacts": [],
+  "blockers": [
+    {
+      "key": "no-ad-account",
+      "step": "account read",
+      "kind": "access",
+      "owner": "member",
+      "evidence": "plan/account-map.md Accounts reads none; CAPABILITIES 4b ads.account.read absent; GetMcpServerStatus listed no Meta Ads, Google Ads, Supermetrics or Windsor connector; no ads connector in this harness",
+      "verified_at": "2026-11-16T06:58:34+10:00",
+      "next_action": "Member names the ad platform and connects an account, then intake records it",
+      "next_check": "next weekday run"
+    }
+  ],
+  "next_action": "Read the account on the first morning one is recorded and reachable",
+  "next_check": "2026-11-17",
+  "verified_artifacts": []
+}

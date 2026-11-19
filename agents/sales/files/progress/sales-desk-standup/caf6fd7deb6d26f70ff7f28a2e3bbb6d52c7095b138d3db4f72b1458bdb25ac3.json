@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "routine": "sales-desk-standup",
+  "period": "2026-11-03",
+  "observed_at": "2026-11-03T07:32:32+10:00",
+  "work_id": "daily-brief-and-pipeline",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "First pipeline built from the five seeded cards, one research card closed on a verified artifact, and the first morning brief written with the veto line",
+  "artifacts": [
+    "brief-latest.md",
+    "pipeline/pipeline.json",
+    "pipeline/PIPELINE.md",
+    "sales-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "Member confirms the mailbox in strategy/accounts.md and ticks any first touch he sends",
+  "next_check": "2026-11-04",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "4f181ce809768d686fcc9f26efe5ea6806e06ad46a2eed647eb1da0cb48c00ad"
+    },
+    {
+      "path": "pipeline/pipeline.json",
+      "sha256": "39d172b8331fd7e09cc86210ca7c780d1b24dfbe718dafd8d283b5155d1084a5"
+    },
+    {
+      "path": "pipeline/PIPELINE.md",
+      "sha256": "759b33aab456e6b81de12633541b10e2e641f53d2c207254890fd469cf1beb52"
+    },
+    {
+      "path": "sales-latest.md",
+      "sha256": "e2da3eafb1a5f695a0caef7036f18a84bad2ac6c28bfb8b9e8434c605d2f0d36"
+    }
+  ]
+}

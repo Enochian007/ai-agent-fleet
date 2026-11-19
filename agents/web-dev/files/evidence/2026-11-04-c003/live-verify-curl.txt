@@ -1,0 +1,96 @@
+---
+pid: 221002
+cwd: "/workspace/game-studio/release"
+command: "sleep 25; B=https://atlas-game-studio-lake.vercel.app; for p in /robots.txt /sitemap.xml / /nexus/ /sandbox.html /nexus/code-sandbox.html /js/main.js /css/studio.css; do echo \"== $p\"; curl -sI \"$B$p?v=$RANDOM\" | grep -iE \"^HTTP|x-robots|content-type|age:|x-vercel-cache\"; done; curl -s $B/robots.txt; curl -s $B/sitemap.xml; curl -s \"$B/\" | grep -nE 'description|canonical|og:|twitter|ld\\+json|<h1|main.js'; curl -s \"$B/nexus/\" | grep -nE 'description|canonical|og:'; curl -s $B/css/studio.css | grep -c visually-hidden"
+title: "Verify live site"
+status: succeeded
+started_at: 2026-11-03T23:53:08.507Z
+running_for_ms: 36828    
+---
+== /robots.txt
+HTTP/2 200 
+age: 0
+content-type: text/plain; charset=utf-8
+x-content-type-options: nosniff
+x-vercel-cache: MISS
+== /sitemap.xml
+HTTP/2 200 
+age: 0
+content-type: application/xml
+x-content-type-options: nosniff
+x-vercel-cache: MISS
+== /
+HTTP/2 200 
+age: 0
+content-type: text/html; charset=utf-8
+x-content-type-options: nosniff
+x-vercel-cache: MISS
+== /nexus/
+HTTP/2 200 
+age: 0
+content-type: text/html; charset=utf-8
+x-content-type-options: nosniff
+x-vercel-cache: MISS
+== /sandbox.html
+HTTP/2 200 
+age: 0
+content-type: text/html; charset=utf-8
+x-content-type-options: nosniff
+x-robots-tag: noindex
+x-vercel-cache: MISS
+== /nexus/code-sandbox.html
+HTTP/2 200 
+age: 0
+content-type: text/html; charset=utf-8
+x-content-type-options: nosniff
+x-robots-tag: noindex
+x-vercel-cache: MISS
+== /js/main.js
+HTTP/2 200 
+age: 0
+content-type: application/javascript; charset=utf-8
+x-content-type-options: nosniff
+x-vercel-cache: MISS
+== /css/studio.css
+HTTP/2 200 
+age: 0
+content-type: text/css; charset=utf-8
+x-content-type-options: nosniff
+x-vercel-cache: MISS
+User-agent: *
+Allow: /
+
+Sitemap: https://atlas-game-studio-lake.vercel.app/sitemap.xml
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://atlas-game-studio-lake.vercel.app/</loc>
+    <lastmod>2026-11-04</lastmod>
+  </url>
+  <url>
+    <loc>https://atlas-game-studio-lake.vercel.app/nexus/</loc>
+    <lastmod>2026-11-04</lastmod>
+  </url>
+</urlset>
+7:<meta name="description" content="Build 3D game scenes in your browser: place objects, tune physics and lighting, script behaviours, preview play, and export a playable HTML5 build. No install.">
+8:<link rel="canonical" href="https://atlas-game-studio-lake.vercel.app/">
+9:<meta property="og:type" content="website">
+10:<meta property="og:site_name" content="Atlas Game Design Studio">
+11:<meta property="og:title" content="Atlas Game Design Studio: browser 3D game editor">
+12:<meta property="og:description" content="Build 3D game scenes in your browser and export a playable HTML5 build.">
+13:<meta property="og:url" content="https://atlas-game-studio-lake.vercel.app/">
+14:<meta name="twitter:card" content="summary">
+15:<script type="application/ld+json">
+25:  <h1 class="mark">ATLAS <span class="visually-hidden">Game Design Studio</span></h1>
+108:<script type="module" src="js/main.js"></script>
+8:<meta name="description" content="Twelve browser-based creative tools beside the Atlas 3D game design studio: World Forge, Neural Canvas, a code editor, particles, sound, lighting, a physics lab, UI Forge and more.">
+9:<link rel="canonical" href="https://atlas-game-studio-lake.vercel.app/nexus/">
+10:<meta property="og:title" content="ATLAS NEXUS: creative dev workspace">
+11:<meta property="og:description" content="Twelve browser-based creative tools beside the Atlas 3D game design studio.">
+1
+
+---
+exit_code: 0
+elapsed_ms: 36828
+ended_at: 2026-11-03T23:53:45.335Z
+---

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "routine": "ads-creative-studio",
+  "period": "2026-11-06",
+  "observed_at": "2026-11-06T08:18:50+10:00",
+  "work_id": "first-creative-set",
+  "expected": true,
+  "delivery": "blocked",
+  "business": "unknown",
+  "summary": "No creative set produced, fourth unchanged run: positioning, offer and proof inventory still hold no angle, offer, landing URL or claim, so any ad string would be invention.",
+  "artifacts": [],
+  "blockers": [
+    {
+      "key": "no-offer-or-angle",
+      "step": "write copy from plan/positioning.md",
+      "kind": "input",
+      "owner": "member",
+      "evidence": "plan/positioning.md One liner and Angles unresolved; plan/offer.md What is sold and Landing URL unresolved; plan/proof-inventory.md Member claims empty; files unmodified since 2026-11-02",
+      "verified_at": "2026-11-06T08:18:50+10:00",
+      "next_action": "Member names the offer and landing page and adds member claims (board C-003, C-005); ads-account-intake then writes angles",
+      "next_check": "2026-11-09"
+    }
+  ],
+  "next_action": "Produce the first set once plan/positioning.md carries an angle",
+  "next_check": "2026-11-09"
+}

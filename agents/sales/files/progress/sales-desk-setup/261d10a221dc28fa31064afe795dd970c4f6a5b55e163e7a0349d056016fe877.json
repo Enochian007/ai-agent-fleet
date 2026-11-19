@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "routine": "sales-desk-setup",
+  "period": "2026-11",
+  "observed_at": "2026-11-02T13:48:13+10:00",
+  "work_id": "monthly-pass-2026-11",
+  "expected": true,
+  "delivery": "advanced",
+  "business": "unmeasured",
+  "summary": "Monthly pass: offer landing stand in updated to the live I Ching demo with a hold note; schedule drift checked with no collisions; kit version current; one kit defect drafted for contribution.",
+  "artifacts": [
+    "strategy/offer.md",
+    "strategy/CHANGELOG.md",
+    "improvements/contribution-draft-2026-11.md"
+  ],
+  "blockers": [
+    {
+      "key": "mailbox-unsettled",
+      "step": "A4.6",
+      "kind": "input",
+      "owner": "member",
+      "evidence": "strategy/accounts.md",
+      "verified_at": "2026-11-02T13:48:13+10:00",
+      "next_action": "Dan names the mailbox account drafts land in",
+      "next_check": "2026-12 monthly pass"
+    }
+  ],
+  "next_action": "sales-desk-standup surfaces the new assumptions; Dan names a mailbox",
+  "next_check": "2026-12 first weekday",
+  "verified_artifacts": [
+    {
+      "path": "strategy/offer.md",
+      "sha256": "0fb6d8b9d62fd99fb0c7672d8047704f5cfb0b831bab9a713dc5323386dfeb97"
+    },
+    {
+      "path": "strategy/CHANGELOG.md",
+      "sha256": "c96f99992926d21b09a968593dbf319c1bb1af665870f610c772b18a6edbc586"
+    },
+    {
+      "path": "improvements/contribution-draft-2026-11.md",
+      "sha256": "d8d4b629977ffeb85453142a4d125bdc066cbff7614954942e3ce0ec287497f1"
+    }
+  ]
+}

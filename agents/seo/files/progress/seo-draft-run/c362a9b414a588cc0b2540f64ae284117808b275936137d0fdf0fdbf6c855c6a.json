@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "seo-draft-run",
+  "period": "2026-11-13",
+  "observed_at": "2026-11-13T08:20:00+10:00",
+  "work_id": "draft-queue-2026-11-13",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "No card marked next by the 2026-11-13 standup; no technical or refresh card open and calendar promotion held, so no draft was started.",
+  "artifacts": [
+    "brief-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "Standup marks a next card once Dan unblocks routes, Atlas rename or I Ching hold",
+  "next_check": "2026-11-16",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "c8e6eae40f043af6352a4815b4d8877565dacd9f2ec28bfe515a9cfbf558fac7"
+    }
+  ]
+}

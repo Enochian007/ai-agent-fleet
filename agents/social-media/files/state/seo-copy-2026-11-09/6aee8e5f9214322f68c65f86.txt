@@ -1,0 +1,19 @@
+Looking for a magic ChatGPT prompt? There isn't one: most prompt hacks are really just clearer instructions and better context.
+
+Say who it's for and what format you want, give it your real material, and ask for one change at a time, telling it what was wrong with the last answer.
+
+There's no magic prompt that unlocks a secret genius mode in AI.
+
+Most prompt hacks you see online are really just ways of giving the model clearer instructions and better context. Phrases like act as an expert can help a little, but they're not a secret code. 
+
+1) say who it's for and what you need: the goal, the audience, and the format you want back. Something like, a one page summary for busy parents, in plain English.
+2) give it your real material, like your notes, a good example, or the exact text you want improved.
+3) ask for one change at a time, and tell it exactly what was wrong with the last answer. Treat it like briefing a smart new colleague who knows nothing about your situation.
+
+Clear context beats clever wording almost every time.
+
+Sources:
+• OpenAI, Prompt engineering guide: https://platform.openai.com/docs/guides/prompt-engineering
+• Google, Gemini prompting strategies: https://ai.google.dev/gemini-api/docs/prompting-strategies
+
+#Shorts #AI #ChatGPT #PromptEngineering #Tech

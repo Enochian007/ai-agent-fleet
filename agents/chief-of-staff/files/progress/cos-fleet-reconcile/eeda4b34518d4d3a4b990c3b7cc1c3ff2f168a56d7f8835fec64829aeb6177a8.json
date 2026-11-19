@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "routine": "cos-fleet-reconcile",
+  "period": "2026-11-04",
+  "observed_at": "2026-11-04T07:30:07+10:00",
+  "work_id": "fleet-reconcile-daily",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Fleet walked and reconciled; two web-dev faults closed, one first failure on seo-index-sweep surfaced, brief written for the member.",
+  "artifacts": [
+    "brief-latest.md",
+    "fleet/fleet.json",
+    "cos-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "cos-fault-dossier reviews open faults this afternoon",
+  "next_check": "2026-11-05",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "b81ed011ad49bd4a74eda868d75968b217294ed9dd8bd2ea96de2444f5dcebf1"
+    },
+    {
+      "path": "fleet/fleet.json",
+      "sha256": "278e0591e4374048c6a49850682fd68f61eb37b4ee7f58c16c274b92ad8deaf3"
+    },
+    {
+      "path": "cos-latest.md",
+      "sha256": "1d03b0170aaeba1b2388a30790c45a904ef7c1c082590857b25a6a2c9463ea41"
+    }
+  ]
+}

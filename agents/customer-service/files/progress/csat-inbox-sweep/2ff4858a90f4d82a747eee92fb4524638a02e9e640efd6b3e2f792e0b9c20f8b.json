@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "routine": "csat-inbox-sweep",
+  "period": "2026-11-03",
+  "observed_at": "2026-11-03T06:53:00+10:00",
+  "work_id": "daily-public-surface-sweep",
+  "expected": true,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "Re-read the two public surfaces (DEV comments, GitHub issues on AXIS and QuantumApp); both quiet, digest rewritten for the reply desk and standup.",
+  "artifacts": [
+    "tickets/tickets-latest.md"
+  ],
+  "blockers": [
+    {
+      "key": "support-mailbox-unconnected",
+      "step": "sweep support-mailbox",
+      "kind": "input",
+      "owner": "Dan",
+      "evidence": "strategy/channels.md support-mailbox block",
+      "verified_at": "2026-11-03T06:52:00+10:00",
+      "next_action": "Dan names a support mailbox and connects it",
+      "next_check": "2026-11-04"
+    },
+    {
+      "key": "codepen-url-unresolved",
+      "step": "sweep codepen-comments",
+      "kind": "access",
+      "owner": "csat-inbox-sweep",
+      "evidence": "profile page returned 403 to a plain fetch on 2026-11-03",
+      "verified_at": "2026-11-03T06:52:00+10:00",
+      "next_action": "confirm the CodePen comment surface in a browser session",
+      "next_check": "2026-11-04"
+    }
+  ],
+  "next_action": "csat-inbox-sweep re-reads public surfaces next weekday",
+  "next_check": "2026-11-04",
+  "verified_artifacts": [
+    {
+      "path": "tickets/tickets-latest.md",
+      "sha256": "75540635d710d80c50468415483c838a40a53793d127ca977cec6e81743eea15"
+    }
+  ]
+}

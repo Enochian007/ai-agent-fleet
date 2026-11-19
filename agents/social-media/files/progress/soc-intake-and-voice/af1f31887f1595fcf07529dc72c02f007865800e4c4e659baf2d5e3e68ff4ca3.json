@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "routine": "soc-intake-and-voice",
+  "period": "2026-10",
+  "observed_at": "2026-10-23T13:00:00+11:00",
+  "work_id": "first-run-install",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Voice built from Dan's eleven DEV posts, plan written, ten slots seeded, schedule written for the parent to register",
+  "artifacts": [
+    "voice/voice.md",
+    "plan/audience.md",
+    "plan/pillars.md",
+    "plan/sources.md",
+    "plan/channels.md",
+    "calendar/inbox.jsonl",
+    "schedule-commands.txt",
+    "dashboard/index.html"
+  ],
+  "blockers": [],
+  "next_action": "Dan corrects the voice and the three drafts; parent registers the seven recurring tasks",
+  "next_check": "2026-10-26",
+  "verified_artifacts": [
+    {
+      "path": "voice/voice.md",
+      "sha256": "a228a5e945af6a18d3475541c99465598b0c270340a02879430739b3eb18d3f1"
+    },
+    {
+      "path": "plan/audience.md",
+      "sha256": "2973014c0268d9c564b1ec7e28b0e8df5d4c38d6ea3402b4d105f94db0660cdc"
+    },
+    {
+      "path": "plan/pillars.md",
+      "sha256": "1ba2bdeba0c948335700ba266eb95f7c6f21cde3d12181a2c091b3447fcb0257"
+    },
+    {
+      "path": "plan/sources.md",
+      "sha256": "440c378084cfb08a90ff4640e96adf4f1595cb3abf10bfbb2f945f415d00dd27"
+    },
+    {
+      "path": "plan/channels.md",
+      "sha256": "db5221f692b15bcc5ce69d36c0abed74a503768f1e9b0fd12f935f6ae2c187ea"
+    },
+    {
+      "path": "calendar/inbox.jsonl",
+      "sha256": "5e462839387bc51c323b45f8a5cbd9d760ac0fde11de7b942610cbb0b545a8b4"
+    },
+    {
+      "path": "schedule-commands.txt",
+      "sha256": "aca0f9f0aa4b8c8a507326e2444487ffd122a59495b8220282d6b4e3da621c14"
+    },
+    {
+      "path": "dashboard/index.html",
+      "sha256": "10f0571cf3174a48d124d580fe05f9f4ec8d35bd9a0449052d7296f552d063ee"
+    }
+  ]
+}

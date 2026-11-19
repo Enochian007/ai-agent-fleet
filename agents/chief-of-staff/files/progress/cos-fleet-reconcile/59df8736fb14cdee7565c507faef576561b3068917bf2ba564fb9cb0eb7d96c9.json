@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "routine": "cos-fleet-reconcile",
+  "period": "2026-11-09",
+  "observed_at": "2026-11-09T07:37:04+10:00",
+  "work_id": "fleet-reconcile-daily",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Fleet walked read only across seven Employees; every due routine recorded; web-weekly-report silent-stop closed after its Friday partial; three new register rows folded from Friday's decision brief.",
+  "artifacts": [
+    "brief-latest.md",
+    "fleet/fleet.json",
+    "cos-latest.md",
+    "decisions/REGISTER.md"
+  ],
+  "blockers": [],
+  "next_action": "Member ticks the eight open rows on decisions/REGISTER.md; cos-fault-dossier has no open execution fault this afternoon",
+  "next_check": "2026-11-10",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "ae420852713a55e8d0ea9107add8629a0739e48209485c994b19adef4aeb5ed1"
+    },
+    {
+      "path": "fleet/fleet.json",
+      "sha256": "5b80cde61de36731f79d9aa9095157b308328ddd025da5a05ea558119c7cad36"
+    },
+    {
+      "path": "cos-latest.md",
+      "sha256": "8a7dfa1a105c80caf776ea340281c6c7206c6d1cffe7c2f223ace2c410b98fcf"
+    },
+    {
+      "path": "decisions/REGISTER.md",
+      "sha256": "f3e164a843af03047c42c2ea6f154daee516921bd30b0d08991dd2e11d359754"
+    }
+  ]
+}

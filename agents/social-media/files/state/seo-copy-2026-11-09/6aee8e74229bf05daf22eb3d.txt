@@ -1,0 +1,19 @@
+How does AI see images? Many vision models cut a photo into small square patches and turn each patch into numbers that capture shapes, colours and textures.
+
+They match those patterns to words learned from captioned images, so tiny text and counting many objects can trip them up, and they can describe things that aren't there.
+
+When you show an AI a photo, it doesn't see it the way you do.
+
+Many vision models cut the image into small square patches and turn each patch into a list of numbers. Those numbers capture shapes, colours and textures, not a picture like your eyes see. 
+
+1) the model learns which patterns of patches tend to match words like dog, sunset or receipt. It's matching patterns it learned from huge numbers of captioned images during training.
+2) tiny text, small details and counting lots of objects can still trip it up. Ask it to count the apples in a busy photo, and it may well be off.
+3) it can describe things confidently that aren't really there, so double check anything important. That's another kind of hallucination, just with pictures instead of text.
+
+Great for a quick description, not proof of what's in the picture.
+
+Sources:
+• Dosovitskiy et al., An Image is Worth 16x16 Words (Vision Transformer, 2020): https://arxiv.org/abs/2010.11929
+• OpenAI, Images and vision guide (limitations incl. counting, small text): https://platform.openai.com/docs/guides/images-vision
+
+#Shorts #AI #ComputerVision #Tech #AIMyths

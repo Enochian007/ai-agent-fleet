@@ -1,0 +1,20 @@
+{
+ "schema": 1,
+ "routine": "cos-fleet-reconcile",
+ "period": "2026-11-09",
+ "observed_at": "2026-11-09T07:37:04+10:00",
+ "work_id": "fleet-reconcile-daily",
+ "expected": true,
+ "delivery": "completed",
+ "business": "unmeasured",
+ "summary": "Fleet walked read only across seven Employees; every due routine recorded; web-weekly-report silent-stop closed after its Friday partial; three new register rows folded from Friday's decision brief.",
+ "artifacts": [
+  "brief-latest.md",
+  "fleet/fleet.json",
+  "cos-latest.md",
+  "decisions/REGISTER.md"
+ ],
+ "blockers": [],
+ "next_action": "Member ticks the eight open rows on decisions/REGISTER.md; cos-fault-dossier has no open execution fault this afternoon",
+ "next_check": "2026-11-10"
+}

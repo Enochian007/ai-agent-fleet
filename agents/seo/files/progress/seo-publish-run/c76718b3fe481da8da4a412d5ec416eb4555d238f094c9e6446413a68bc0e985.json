@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "routine": "seo-publish-run",
+  "period": "2026-11-09",
+  "observed_at": "2026-11-09T09:27:00+10:00",
+  "work_id": "publish-queue-2026-11-09",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "No ready article draft in content/drafts.jsonl (empty); newest draft folder c-006 is a plan with no ready line; publish routes n/a and RELEASES.md has no publish row, so nothing was published.",
+  "artifacts": [],
+  "blockers": [],
+  "next_action": "seo-draft-run produces a ready article draft once properties have article routes and Dan releases publishing",
+  "next_check": "next weekday publish window",
+  "verified_artifacts": []
+}

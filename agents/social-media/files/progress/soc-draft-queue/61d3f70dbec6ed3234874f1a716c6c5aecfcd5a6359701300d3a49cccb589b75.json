@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "soc-draft-queue",
+  "period": "2026-10-23",
+  "observed_at": "2026-10-23T13:00:00+11:00",
+  "work_id": "first-drafts",
+  "expected": true,
+  "delivery": "advanced",
+  "business": "unmeasured",
+  "summary": "Three DEV drafts written in Dan's voice, judged PASS, held for his voice check",
+  "artifacts": [
+    "queue/2026-10-23-dev.md"
+  ],
+  "blockers": [],
+  "next_action": "Dan corrects the voice and the three drafts; parent registers the seven recurring tasks",
+  "next_check": "2026-10-26",
+  "verified_artifacts": [
+    {
+      "path": "queue/2026-10-23-dev.md",
+      "sha256": "d7e3844e727f2d062755a1324807db92a66c990f6f421534f56ef7502a4dda1e"
+    }
+  ]
+}

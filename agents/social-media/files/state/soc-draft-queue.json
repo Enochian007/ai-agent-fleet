@@ -1,0 +1,88 @@
+{
+ "last_period": "2026-11-16",
+ "started": "2026-11-16T09:26:30+10:00",
+ "progress": [
+  "slots-selected",
+  "drafted-S-017"
+ ],
+ "recipes": [],
+ "assumptions": [
+  "caps, field_caps and repair_passes absent from state, shipped defaults used (drafts_per_run 6, page_loads 6, image_attempts_per_slot 1, repair_passes 1, house cap 500)",
+  "S-017 pillar p-1 had no unspent material and no material on any pillar, short-note fallback with no material",
+  "short-note and question both used on dev in the last three runs; no material for any other framework, so short-note taken as the always eligible fallback"
+ ],
+ "budget_minutes_used": 5,
+ "skeletonLog": [
+  {
+   "date": "2026-10-23",
+   "platform": "dev",
+   "framework": "walkthrough",
+   "slot_id": "S-001"
+  },
+  {
+   "date": "2026-10-23",
+   "platform": "dev",
+   "framework": "short-note",
+   "slot_id": "S-002"
+  },
+  {
+   "date": "2026-10-23",
+   "platform": "dev",
+   "framework": "question",
+   "slot_id": "S-003"
+  },
+  {
+   "date": "2026-11-03",
+   "platform": "dev",
+   "framework": "short-note",
+   "slot_id": "S-008"
+  },
+  {
+   "date": "2026-11-04",
+   "platform": "dev",
+   "framework": "short-note",
+   "slot_id": "S-009"
+  },
+  {
+   "date": "2026-11-05",
+   "platform": "dev",
+   "framework": "short-note",
+   "slot_id": "S-010"
+  },
+  {
+   "date": "2026-11-06",
+   "platform": "dev",
+   "framework": "question",
+   "slot_id": "S-011"
+  },
+  {
+   "date": "2026-11-09",
+   "platform": "dev",
+   "framework": "short-note",
+   "slot_id": "S-012"
+  },
+  {
+   "date": "2026-11-10",
+   "platform": "dev",
+   "framework": "short-note",
+   "slot_id": "S-013"
+  },
+  {
+   "date": "2026-11-16",
+   "platform": "dev",
+   "framework": "short-note",
+   "slot_id": "S-017"
+  }
+ ],
+ "next_entry_number": {
+  "queue/2026-11-03-dev.md": 2,
+  "queue/2026-11-04-dev.md": 2,
+  "queue/2026-11-05-dev.md": 2,
+  "queue/2026-11-06-dev.md": 2,
+  "queue/2026-11-09-dev.md": 2,
+  "queue/2026-11-10-dev.md": 2,
+  "queue/2026-11-16-dev.md": 2
+ },
+ "pillar_cursor": "p-1",
+ "image_attempts": {}
+}

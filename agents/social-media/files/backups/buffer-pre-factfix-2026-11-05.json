@@ -1,0 +1,616 @@
+{
+ "taken_at": "2026-11-05 ~18:40 AEST",
+ "posts": [
+  {
+   "id": "6aec0e343ddb81d22106de12",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "status": "scheduled",
+   "text": "Do AI detectors actually work? One flagged the US Constitution as ChatGPT 💀 #AI #AIdetector #ChatGPT #students #techtok",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "dueAt": "2026-11-06T10:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T05:03:48.839Z",
+   "updatedAt": "2026-11-05T07:17:51.957Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/ai-detectors-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/VJc_hheL_u0p1bkcIreE4ikoT-Wmb05OaEk2_bTkA0o?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fai-detectors-final.mp4",
+     "video": {
+      "durationMs": 53167,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       77,
+       80
+      ],
+      "text": "#AI",
+      "url": "https://www.tiktok.com/tag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AIdetector",
+      "indices": [
+       81,
+       92
+      ],
+      "text": "#AIdetector",
+      "url": "https://www.tiktok.com/tag/AIdetector"
+     },
+     {
+      "type": "hashtag",
+      "content": "#ChatGPT",
+      "indices": [
+       93,
+       101
+      ],
+      "text": "#ChatGPT",
+      "url": "https://www.tiktok.com/tag/ChatGPT"
+     },
+     {
+      "type": "hashtag",
+      "content": "#students",
+      "indices": [
+       102,
+       111
+      ],
+      "text": "#students",
+      "url": "https://www.tiktok.com/tag/students"
+     },
+     {
+      "type": "hashtag",
+      "content": "#techtok",
+      "indices": [
+       112,
+       120
+      ],
+      "text": "#techtok",
+      "url": "https://www.tiktok.com/tag/techtok"
+     }
+    ],
+    "title": "Do AI detectors actually work? One flagged the US Constitution as ChatGPT 💀 #AI #AIdetector #ChatGPT #students #techtok",
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec127675052a1eb820b30e",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "status": "scheduled",
+   "text": "What is a token in AI? Why 'strawberry' costs 3 🍓 #AI #ChatGPT #tokens #techtok #learnontiktok",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "dueAt": "2026-11-11T10:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T05:21:58.769Z",
+   "updatedAt": "2026-11-05T07:18:08.890Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/what-is-a-token-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/4UbrK5tv5oDG3N-iqemywJCgrvp_twYaIfc1kxvEMIU?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fwhat-is-a-token-final.mp4",
+     "video": {
+      "durationMs": 53267,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       51,
+       54
+      ],
+      "text": "#AI",
+      "url": "https://www.tiktok.com/tag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#ChatGPT",
+      "indices": [
+       55,
+       63
+      ],
+      "text": "#ChatGPT",
+      "url": "https://www.tiktok.com/tag/ChatGPT"
+     },
+     {
+      "type": "hashtag",
+      "content": "#tokens",
+      "indices": [
+       64,
+       71
+      ],
+      "text": "#tokens",
+      "url": "https://www.tiktok.com/tag/tokens"
+     },
+     {
+      "type": "hashtag",
+      "content": "#techtok",
+      "indices": [
+       72,
+       80
+      ],
+      "text": "#techtok",
+      "url": "https://www.tiktok.com/tag/techtok"
+     },
+     {
+      "type": "hashtag",
+      "content": "#learnontiktok",
+      "indices": [
+       81,
+       95
+      ],
+      "text": "#learnontiktok",
+      "url": "https://www.tiktok.com/tag/learnontiktok"
+     }
+    ],
+    "title": "What is a token in AI? Why 'strawberry' costs 3 🍓 #AI #ChatGPT #tokens #techtok #learnontiktok",
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec15a1e22643a98791ed8b",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "status": "scheduled",
+   "text": "Want Mandelbrot set code? The fractal is one rule repeated — z → z² + c — coloured by escape speed.\nAI can write the shader as a co-pilot; run it, paste errors back, then tweak the palette yourself.\n\nFractal art isn't magic software. The Mandelbrot set is one rule repeated: z → z² + c. Colour each pixel by how fast it escapes and the detail never runs out. Sacred-geometry patterns like the Flower of Life are equal circles, each centred on the edge of another, so a simple loop over 60° angles draws the whole thing.\n\nAI is a great co-pilot for writing this kind of code, but it makes mistakes: ask for small changes, run the code, and paste any errors back in.\n\nTry this prompt: \"Write a fragment shader with a slow zoom into the Mandelbrot set and a cosine colour palette.\" Then tweak the numbers yourself.\n\nAll visuals in this video were rendered with a few lines of Python/NumPy maths. The code panel and error message are illustrative.\n\nSources:\n• Wolfram MathWorld, Mandelbrot Set (iteration z → z² + c): https://mathworld.wolfram.com/MandelbrotSet.html\n• Wikipedia, Overlapping circles grid / Flower of Life (equal circles centred on each other's circumference, sixfold symmetry): https://en.wikipedia.org/wiki/Overlapping_circles_grid\n\n#Shorts #AI #GenerativeArt #Fractal #CreativeCoding",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "dueAt": "2026-11-17T09:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T05:35:29.803Z",
+   "updatedAt": "2026-11-05T07:18:40.835Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/fractal-art-code-ai-final-v2.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/ywCWnFotu2dOnlXxTIqaMmSPy2YrmdKaPQi7mQr97ZE?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Ffractal-art-code-ai-final-v2.mp4",
+     "video": {
+      "durationMs": 55400,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#Shorts",
+      "indices": [
+       1247,
+       1254
+      ],
+      "text": "#Shorts",
+      "url": "https://www.youtube.com/hashtag/Shorts"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       1255,
+       1258
+      ],
+      "text": "#AI",
+      "url": "https://www.youtube.com/hashtag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#GenerativeArt",
+      "indices": [
+       1259,
+       1273
+      ],
+      "text": "#GenerativeArt",
+      "url": "https://www.youtube.com/hashtag/GenerativeArt"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Fractal",
+      "indices": [
+       1274,
+       1282
+      ],
+      "text": "#Fractal",
+      "url": "https://www.youtube.com/hashtag/Fractal"
+     },
+     {
+      "type": "hashtag",
+      "content": "#CreativeCoding",
+      "indices": [
+       1283,
+       1298
+      ],
+      "text": "#CreativeCoding",
+      "url": "https://www.youtube.com/hashtag/CreativeCoding"
+     }
+    ],
+    "title": "Mandelbrot Set Code: AI Wrote This Zoom 🌀 #Shorts",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+     "categoryId": "28",
+     "title": "Science & Technology"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1e1a7877e0eab27aa42c",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "status": "draft",
+   "text": "AI voice cloning can copy a voice from a short sample — some open-source models even run locally.\nOnly clone with consent; scammers fake family emergency calls — use a safe word and call back.\n\nVoice cloning isn't just Hollywood tech anymore. Some open-source text-to-speech models can copy a voice from a short sample and run on a decent home computer.\n\n1) How it works: the model learns the tone and rhythm of a short sample, then reads brand-new text in that voice.\n2) Consent: only clone your own voice, or someone who has clearly agreed. Using a faked voice to trick people can be illegal; in the US, for example, the FCC ruled in 2024 that AI-generated voices in robocalls fall under robocall law.\n3) Scams: the FTC has warned that scammers can clone a family member's voice from a short clip and fake an emergency call asking for money. Agree on a family safe word, and if a call feels off, hang up and call the person back on a number you know.\n\nUsed honestly, it can narrate your own videos. Used to deceive, it's a deepfake.\n\nThe waveforms in this video are illustrative. No real person's voice was cloned for this video; the narration is a stock synthetic voice.\n\nSources:\n• FTC Consumer Alert (20 Mar 2023), Scammers use AI to enhance their family emergency schemes: https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes\n• FCC (8 Feb 2024), FCC Makes AI-Generated Voices in Robocalls Illegal: https://www.fcc.gov/document/fcc-makes-ai-generated-voices-robocalls-illegal\n• Coqui XTTS-v2 model card (voice cloning from a ~6-second clip): https://huggingface.co/coqui/XTTS-v2\n\n#Shorts #AI #VoiceCloning #Deepfake #ScamAlert",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "dueAt": "2026-11-29T09:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:11:38.190Z",
+   "updatedAt": "2026-11-05T07:20:00.524Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/local-ai-voice-cloning-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/VJUmMv2FdPV85DLBdmmPu5NuqZblWg-2K8qUJoYRS78?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Flocal-ai-voice-cloning-final.mp4",
+     "video": {
+      "durationMs": 50967,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#Shorts",
+      "indices": [
+       1636,
+       1643
+      ],
+      "text": "#Shorts",
+      "url": "https://www.youtube.com/hashtag/Shorts"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       1644,
+       1647
+      ],
+      "text": "#AI",
+      "url": "https://www.youtube.com/hashtag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#VoiceCloning",
+      "indices": [
+       1648,
+       1661
+      ],
+      "text": "#VoiceCloning",
+      "url": "https://www.youtube.com/hashtag/VoiceCloning"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Deepfake",
+      "indices": [
+       1662,
+       1671
+      ],
+      "text": "#Deepfake",
+      "url": "https://www.youtube.com/hashtag/Deepfake"
+     },
+     {
+      "type": "hashtag",
+      "content": "#ScamAlert",
+      "indices": [
+       1672,
+       1682
+      ],
+      "text": "#ScamAlert",
+      "url": "https://www.youtube.com/hashtag/ScamAlert"
+     }
+    ],
+    "title": "AI Voice Cloning: Seconds of Audio Is Enough ⚠️ #Shorts",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+     "categoryId": "28",
+     "title": "Science & Technology"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1e1ae22643a98793f640",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "status": "draft",
+   "text": "AI voice cloning only needs seconds of audio ⚠️ Consent + safe word matter. #AI #voicecloning #deepfake #scamalert #techtok",
+   "channelId": "6aebf309e29c69a171689652",
+   "channelService": "tiktok",
+   "dueAt": "2026-11-29T10:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:11:38.203Z",
+   "updatedAt": "2026-11-05T07:20:03.825Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/local-ai-voice-cloning-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/VJUmMv2FdPV85DLBdmmPu5NuqZblWg-2K8qUJoYRS78?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Flocal-ai-voice-cloning-final.mp4",
+     "video": {
+      "durationMs": 50967,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       76,
+       79
+      ],
+      "text": "#AI",
+      "url": "https://www.tiktok.com/tag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#voicecloning",
+      "indices": [
+       80,
+       93
+      ],
+      "text": "#voicecloning",
+      "url": "https://www.tiktok.com/tag/voicecloning"
+     },
+     {
+      "type": "hashtag",
+      "content": "#deepfake",
+      "indices": [
+       94,
+       103
+      ],
+      "text": "#deepfake",
+      "url": "https://www.tiktok.com/tag/deepfake"
+     },
+     {
+      "type": "hashtag",
+      "content": "#scamalert",
+      "indices": [
+       104,
+       114
+      ],
+      "text": "#scamalert",
+      "url": "https://www.tiktok.com/tag/scamalert"
+     },
+     {
+      "type": "hashtag",
+      "content": "#techtok",
+      "indices": [
+       115,
+       123
+      ],
+      "text": "#techtok",
+      "url": "https://www.tiktok.com/tag/techtok"
+     }
+    ],
+    "title": "AI voice cloning only needs seconds of audio ⚠️ Consent + safe word matter. #AI #voicecloning #deepfake #scamalert #techtok",
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  }
+ ]
+}

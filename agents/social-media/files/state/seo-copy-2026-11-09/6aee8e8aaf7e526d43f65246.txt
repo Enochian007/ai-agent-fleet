@@ -1,0 +1,19 @@
+Is AI-generated code secure? Not automatically: in a Stanford study, people using an AI assistant wrote less secure code yet were more likely to believe it was secure.
+
+AI can suggest outdated libraries or invent package names that don't exist, so review every change, run tests and security scanners, and never paste secret keys into a prompt.
+
+AI coding assistants can write working code in seconds. But working doesn't always mean safe.
+
+In a Stanford study, people using an AI assistant wrote less secure code, yet were more likely to believe it was secure. 
+
+1) AI can suggest outdated libraries, weak password handling, or code that's open to injection attacks. The code might run perfectly in a demo and still be easy to attack.
+2) it can even invent package names that don't exist, which attackers can then register with malicious code.
+3) review every change, run tests and security scanners, and never paste secret keys into a prompt. Treat AI code like code from a fast, but inexperienced, new developer.
+
+Let AI write the first draft, but you own the code.
+
+Sources:
+• Perry et al. (Stanford), Do Users Write More Insecure Code with AI Assistants? (CCS 2023): https://arxiv.org/abs/2211.03622
+• Spracklen et al., We Have a Package for You! Package hallucinations by code LLMs (2024): https://arxiv.org/abs/2406.10279
+
+#Shorts #Coding #AI #CyberSecurity #Programming

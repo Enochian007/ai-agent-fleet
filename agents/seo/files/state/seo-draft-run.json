@@ -1,0 +1,30 @@
+{
+ "last_period": "2026-11-10",
+ "started": "2026-11-10T08:15:02+10:00",
+ "progress": [
+  "step0",
+  "step1",
+  "step2: no next card"
+ ],
+ "assumptions": [],
+ "budget_minutes_used": 8,
+ "recipes": [],
+ "active_card": null,
+ "checkpoint": "no next card",
+ "sources_read": [],
+ "authority_checked": [],
+ "hero_attempts": {},
+ "attempts": {},
+ "parked": [],
+ "proposed_keys": [
+  "verify|atlas-game-studio|c-003-crawl-basics",
+  "verify|astrology-pro|c-004-crawl-basics",
+  "verify|iching-oracle|c-005-crawl-basics"
+ ],
+ "drafted": [
+  "atlas-game-studio|c-003-atlas-crawl-basics",
+  "astrology-pro|c-004-astrology-crawl-basics",
+  "iching-oracle|c-005-iching-crawl-basics",
+  "all|c-006-article-routes-plan"
+ ]
+}

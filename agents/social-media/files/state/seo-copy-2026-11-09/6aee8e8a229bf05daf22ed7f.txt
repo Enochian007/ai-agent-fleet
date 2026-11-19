@@ -1,0 +1,19 @@
+Are AI summaries accurate? They compress text and can drop or even flip details like numbers, exceptions and small words such as 'not' or 'unless'.
+
+They may also blend in outside knowledge the document never said. Ask for the exact lines used and check those in the original.
+
+That AI summary of a long report might be missing the one detail that actually matters.
+
+Summaries compress text, and the model decides what to keep based on what usually seems important in similar documents. Anything it decides is minor can simply disappear. 
+
+1) numbers, exceptions and small words like not or unless can get dropped, or even flipped. One missing not can reverse the meaning of a whole sentence.
+2) it may blend in outside knowledge that isn't in the document at all. That can make a summary sound right while saying something the document never said.
+3) ask it to quote the exact lines it used, then check those parts in the original. That way, you're checking the evidence, not just the summary.
+
+Use summaries to decide what to read, not to replace reading.
+
+Sources:
+• BBC Research, Representation of BBC News content in AI assistants (Feb 2025): https://www.bbc.co.uk/aboutthebbc/documents/bbc-research-into-ai-assistants.pdf
+• EBU/BBC News Integrity in AI Assistants study (Oct 2025): https://www.ebu.ch/research/open/report/news-integrity-in-ai-assistants
+
+#Shorts #AI #ChatGPT #Productivity #Tech

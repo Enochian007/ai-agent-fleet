@@ -1,0 +1,14 @@
+{
+  "routine": "seo-rank-review",
+  "period": "2026-W45",
+  "start": "2026-11-06T16:47:39+10:00",
+  "end": "2026-11-06T16:49:00+10:00",
+  "status": "ok",
+  "outputs": [
+    "scoreboard/scoreboard-2026-W45.md (0 measured, baseline week)",
+    "tracking/rank-latest.md",
+    "progress/seo-rank-review (+1 receipt)"
+  ],
+  "blockers": [],
+  "notes": "window 2026-10-06 to 2026-11-03, 28 days; baseline week, no comparison; published.jsonl empty so no browser; GSC Generative AI unavailable from tracking/generative-ai-latest.md; first_run_done true"
+}

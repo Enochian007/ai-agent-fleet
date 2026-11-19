@@ -1,0 +1,21 @@
+{
+  "last_period": "2026-11-06",
+  "started": "2026-11-06T08:26:19+10:00",
+  "progress": [
+    "ledger-folded",
+    "no-eligible-tickets",
+    "queue-headers-written"
+  ],
+  "recipes": [],
+  "assumptions": [
+    "severity_order absent, used shipped default [critical, high, normal, low]",
+    "daily_targets absent, used shipped default reply 6, community 4",
+    "per_ticket_daily_cap absent, used shipped default 1",
+    "caps absent, used shipped default enrichment_reads 5, page_loads 10"
+  ],
+  "budget_minutes_used": 1,
+  "drafted_today": [],
+  "helpdesk_drafted": [],
+  "next_entry_number": 1,
+  "macro_use": []
+}

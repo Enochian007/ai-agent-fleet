@@ -1,0 +1,12 @@
+Chief of Staff, the seven scheduled jobs, expanded for Grok Bot recurring tasks.
+Timezone for every cron line: Australia/Sydney. One task per routine, named exactly after the routine id. Run prompt is the Shape B prompt from CAPABILITIES.md section 9.2a.
+
+cos-fleet-reconcile          15 7 * * 1-5     Working folder /workspace/chief-of-staff-employee. Read /workspace/chief-of-staff-employee/routines/cos-fleet-reconcile/SKILL.md and follow it.
+cos-fault-dossier            30 14 * * 1-5    Working folder /workspace/chief-of-staff-employee. Read /workspace/chief-of-staff-employee/routines/cos-fault-dossier/SKILL.md and follow it.
+cos-market-sweep             0 10 * * 3       Working folder /workspace/chief-of-staff-employee. Read /workspace/chief-of-staff-employee/routines/cos-market-sweep/SKILL.md and follow it.
+cos-metrics-review           30 10 * * 4      Working folder /workspace/chief-of-staff-employee. Read /workspace/chief-of-staff-employee/routines/cos-metrics-review/SKILL.md and follow it.
+cos-decision-brief           0 16 * * 5       Working folder /workspace/chief-of-staff-employee. Read /workspace/chief-of-staff-employee/routines/cos-decision-brief/SKILL.md and follow it.
+cos-charter-and-fleet-audit  0 12 1-7 * *     Working folder /workspace/chief-of-staff-employee. Read /workspace/chief-of-staff-employee/routines/cos-charter-and-fleet-audit/SKILL.md and follow it.
+cos-decision-review          0 13 25-31 * *   Working folder /workspace/chief-of-staff-employee. Read /workspace/chief-of-staff-employee/routines/cos-decision-review/SKILL.md and follow it.
+
+The two monthly lines fire on every date in the range; the routine's own days value and its monthly period key reduce that to one run a month. Leave the day of week field open.

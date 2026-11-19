@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "routine": "seo-intake-and-map",
+  "period": "2026-11",
+  "observed_at": "2026-11-03T13:45:00+10:00",
+  "work_id": "operator-rerun-2026-11-03-three-properties",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "On Dan's word, three properties established in strategy/properties.md with sourced facts, eight pillars seeded in strategy/topic-map.md, answer-map facts filled from the sites, and four cards filed for sitemaps and an article route. Nothing published.",
+  "artifacts": ["strategy/properties.md", "strategy/topic-map.md", "strategy/answer-map.md", "strategy/CHANGELOG.md"],
+  "blockers": [],
+  "next_action": "seo-standup folds the four new cards tomorrow; seo-draft-run prepares sitemap and robots briefs; Dan decides where articles live",
+  "next_check": "seo-standup 2026-11-04"
+}

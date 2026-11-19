@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "routine": "sales-followup-sweep",
+  "period": "2026-11-02",
+  "observed_at": "2026-11-02T13:51:50+10:00",
+  "work_id": "followup-2026-11-02",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unknown",
+  "summary": "Nothing to do: no first touch has been sent (3 queued, 0 sent), so there are no replies to read and no follow ups due. Staleness sweep held until the standup reconciles the 2026-10-23 queue file.",
+  "artifacts": [],
+  "blockers": [],
+  "next_action": "Dan sends or skips the three queued first touches in queue/2026-10-23-first-touch.md; sales-desk-standup reconciles the ticks",
+  "next_check": "next weekday run",
+  "verified_artifacts": []
+}

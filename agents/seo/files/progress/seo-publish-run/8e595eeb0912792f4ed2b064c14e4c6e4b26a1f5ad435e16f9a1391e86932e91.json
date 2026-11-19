@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "routine": "seo-publish-run",
+  "period": "2026-11-13",
+  "observed_at": "2026-11-13T09:18:00+10:00",
+  "work_id": "publish-queue",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unknown",
+  "summary": "No ready article draft exists (standup 2026-11-13: 0 ready); RELEASES.md holds every channel, so nothing to publish.",
+  "artifacts": [],
+  "blockers": [],
+  "next_action": "seo-draft-run writes a ready draft; next publish run takes it",
+  "next_check": "2026-11-16",
+  "verified_artifacts": []
+}

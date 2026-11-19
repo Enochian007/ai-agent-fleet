@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "routine": "cos-decision-brief",
+  "period": "2026-W43",
+  "observed_at": "2026-10-23T05:07:20.244Z",
+  "work_id": "weekly-decision-brief",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "First weekly decision brief: three moves argued both ways from fleet records, filed as proposed on the ledger and queued for the register.",
+  "artifacts": [
+    "decisions/decision-2026-W43.md"
+  ],
+  "blockers": [
+    {
+      "key": "no-metrics-page-w43",
+      "step": "read metrics page",
+      "kind": "input",
+      "owner": "cos-metrics-review",
+      "evidence": "metrics/ holds no metrics-2026-W43.md",
+      "verified_at": "2026-10-23",
+      "next_action": "cos-metrics-review writes its first page on its next Thursday",
+      "next_check": "2026-10-29"
+    },
+    {
+      "key": "no-market-page-w43",
+      "step": "read market page",
+      "kind": "input",
+      "owner": "cos-market-sweep",
+      "evidence": "market/ holds no market-2026-W43.md",
+      "verified_at": "2026-10-23",
+      "next_action": "cos-market-sweep writes its first page on its next Wednesday",
+      "next_check": "2026-10-28"
+    }
+  ],
+  "next_action": "cos-fleet-reconcile renders the three moves as register rows on its next run",
+  "next_check": "2026-W44",
+  "verified_artifacts": [
+    {
+      "path": "decisions/decision-2026-W43.md",
+      "sha256": "64593e1c74d2545b7ada0696552023f53f140ea8752f194836aee917120b1d60"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "cos-fault-dossier",
+  "period": "2026-10-30",
+  "observed_at": "2026-10-30T14:55:00+11:00",
+  "work_id": "web-dev-employee--web-site-sweep--silent-stop",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Dossier traces the Web Dev Employee silent stop to unregistered scheduled jobs, with the exact file the member registers from",
+  "artifacts": [
+    "dossiers/dossier-web-dev-employee--web-site-sweep--silent-stop.md"
+  ],
+  "blockers": [],
+  "next_action": "Member registers the eight web-dev-employee jobs from its schedule-commands.txt",
+  "next_check": "2026-11-02",
+  "verified_artifacts": [
+    {
+      "path": "dossiers/dossier-web-dev-employee--web-site-sweep--silent-stop.md",
+      "sha256": "47321ed9fd200274074de845e73b7d215b07d1b5770721383f0ea4e201a23c0e"
+    }
+  ]
+}

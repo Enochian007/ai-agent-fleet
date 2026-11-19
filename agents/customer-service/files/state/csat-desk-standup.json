@@ -1,0 +1,73 @@
+{
+ "last_period": "2026-11-06",
+ "started": "2026-11-06T07:57:39+10:00",
+ "progress": [
+  "preflight",
+  "ledgers-folded",
+  "marks-reconciled",
+  "clocks",
+  "inbox-folded",
+  "board-written",
+  "blockers-retired",
+  "brief",
+  "digest",
+  "archive-skipped"
+ ],
+ "budget_minutes_used": 5,
+ "inbox_cursor": 8,
+ "runlog_lines_read": 22,
+ "queue_ticks_reconciled": [],
+ "next_card_id": 9,
+ "blocker_ages": {
+  "csat-inbox-sweep|support-mailbox: no mailbox named or connected on this computer": {
+   "first_seen": "2026-10-23",
+   "last_seen": "2026-11-06",
+   "routine": "csat-inbox-sweep"
+  },
+  "csat-desk-intake|no support mailbox is named or connected, so private customer messages are not captured": {
+   "first_seen": "2026-10-23",
+   "last_seen": "2026-11-02",
+   "routine": "csat-desk-intake"
+  },
+  "csat-desk-intake|severity rules in strategy/themes.md are not yet confirmed by Dan": {
+   "first_seen": "2026-11-02",
+   "last_seen": "2026-11-02",
+   "routine": "csat-desk-intake"
+  },
+  "csat-inbox-sweep|codepen-comments: url unresolved, the profile and public feed refused a plain fetch (403)": {
+   "first_seen": "2026-10-23",
+   "last_seen": "2026-11-06",
+   "routine": "csat-inbox-sweep"
+  },
+  "csat-deflection-desk|csat-inbox-sweep recorded 3 of 9 scheduled fires in the window (runlog.jsonl line 15), no new macros written (Step 2)": {
+   "first_seen": "2026-11-04",
+   "last_seen": "2026-11-04",
+   "routine": "csat-deflection-desk"
+  },
+  "csat-churn-watch|csat-inbox-sweep recorded 4 of 10 scheduled fires in the window (runlog.jsonl line 20), no new flags raised (Step 2)": {
+   "first_seen": "2026-11-06",
+   "last_seen": "2026-11-06",
+   "routine": "csat-churn-watch"
+  }
+ },
+ "assumptions_seen": [
+  "a tick observed today is today's work even when its queue file is older; the archive window bounds how far back boxes are read",
+  "blocker ages count from the earliest run record that carried them, since this is the first standup run",
+  "no response target recorded, so unanswered_beyond_target is n/a",
+  "policy-limits working hours name Australia/Sydney while the clock reads Australia/Brisbane; capacity four taken unchanged",
+  "the codepen-comments blocker from csat-inbox-sweep was reworded on 2026-11-05 (now names the public feed too); treated as the same blocker and its first_seen of 2026-10-23 kept"
+ ],
+ "improvements_cursor": 0,
+ "clocks": {},
+ "archive_last_run": null,
+ "last_run_end": "2026-11-06T07:59:37+10:00",
+ "capacity_default_recorded": true,
+ "kit_news_seen_on": "2026-11-02",
+ "assumptions": [
+  "a tick observed today is today's work even when its queue file is older; the archive window bounds how far back boxes are read",
+  "blocker ages count from the earliest run record that carried them, since this is the first standup run",
+  "no response target recorded, so unanswered_beyond_target is n/a",
+  "policy-limits working hours name Australia/Sydney while the clock reads Australia/Brisbane; capacity four taken unchanged",
+  "the codepen-comments blocker from csat-inbox-sweep was reworded on 2026-11-05 (now names the public feed too); treated as the same blocker and its first_seen of 2026-10-23 kept"
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "last_period": "2026-W45",
+ "started": "2026-11-04T10:17:48+10:00",
+ "progress": [
+  "watchlist-read",
+  "surface:devto-iching",
+  "surface:devto-codepen"
+ ],
+ "recipes": [],
+ "assumptions": [
+  "devto-iching: the tag page HTML loads its post list client side and a plain read returned no items, so the baseline was read from the public DEV listing endpoint for the same tag, https://dev.to/api/articles?tag=iching&per_page=30; read only, no account",
+  "browser phase run as plain HTTP reads of public pages from the shell rather than the desktop browser; both surfaces are public and need no session, and last week's browser-lane fire failed without a record",
+  "no flow files learned: both surfaces were read by plain HTTP, so there were no browser steps to record"
+ ],
+ "budget_minutes_used": 5,
+ "surface_cursor": 0,
+ "weeks_swept": 1,
+ "caps": {
+  "surfaces": 6,
+  "page_loads": 12,
+  "observations": 20
+ },
+ "surface_state": {
+  "devto-iching": {
+   "last_read": "2026-11-04",
+   "last_result": "baseline",
+   "consecutive_empty": 0,
+   "consecutive_failed": 0,
+   "disabled": false
+  },
+  "devto-codepen": {
+   "last_read": "2026-11-04",
+   "last_result": "baseline",
+   "consecutive_empty": 0,
+   "consecutive_failed": 0,
+   "disabled": false
+  }
+ },
+ "baselines": {
+  "devto-iching": {
+   "read_on": "2026-11-04",
+   "source": "https://dev.to/api/articles?tag=iching&per_page=30",
+   "items": [
+    "2026-10-31 | 六爻占卜前，先把问题问清楚：一事一问的三个要点",
+    "2026-10-29 | 六爻变卦怎么看：从本卦到变卦的三步读法",
+    "2026-10-29 | Why the same effort pays 10x at a different position",
+    "2026-09-28 | Complete Guide to Chinese Zodiac",
+    "2026-09-28 | Beginner's Introduction to Chinese Zodiac",
+    "2026-09-28 | Practical Tips for Chinese Zodiac",
+    "2026-09-28 | Understanding Chinese Zodiac",
+    "2026-09-27 | Practical Tips for Chinese Zodiac",
+    "2026-09-27 | Understanding Chinese Zodiac",
+    "2026-09-27 | Beginner's Introduction to Chinese Zodiac",
+    "2026-09-27 | Complete Guide to Chinese Zodiac",
+    "2026-09-26 | Practical Tips for Chinese Zodiac",
+    "2026-09-26 | Understanding Chinese Zodiac",
+    "2026-09-26 | Beginner's Introduction to Chinese Zodiac",
+    "2026-09-26 | Complete Guide to Chinese Zodiac",
+    "2026-09-25 | Understanding Chinese Zodiac",
+    "2026-09-25 | Beginner's Introduction to Chinese Zodiac",
+    "2026-09-25 | Complete Guide to Chinese Zodiac",
+    "2026-09-25 | Practical Tips for Chinese Zodiac",
+    "2026-09-24 | Understanding Chinese Zodiac",
+    "2026-09-24 | Practical Tips for Chinese Zodiac",
+    "2026-09-24 | Beginner's Introduction to Chinese Zodiac",
+    "2026-09-24 | Complete Guide to Chinese Zodiac",
+    "2026-09-23 | Complete Guide to Chinese Zodiac",
+    "2026-09-23 | Beginner's Introduction to Chinese Zodiac",
+    "2026-09-23 | Practical Tips for Chinese Zodiac",
+    "2026-09-23 | Understanding Chinese Zodiac",
+    "2026-09-22 | Understanding Chinese Zodiac",
+    "2026-09-22 | Complete Guide to Chinese Zodiac",
+    "2026-09-22 | Beginner's Introduction to Chinese Zodiac"
+   ]
+  },
+  "devto-codepen": {
+   "read_on": "2026-11-04",
+   "source": "https://dev.to/t/codepen/latest",
+   "items": [
+    "2026-11-03 | Hand Tracking",
+    "2026-11-03 | Stranger Things Intro",
+    "2026-11-03 | My Second game at 58: hungry dog!",
+    "2026-11-02 | Untitled",
+    "2026-11-01 | BNG ENTERPRISE website.",
+    "2026-10-30 | Untitled",
+    "2026-10-28 | Programlamaya-Giris-Vize",
+    "2026-10-28 | 💖 Minimalist Editorial Fashion 💎 E-Commerce Layout 💎 — ATELIER",
+    "2026-10-28 | Testimonials Slick Slider — Light/Dark Mode, Multi-Font & Accent Elegant Theming",
+    "2026-10-27 | WORM GPT.com",
+    "2026-10-27 | ✨ Email Marketing Hero Section | Animated Gradient | Slider",
+    "2026-10-26 | I Built a macOS Window in Bootstrap 6 — Native Drawer",
+    "2026-10-26 | 💎Testimonials Slick Slider — Dark Mode, Multi-Font & Accent Elegant Theming💎",
+    "2026-10-25 | Retro bowl",
+    "2026-10-25 | Untitled"
+   ]
+  }
+ },
+ "archive_last_run": "2026-W45"
+}

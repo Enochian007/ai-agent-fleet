@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "routine": "soc-calendar-standup",
+  "period": "2026-11-13",
+  "observed_at": "2026-11-13T07:25:00+10:00",
+  "work_id": "morning-brief-2026-11-13",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Calendar reconciled (S-012 to S-014 missed, S-015 planned) and brief names the Buffer publishing slots and how to stop them; flags confrontational channel reply and TikTok sign-in blocker.",
+  "artifacts": [
+    "brief-latest.md",
+    "calendar/calendar.json",
+    "calendar/CALENDAR.md",
+    "soc-latest.md",
+    "briefs/brief-2026-11-13.md"
+  ],
+  "blockers": [],
+  "next_action": "Dan reads brief and checks the flagged reply; next standup reconciles again",
+  "next_check": "2026-11-16",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "05f7a27ce85bcc2f7688ed5ef23a43580c6b72f555b36bace4ffe0be854715de"
+    },
+    {
+      "path": "calendar/calendar.json",
+      "sha256": "f249600e5102b533daf7b657d0be035d76e877b64202f4729d7a72086e4d71cb"
+    },
+    {
+      "path": "calendar/CALENDAR.md",
+      "sha256": "7582bd00132ea2e1a9709b3cf5ea1fdd2cfa2fac7c170da9bbf15ead7cc88cf4"
+    },
+    {
+      "path": "soc-latest.md",
+      "sha256": "09a7d776598aec6f8c6cd1dc9cde1d3358b3535c427934586e0e6fa1a873edbd"
+    },
+    {
+      "path": "briefs/brief-2026-11-13.md",
+      "sha256": "05f7a27ce85bcc2f7688ed5ef23a43580c6b72f555b36bace4ffe0be854715de"
+    }
+  ]
+}

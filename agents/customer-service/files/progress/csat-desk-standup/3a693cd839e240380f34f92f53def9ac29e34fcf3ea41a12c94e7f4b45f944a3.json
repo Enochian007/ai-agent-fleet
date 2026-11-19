@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "routine": "csat-desk-standup",
+  "period": "2026-11-04",
+  "observed_at": "2026-11-04T08:05:00+10:00",
+  "work_id": "daily-desk-standup",
+  "expected": true,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "No ticks, no new inbox cards and an empty ticket ledger; brief and digest refreshed with current blockers.",
+  "artifacts": [
+    "brief-latest.md",
+    "csat-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "Dan works the member cards on desk/DESK-BOARD.md; standup reconciles ticks next weekday",
+  "next_check": "2026-11-05",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "ade7368522e9d42f631ed92512662c32ae5db71f26e47c508a9288d22896f28f"
+    },
+    {
+      "path": "csat-latest.md",
+      "sha256": "c2b6bfc56a75927429c4381764587f2787a9792efb24c6ab878ecdd2b4e4c94d"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "soc-draft-queue",
+  "period": "2026-11-03",
+  "observed_at": "2026-11-02T23:18:29.206Z",
+  "work_id": "dev-slot-S-008",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Draft for slot S-008 (DEV, goes out 2026-11-04 17:30) written and passed copy-check, ready for Dan to read or hold",
+  "artifacts": [
+    "queue/2026-11-03-dev.md"
+  ],
+  "blockers": [],
+  "next_action": "Dan reads or holds the draft; publishing stays off until a destination is on the publish allow list",
+  "next_check": "2026-11-04 draft queue run for S-009",
+  "verified_artifacts": [
+    {
+      "path": "queue/2026-11-03-dev.md",
+      "sha256": "59cad6153d343b9cf398e9b9b74e3e3d1ecfa11809c52f4aedf5e07faa53151f"
+    }
+  ]
+}

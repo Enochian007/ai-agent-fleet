@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I Ching Oracle</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%23d4a843'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<div class="loading-overlay" id="loadingOverlay" role="status" aria-live="polite">
+    <div class="loading-ring"></div>
+    <div class="loading-text" id="loadingText">Casting</div>
+    <div class="loading-status" id="loadingStatus">Working on the server</div>
+</div>
+
+<div class="app-container">
+    <header class="classical-header">
+        <div class="header-top">
+            <div class="header-brand">
+                <div class="header-icon" aria-hidden="true"><i class="fas fa-yin-yang"></i></div>
+                <div>
+                    <h1 class="header-title">I Ching Oracle</h1>
+                    <div class="header-subtitle">
+                        Legge, 1882 · <span class="ref">Coins and yarrow, cast on the server</span>
+                    </div>
+                </div>
+            </div>
+            <div class="header-badge">
+                <span class="badge"><i class="fas fa-scroll"></i> James Legge</span>
+                <span class="badge"><i class="fas fa-book"></i> 64 hexagrams</span>
+                <span class="badge"><i class="fas fa-dice"></i> secrets</span>
+            </div>
+        </div>
+    </header>
+
+    <nav class="nav-tabs" aria-label="Sections">
+        <button class="nav-tab active" data-page="oracle" type="button">
+            <i class="fas fa-mountain"></i> Oracle
+            <span class="badge-count">Cast</span>
+        </button>
+        <button class="nav-tab" data-page="reference" type="button">
+            <i class="fas fa-book-open"></i> Library
+            <span class="badge-count">64</span>
+        </button>
+        <button class="nav-tab" data-page="journal" type="button">
+            <i class="fas fa-bookmark"></i> Journal
+            <span class="badge-count" id="journalBadge">SQLite</span>
+        </button>
+        <button class="nav-tab" data-page="about" type="button">
+            <i class="fas fa-history"></i> Sources
+            <span class="badge-count">Legge</span>
+        </button>
+    </nav>
+
+    <div class="page-content active" id="page-oracle">
+        <div class="oracle-layout">
+            <aside class="sidebar">
+                <div class="sidebar-section">
+                    <div class="sidebar-title"><i class="fas fa-dice"></i> Casting method</div>
+                    <div class="method-grid" role="radiogroup" aria-label="Casting method">
+                        <button class="method-btn active" type="button" data-method="coins" role="radio" aria-checked="true">
+                            <div class="method-icon"><i class="fas fa-coins"></i></div>
+                            <div class="method-info">
+                                <h4>Three coins</h4>
+                                <p>6, 7, 8, 9 at 1/8, 3/8, 3/8, 1/8</p>
+                            </div>
+                        </button>
+                        <button class="method-btn" type="button" data-method="yarrow" role="radio" aria-checked="false">
+                            <div class="method-icon"><i class="fas fa-leaf"></i></div>
+                            <div class="method-info">
+                                <h4>Yarrow stalks</h4>
+                                <p>49 stalks, three changes a line</p>
+                            </div>
+                        </button>
+                        <button class="method-btn" type="button" data-method="manual" role="radio" aria-checked="false">
+                            <div class="method-icon"><i class="fas fa-pen"></i></div>
+                            <div class="method-info">
+                                <h4>Manual entry</h4>
+                                <p>Type the lines you tossed</p>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+                <div class="sidebar-section">
+                    <div class="sidebar-title"><i class="fas fa-bolt"></i> Actions</div>
+                    <div class="action-grid">
+                        <button class="action-btn" type="button" id="copyBtn"><i class="fas fa-copy"></i> Copy</button>
+                        <button class="action-btn" type="button" id="clearBtn"><i class="fas fa-eraser"></i> Clear</button>
+                        <button class="action-btn" type="button" id="exportBtn"><i class="fas fa-file-export"></i> Export</button>
+                        <button class="action-btn" type="button" id="journalBtn"><i class="fas fa-bookmark"></i> Journal</button>
+                    </div>
+                </div>
+                <div class="sidebar-section">
+                    <div class="sidebar-title"><i class="fas fa-scale-balanced"></i> What this is</div>
+                    <p style="font-family: var(--font-sans); font-size: 0.75em; color: var(--text-muted); line-height: 1.6;">
+                        A casting arranges Legge’s text. It is not a measurement of the future, and this page does not invent a confidence score.
+                    </p>
+                </div>
+            </aside>
+
+            <main class="main-content">
+                <form id="castForm" class="question-area">
+                    <label class="sr" for="questionInput">Question</label>
+                    <textarea id="questionInput" maxlength="2000" required placeholder="Ask one question. The result is a reading of Legge’s text, not a prediction."></textarea>
+                    <div class="manual-panel" id="manualPanel">
+                        <p>Enter the six lines you obtained, from the bottom. 6 old yin, 7 young yang, 8 young yin, 9 old yang.</p>
+                        <div id="manualRows"></div>
+                    </div>
+                    <button class="cast-btn" id="castBtn" type="submit">
+                        <i class="fas fa-mountain"></i> Cast the I Ching
+                    </button>
+                </form>
+                <div id="oracleNotice"></div>
+                <div class="results" id="results"></div>
+            </main>
+        </div>
+    </div>
+
+    <div class="page-content" id="page-reference">
+        <div class="ref-header">
+            <h2><i class="fas fa-book-open" style="color: var(--gold);"></i> The sixty-four</h2>
+            <p>Judgment, image, and six line statements in James Legge’s translation. Nothing here is paraphrased.</p>
+        </div>
+        <div class="ref-search">
+            <label class="sr" for="refSearch">Search hexagrams</label>
+            <input type="text" id="refSearch" placeholder="Search by number, character, pinyin, or Legge’s name">
+            <div class="ref-filter" id="trigramFilters"></div>
+            <div class="ref-stats">Showing <span id="refVisible">0</span> of <span id="refTotal">64</span></div>
+        </div>
+        <div id="libraryNotice"></div>
+        <div class="ref-grid" id="refGrid"></div>
+    </div>
+
+    <div class="page-content" id="page-journal">
+        <div class="journal-wrap">
+            <h2><i class="fas fa-bookmark"></i> Journal</h2>
+            <p id="journalBlurb">Every cast is stored in SQLite on this machine: question, lines, hexagrams, any AI reading, and the time.</p>
+            <div class="toolbar">
+                <button class="action-btn" type="button" id="refreshJournal"><i class="fas fa-rotate"></i> Refresh</button>
+                <button class="action-btn" type="button" id="exportJournal"><i class="fas fa-file-export"></i> Export JSON</button>
+                <button class="action-btn" type="button" id="importJournal" hidden><i class="fas fa-file-import"></i> Import JSON</button>
+                <input class="sr" id="importFile" type="file" accept="application/json,.json">
+            </div>
+            <div id="journalNotice"></div>
+            <div class="journal-list" id="journalList"></div>
+        </div>
+    </div>
+
+    <div class="page-content" id="page-about">
+        <div class="about-wrap">
+            <h2><i class="fas fa-scroll"></i> Sources and method</h2>
+            <p>This is a reader for the Book of Changes. A cast selects passages. It does not establish what will happen, and the program does not claim divinatory accuracy.</p>
+
+            <h3>The text</h3>
+            <p>Judgments, images (the Great Symbolism), and the six line statements are James Legge’s translation, <em>The Yî King</em>, in <em>The Sacred Books of the East</em>, volume XVI, edited by F. Max Müller (Oxford: Clarendon Press, 1882; second edition 1899). The translation is in the public domain. The electronic text was taken from the transcription that prints Legge’s own sentences under each hexagram, and the images were compared with the Internet Sacred Text Archive edition of the same book. One digitization error is corrected: hexagram 52’s image said “(baties of the)”, which is restored to “(duties of the)” from Legge’s own footnote on that page. Details are in <code>app/data/legge.json</code>.</p>
+
+            <h3>Casting</h3>
+            <p>Lines are built from the bottom. The server draws them with Python’s <code>secrets</code> generator and stores every draw.</p>
+            <ul>
+                <li>Three coins: heads counts 3, tails counts 2. Three heads is 9, three tails is 6. The probabilities of 6, 7, 8, 9 are 1/8, 3/8, 3/8, 1/8.</li>
+                <li>Yarrow: one of fifty stalks is set aside. Each line is three divisions of the remaining stalks, one stalk suspended from the right pile, both piles counted by fours (an exact multiple leaves a remainder of 4). The line is the final stalk count divided by 4. The split is chosen so each remainder class is equally likely, which is the procedure that yields 6, 7, 8, 9 at 1/16, 5/16, 7/16, 3/16.</li>
+                <li>Manual: you toss real coins and enter 6, 7, 8, or 9 for each line.</li>
+            </ul>
+            <p>A 6 or a 9 is a moving line. The relating hexagram is the figure after those lines have changed. If none move, the relating hexagram is the same figure. The nuclear hexagram is built from lines 2-3-4 and 3-4-5.</p>
+
+            <h3>AI guidance</h3>
+            <p>If <code>LLM_API_KEY</code> is set, the server sends your question and the passages for this cast to an OpenAI-compatible chat API. The key is not in this page. The server writes the quoted passages from Legge’s text, including each moving line in full. The model writes only the Guidance, which applies those passages to your question. When no line moves, the reading says “No moving lines; the hexagram stands as is” and does not repeat the judgment as a second hexagram. When the quotations match, the page shows “quotes verified”. With no key, you still get Legge’s text and the words “AI reading unavailable”. The page never fills in a made-up reading.</p>
+
+            <h3>What was removed</h3>
+            <p>The previous single-page app invented commentaries, a confidence percentage, and most of the hexagram text. Those are gone. The list is in the README.</p>
+        </div>
+    </div>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

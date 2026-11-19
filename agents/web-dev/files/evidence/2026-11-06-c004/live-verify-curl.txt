@@ -1,0 +1,36 @@
+2026-11-06T08:04:05+10:00
+== /robots.txt
+HTTP/2 200 
+content-type: text/plain; charset=utf-8
+x-vercel-id: syd1::gp6gw-1793916246470-b2dab5caaeb1
+byte-identical to source robots.txt
+== /sitemap.xml
+HTTP/2 200 
+content-type: application/xml
+x-vercel-id: syd1::5kzt8-1793916248682-6a147d8896e9
+byte-identical to source sitemap.xml
+== /
+HTTP/2 200 
+content-type: text/html; charset=utf-8
+x-vercel-id: syd1::zghhz-1793916250651-275850191519
+byte-identical to source index.html
+== head tags
+8
+js/app.js 200
+css/style.css 200
+{
+ "path": "/",
+ "ms": 7186,
+ "title": "AstrologyPro",
+ "ld": 1,
+ "svgs": [
+  "CANVAS"
+ ],
+ "bodyText": "Skip to birth data ✦ AstrologyPro Chart Reading Sky Saved ☾ Natal chart Apparent geocentric longitudes in the tropical zodiac, calculated on this device. Enter the birth clock time, an IANA time zone, and geographic coordinates. Birth data Name Date Local time IANA time zone Latitude North positiv",
+ "errors": [
+  "error: Failed to load resource: the server responded with a status of 404 ()"
+ ],
+ "failed": [
+  "404 https://astrology-pro-ten.vercel.app/favicon.ico"
+ ]
+}

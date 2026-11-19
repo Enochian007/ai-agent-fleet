@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "routine": "web-fix-runner",
+  "period": "2026-11-03",
+  "observed_at": "2026-11-03T08:29:32+10:00",
+  "work_id": "fix-runner-next-card",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unknown",
+  "summary": "No card on board/board.json carries next: true; all 22 open cards are research cards for web-inventory-refresh or waiting on Dan, so there was no code change to draft.",
+  "artifacts": [],
+  "blockers": [],
+  "next_action": "web-standup marks a fix or deps card next; web-fix-runner drafts it on a branch",
+  "next_check": "2026-11-04",
+  "verified_artifacts": []
+}

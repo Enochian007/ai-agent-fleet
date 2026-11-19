@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "routine": "seo-publish-run",
+  "period": "2026-11-05",
+  "observed_at": "2026-11-05T09:20:00+10:00",
+  "work_id": "publish-queue",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unknown",
+  "summary": "content/drafts.jsonl still holds no ready line (drafts/ has C-003 and C-004 technical briefs, not ledgered articles), so there is nothing to publish; RELEASES.md also holds every channel.",
+  "artifacts": [],
+  "blockers": [],
+  "next_action": "seo-draft-run writes a ready article draft; next publish run takes it",
+  "next_check": "2026-11-06",
+  "verified_artifacts": []
+}

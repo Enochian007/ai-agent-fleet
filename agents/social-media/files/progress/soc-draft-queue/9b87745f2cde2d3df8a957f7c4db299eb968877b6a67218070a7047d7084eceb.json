@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "soc-draft-queue",
+  "period": "2026-11-04",
+  "observed_at": "2026-11-04T09:24:00+10:00",
+  "work_id": "draft-S-009",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Tomorrow's DEV slot S-009 on the I Ching pillar has a copy-checked short-note draft ready for Dan to read or hold; thin because no unspent material exists.",
+  "artifacts": [
+    "queue/2026-11-04-dev.md"
+  ],
+  "blockers": [],
+  "next_action": "soc-material-sweep to capture new material so later slots are not short notes; soc-publish-run leaves it held until a destination is on the publish allow list",
+  "next_check": "2026-11-05",
+  "verified_artifacts": [
+    {
+      "path": "queue/2026-11-04-dev.md",
+      "sha256": "884d364bf655b9e5022d820168460ac0370513a173fb4f2070a2fcf1b906523b"
+    }
+  ]
+}

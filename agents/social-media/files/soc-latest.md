@@ -1,0 +1,37 @@
+# soc-latest 2026-11-16 (calendar standup)
+- Reconciliation: no new hold ticks, 0 held lines appended, no new answered ticks, 0 answered lines appended, 0 kit-slot receipts applied, 0 slots reopened, slots marked missed: S-015. Inbox lines folded 0 (cursor stays 20). held_on and answered_on stamped as the observation date when a tick is first seen.
+- Runlog folded from line 43 to 56 (state still had runlog_lines_read 42, but the 13 Nov standup already reported through its own record; new-for-this-brief items are lines 50-56). After this run the cursor is 57 once the record is appended.
+- New run records: soc-calendar-standup 13 Nov skipped-out-of-window; soc-publish-run 13 Nov ok (S-015 skipped, DEV not on allow list); soc-material-sweep 13 Nov ok (0 new); soc-draft-queue 13 Nov ok (0 drafts, weekend rule); soc-performance-review 13 Nov partial (scorecard-2026-W46.md, drafting-standards.md rewritten, plan/CHANGELOG.md +1); soc-engagement-sweep 16 Nov partial then a quiet resume, Buffer 11 sent 12-14 Nov on time, 2 error 15 Nov, browser out of memory so inbound not read.
+- Buffer read-only this run (get_account, list_channels, list_posts). Plan scheduledPosts 5000, channels 4. Free-plan cap of 10 does not apply. Scheduled: you first 76, TikTok 76, all customScheduled, 16 Nov 2026 to 30 Jan 2027. Drafts 67. Errors 2. Interest Inc is in the org and was not read for this job. YouTube channel 6aebeb63e29c69a171683188 is still absent.
+- 15 Nov errors: YouTube 6aece144fb4f34c06a7eb850 (19:00) and TikTok 6aec1f5180f7fd0537f3a491 (20:00), media URL not publicly accessible. posts/posts.jsonl already has both as live-missing from the engagement sweep. These are Buffer posts, not kit slots, so no kit slot was reopened.
+- 13 and 14 Nov sent on time, listed in calendar/calendar.json buffer_live. No 15 Nov sent posts. No past-due scheduled posts.
+- Media: HEAD at 06:51 Australia/Brisbane on is-ai-conscious.mp4, ai-vs-photoshop-bg-removal.mp4, ai-code-security-final-v3.mp4, and the long-form evolved-chip URL all returned HTTP 402 x-vercel-error DEPLOYMENT_DISABLED.
+- Mistimed scheduled: 7 TikTok videos at 17:00 on 21-27 Dec 2026 (ids in CALENDAR.md 16 Nov section). All YouTube scheduled posts are at 19:00. Not edited.
+- Today's TikTok 6aee8e48a7751de7c9bf4cf5 has thumbnailOffset unset; Dan prefers 0.
+- Dated drafts not promoted: 65 TikTok carousels from the 14 Nov cadence cut; long-form 6af80fc9d8bd2962e4142b72 (do not promote); ai-water-use 6aef837e562f2e6de97a5fb0 (left as draft, host 402).
+- Kit calendar: 20 slots kept, 0 folded from inbox, 0 deduplicated, 0 blocked on an unknown platform. S-015 marked missed. S-016 remains planned for today. JSON and markdown S-013 draft_path already disagreed before this run (JSON null, older markdown pointed at queue/2026-11-10-dev.md); markdown now follows JSON.
+- calendar/CALENDAR.md copy-check: FAIL, 28 violations, all in preserved Notes from line 90 to 437 (dashes and finance title metrics). The rewritten slot block and the 16 Nov Buffer section have 0 violations. Original left unedited in the Notes block, per the preserve-verbatim rule.
+- brief-latest.md copy-check: PASS.
+- Malformed ledger lines: 0 (posts/posts.jsonl 49, inbound not re-parsed for new ticks, inbox 20, runlog 56 before this record).
+- No blockers neutralised in Step 6.
+- Plan changelog since last standup: 2026-11-13 | soc-performance-review | standards/drafting-standards.md | rewritten for 2026-W46.
+- Assumptions: soc-calendar-standup: slot ids S-001 to S-020 in inbox order; a tick is dated by the day it is observed; S-012 to S-014 missed because DEV is not on the allow list; 2026-11-16 tonight's Buffer posts will fail unless the media host is fixed or the asset is swapped before 19:00. Other routine assumptions left as already stored in their state files (not restated here in full).
+- Blocker ledger:
+  - soc-engagement-sweep|dev: notifications and mentions not read, no signed in DEV session: first_seen 2026-11-03, last_seen 2026-11-13
+  - soc-engagement-sweep|youtube and tiktok notification or DM session absent: first_seen 2026-11-06, last_seen 2026-11-06
+  - soc-engagement-sweep|tiktok: comment text not read, public comments panel asked to log in: first_seen 2026-11-09, last_seen 2026-11-09
+  - soc-engagement-sweep|tiktok: slider captcha blocked comment reads: first_seen 2026-11-10, last_seen 2026-11-10
+  - soc-engagement-sweep|tiktok: box browser signed out; captcha on public grid: first_seen 2026-11-13, last_seen 2026-11-16 (16 Nov sweep: sign-in state unknown, treated as still open)
+  - soc-engagement-sweep|media host vercel 402 DEPLOYMENT_DISABLED: 15 Nov YT+TT posts errored, scheduled queue at risk: first_seen 2026-11-16, last_seen 2026-11-16, confirmed by this standup's HEAD checks
+  - soc-engagement-sweep|browser: box out of memory, Studio/TikTok tabs crashed, inbound not read: first_seen 2026-11-16, last_seen 2026-11-16
+- Cursors at end of run: inbox_cursor 20, runlog_lines_read 57 (after append), next_slot_id S-021, archive_last_run 2026-11-03 (archive sweep skipped this run).
+- metrics.jsonl line count read only, not figures. material/material-latest.md unchanged since 2026-11-10.
+- For other employees: plan/channels.md dated 2026-11-07, plan/pillars.md 2026-10-23 (unchanged this run), plan/audience.md 2026-10-23, plan/sources.md 2026-10-23, plan/CHANGELOG.md 2026-11-13. Platform ids in plan/channels.md: youtube 6aebeb63e29c69a171683188 (absent from Buffer), tiktok 6aebf309e29c69a171689652, youtube you first 6aecdf5ae29c69a17174e04b, org 6aebe432d3906cc5bde2b5e1. Pillar ids in plan/pillars.md unchanged. Scorecard path: scorecard/scorecard-2026-W46.md. Drafting standards path: standards/drafting-standards.md (rewritten 2026-11-13). voice/ paths unchanged this run.
+- Not done: archive sweep, kit-update check (kit_news_seen_on 2026-11-02, no new intake file), scorecard rendering, work-cycle health recorded after the receipt.
+- This job created, scheduled, edited, or deleted no Buffer posts.
+
+# soc-latest 2026-11-20 (calendar standup, short run)
+- Read only Buffer list_posts (scheduled, sending, error, due 20 to 21 Nov Brisbane): 8 scheduled, 0 errors. Today: YT 12:00 and 19:00, TT 13:00 and 20:00.
+- Not done: slot rewrite, hold and inbox fold, runlog fold, archive sweep, CALENDAR.md re-render. calendar/calendar.json last generated 2026-11-16.
+- Runlog shows standup guard skips at +11:00 offsets on 20 Nov (07:45, 08:02), the clock offset looks wrong for those records; not investigated.
+- Posted nothing, edited nothing in Buffer.

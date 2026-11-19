@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "routine": "seo-standup",
+  "period": "2026-11-05",
+  "observed_at": "2026-11-05T07:50:00+10:00",
+  "work_id": "morning-brief-2026-11-05",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Board reconciled: C-003 closed on the member tick after the Atlas crawl fixes went live, four inbox cards folded as C-007 to C-010, C-004 AstrologyPro technical brief set as the draft run's next card",
+  "artifacts": [
+    "brief-latest.md",
+    "board/board.json",
+    "board/WORK-BOARD.md",
+    "seo-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "seo-draft-run works C-004 this morning",
+  "next_check": "2026-11-06",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "c2f6783d9b7886d91c71fa1fe32f2f20153d4ccaac2b19abc8acefbe246d396e"
+    },
+    {
+      "path": "board/board.json",
+      "sha256": "84bc5405ce410b54c4e74ded38cfa48860b0e6dd3728d2e98f99ec647e75a9c8"
+    },
+    {
+      "path": "board/WORK-BOARD.md",
+      "sha256": "d7918e8bc25091191ab7c8f6e5deb15583998db984757e9eefd489cb4c0e2e12"
+    },
+    {
+      "path": "seo-latest.md",
+      "sha256": "86b382183b5fe98218620b86d6ac81a24079f69fb9a52ff2be3ed2289abd0426"
+    }
+  ]
+}

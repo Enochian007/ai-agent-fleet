@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "routine": "soc-intake-and-voice",
+  "period": "2026-11",
+  "observed_at": "2026-11-02T13:50:52+10:00",
+  "work_id": "monthly-pass-2026-11",
+  "expected": true,
+  "delivery": "advanced",
+  "business": "unmeasured",
+  "summary": "Monthly pass: calendar extended with 10 DEV slots for 9 to 20 Nov; no scorecard evidence yet so plan and voice unchanged; publish allow list still empty.",
+  "artifacts": [
+    "calendar/inbox.jsonl",
+    "plan/CHANGELOG.md"
+  ],
+  "blockers": [],
+  "next_action": "soc-calendar-standup folds the new slots; Dan adds a destination to publish_allow_list when he wants posts to go out",
+  "next_check": "2026-12 first weekday",
+  "verified_artifacts": [
+    {
+      "path": "calendar/inbox.jsonl",
+      "sha256": "98a173d2877d87145cccca2b6257d440b6515f50abf16c101fd76d8bc57f079f"
+    },
+    {
+      "path": "plan/CHANGELOG.md",
+      "sha256": "c0bc754c0fefc526dacf91b2965a6ab8fd3b6f70e16fdf269866f248c83f3233"
+    }
+  ]
+}

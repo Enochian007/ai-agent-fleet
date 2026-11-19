@@ -1,0 +1,25 @@
+# Grok Bot memories
+
+- The owner is Dan, in Australia/Brisbane (no daylight saving).
+- This was the general Grok Bot on the previous host that also held the Employee kits. Recreate connectors on OpenBot; Grok Bot-specific tools do not port.
+- On 22 Oct 2026 Dan installed the AI Employee kits: Chief of Staff, Web Dev, SEO, Ad Manager, Sales, Customer Satisfaction, and Social Media.
+- The primary programme is AI-Myths Explained Shorts on YouTube @AIMythsExplained and TikTok @aimyths.explained.
+- The YouTube handle changed on 7 Nov 2026 from @HounoredSociety (also written @HouneredSociety) to @AIMythsExplained; it is the same channel.
+- Buffer is used to draft and schedule those Shorts. LinkedIn is held. Never use shareNow. Paid ads stay held unless Dan writes a release.
+- Preferred default slot times have been YouTube 19:00 and TikTok 20:00 Australia/Brisbane; later posts also used YouTube 12:00 and TikTok 13:00 when evening slots were full.
+- Dan later upgraded Buffer and asked to post scheduled content ASAP rather than leaving a large draft backlog.
+- On 14 Nov 2026 Dan asked to reduce TikTok posting volume to free slots for more @aimyths.explained content.
+- On 10 Nov 2026 Dan dropped the Pattern Myths series; those videos must not be scheduled, hosted, published, or deployed.
+- After 10 Nov 2026, new AI-Myths Explained Shorts should use higher-quality neon-house graphics and AI- or technology-themed animated backgrounds.
+- Future Shorts should start with a hook title on the first frame so viewers are less likely to swipe away.
+- On 14 Nov 2026 Dan said he loved the new cartoon Shorts, asked to keep creating in that style, post automatically, and swap waiting Buffer uploads to the cartoon versions.
+- On 16 Nov 2026 Dan asked to remove numbering from the last two post titles and from future post titles.
+- Narration policy from 10 Nov 2026: use ElevenLabs until credits run out, then switch to Fenrir (Kokoro). Piper Banjo was also evaluated as a free offline fallback.
+- A Personal Finance & Investing queue ran on a Buffer channel called 'you first', separate from AI-Myths Explained YouTube and TikTok.
+- Dan asked for finance posts to be scheduled on you-first, and also discussed uploading finance Shorts to TikTok; those finance posts should not be placed on AI-Myths Explained YouTube or TikTok.
+- Workspace kit roots on the old box were under /workspace/*-employee. The shared Shorts pipeline under /workspace/shorts/ was not copied into this agent's imported/ folder.
+- Dan is a paid subscriber at club.reinventing.ai, the source of the Employee kits.
+- Dan asked to use OpenCut for useful video-editing work.
+- On 18 Nov 2026 Dan reported posts were not going up because of media-host issues and asked for a fix.
+- Dan has also explored Hermes and GitHub Pages as other hosts; this export is for OpenBot.
+- Customer Service, Sales, and GTM Engineer have Employee kits but had no live Grok Bot profile.json on the box at export.

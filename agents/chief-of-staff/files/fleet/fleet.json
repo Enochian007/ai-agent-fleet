@@ -1,0 +1,802 @@
+{
+  "version": 1,
+  "generated_on": "2026-11-16",
+  "window": {
+    "start": "2026-11-13T07:25:08+10:00",
+    "end": "2026-11-16T07:32:04+10:00",
+    "hours": 72.1
+  },
+  "employees": [
+    {
+      "slug": "chief-of-staff-employee",
+      "root": "/workspace/chief-of-staff-employee",
+      "present": true,
+      "paused": false,
+      "paused_since": null,
+      "confirmed_on": "2026-11-16",
+      "digest": "cos-latest.md",
+      "unreached": false,
+      "malformed_lines": [],
+      "routines": [
+        {
+          "id": "cos-fleet-reconcile",
+          "state": "running",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 0,
+          "records_in_window": 1,
+          "last_record": "2026-11-13",
+          "last_status": "ok",
+          "last_record_line": 34,
+          "cursor_last_moved": "2026-11-16"
+        },
+        {
+          "id": "cos-fault-dossier",
+          "state": "running",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 0,
+          "records_in_window": 1,
+          "last_record": "2026-11-13",
+          "last_status": "ok",
+          "last_record_line": 35,
+          "cursor_last_moved": "2026-11-13"
+        },
+        {
+          "id": "cos-market-sweep",
+          "state": "running",
+          "eligible_periods": 0,
+          "eligible_periods_missed": 0,
+          "records_in_window": 0,
+          "last_record": "2026-11-04",
+          "last_status": "ok",
+          "last_record_line": 19,
+          "cursor_last_moved": "2026-11-06"
+        },
+        {
+          "id": "cos-metrics-review",
+          "state": "running",
+          "eligible_periods": 0,
+          "eligible_periods_missed": 0,
+          "records_in_window": 0,
+          "last_record": "2026-11-05",
+          "last_status": "ok",
+          "last_record_line": 23,
+          "cursor_last_moved": "2026-11-06"
+        },
+        {
+          "id": "cos-decision-brief",
+          "state": "running",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 0,
+          "records_in_window": 1,
+          "last_record": "2026-11-13",
+          "last_status": "partial",
+          "last_record_line": 36,
+          "cursor_last_moved": "2026-11-13"
+        },
+        {
+          "id": "cos-charter-and-fleet-audit",
+          "state": "running",
+          "eligible_periods": 0,
+          "eligible_periods_missed": 0,
+          "records_in_window": 0,
+          "last_record": "2026-11-07",
+          "last_status": "skipped-out-of-window",
+          "last_record_line": 30,
+          "cursor_last_moved": "2026-11-06"
+        },
+        {
+          "id": "cos-decision-review",
+          "state": "running",
+          "eligible_periods": 0,
+          "eligible_periods_missed": 0,
+          "records_in_window": 0,
+          "last_record": "2026-10-31",
+          "last_status": "skipped-out-of-window",
+          "last_record_line": 9,
+          "cursor_last_moved": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "slug": "web-dev-employee",
+      "root": "/workspace/web-dev-employee",
+      "present": true,
+      "paused": false,
+      "paused_since": null,
+      "confirmed_on": "2026-11-16",
+      "digest": "web-latest.md",
+      "unreached": false,
+      "malformed_lines": [],
+      "routines": [
+        {
+          "id": "web-site-sweep",
+          "state": "running",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 0,
+          "records_in_window": 1,
+          "last_record": "2026-11-16",
+          "last_status": "ok",
+          "last_record_line": 34,
+          "cursor_last_moved": "2026-11-13"
+        },
+        {
+          "id": "web-standup",
+          "state": "running",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 0,
+          "records_in_window": 1,
+          "last_record": "2026-11-13",
+          "last_status": "ok",
+          "last_record_line": 31,
+          "cursor_last_moved": "2026-11-13"
+        },
+        {
+          "id": "web-fix-runner",
+          "state": "running",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 0,
+          "records_in_window": 1,
+          "last_record": "2026-11-13",
+          "last_status": "ok",
+          "last_record_line": 32,
+          "cursor_last_moved": "2026-11-10"
+        },
+        {
+          "id": "web-platform-guard",
+          "state": "running",
+          "eligible_periods": 0,
+          "eligible_periods_missed": 0,
+          "records_in_window": 0,
+          "last_record": null,
+          "last_status": null,
+          "last_record_line": null,
+          "cursor_last_moved": null
+        },
+        {
+          "id": "web-inventory-refresh",
+          "state": "running",
+          "eligible_periods": 0,
+          "eligible_periods_missed": 0,
+          "records_in_window": 0,
+          "last_record": "2026-11-07",
+          "last_status": "skipped-out-of-window",
+          "last_record_line": 23,
+          "cursor_last_moved": "2026-11-06"
+        },
+        {
+          "id": "web-dependency-run",
+          "state": "running",
+          "eligible_periods": 0,
+          "eligible_periods_missed": 0,
+          "records_in_window": 0,
+          "last_record": "2026-11-04",
+          "last_status": "partial",
+          "last_record_line": 12,
+          "cursor_last_moved": "2026-11-06"
+        },
+        {
+          "id": "web-weekly-report",
+          "state": "running",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 0,
+          "records_in_window": 1,
+          "last_record": "2026-11-13",
+          "last_status": "partial",
+          "last_record_line": 33,
+          "cursor_last_moved": "2026-11-13"
+        },
+        {
+          "id": "web-guardrail-review",
+          "state": "running",
+          "eligible_periods": 0,
+          "eligible_periods_missed": 0,
+          "records_in_window": 0,
+          "last_record": null,
+          "last_status": null,
+          "last_record_line": null,
+          "cursor_last_moved": null
+        }
+      ]
+    },
+    {
+      "slug": "ad-manager-employee",
+      "root": "/workspace/ad-manager-employee",
+      "present": true,
+      "paused": false,
+      "paused_since": null,
+      "confirmed_on": "2026-11-16",
+      "digest": "ads-latest.md",
+      "unreached": false,
+      "malformed_lines": [],
+      "routines": [
+        {
+          "id": "ads-account-read",
+          "state": "running",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 0,
+          "records_in_window": 1,
+          "last_record": "2026-11-16",
+          "last_status": "partial",
+          "last_record_line": 40,
+          "cursor_last_moved": "2026-11-16"
+        },
+        {
+          "id": "ads-desk-standup",
+          "state": "running",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 0,
+          "records_in_window": 1,
+          "last_record": "2026-11-13",
+          "last_status": "ok",
+          "last_record_line": 36,
+          "cursor_last_moved": "2026-11-13"
+        },
+        {
+          "id": "ads-creative-studio",
+          "state": "running",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 0,
+          "records_in_window": 1,
+          "last_record": "2026-11-13",
+          "last_status": "partial",
+          "last_record_line": 37,
+          "cursor_last_moved": "2026-11-10"
+        },
+        {
+          "id": "ads-build-desk",
+          "state": "running",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 0,
+          "records_in_window": 1,
+          "last_record": "2026-11-13",
+          "last_status": "ok",
+          "last_record_line": 38,
+          "cursor_last_moved": "2026-11-10"
+        },
+        {
+          "id": "ads-change-list",
+          "state": "running",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 0,
+          "records_in_window": 1,
+          "last_record": "2026-11-13",
+          "last_status": "partial",
+          "last_record_line": 39,
+          "cursor_last_moved": "2026-11-13"
+        },
+        {
+          "id": "ads-account-intake",
+          "state": "running",
+          "eligible_periods": 0,
+          "eligible_periods_missed": 0,
+          "records_in_window": 0,
+          "last_record": "2026-11-07",
+          "last_status": "skipped-out-of-window",
+          "last_record_line": 26,
+          "cursor_last_moved": "2026-11-06"
+        },
+        {
+          "id": "ads-creative-retro",
+          "state": "running",
+          "eligible_periods": 0,
+          "eligible_periods_missed": 0,
+          "records_in_window": 0,
+          "last_record": null,
+          "last_status": null,
+          "last_record_line": null,
+          "cursor_last_moved": null
+        }
+      ]
+    },
+    {
+      "slug": "customer-service-employee",
+      "root": "/workspace/customer-service-employee",
+      "present": true,
+      "paused": false,
+      "paused_since": null,
+      "confirmed_on": "2026-11-16",
+      "digest": "csat-latest.md",
+      "unreached": false,
+      "malformed_lines": [],
+      "routines": [
+        {
+          "id": "csat-inbox-sweep",
+          "state": "stopped-silently",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 1,
+          "records_in_window": 0,
+          "last_record": "2026-11-06",
+          "last_status": "partial",
+          "last_record_line": 22,
+          "cursor_last_moved": "2026-11-06"
+        },
+        {
+          "id": "csat-desk-standup",
+          "state": "stopped-silently",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 1,
+          "records_in_window": 0,
+          "last_record": "2026-11-06",
+          "last_status": "ok",
+          "last_record_line": 23,
+          "cursor_last_moved": "2026-11-06"
+        },
+        {
+          "id": "csat-reply-desk",
+          "state": "stopped-silently",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 1,
+          "records_in_window": 0,
+          "last_record": "2026-11-06",
+          "last_status": "ok",
+          "last_record_line": 24,
+          "cursor_last_moved": "2026-11-06"
+        },
+        {
+          "id": "csat-churn-watch",
+          "state": "stopped-silently",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 1,
+          "records_in_window": 0,
+          "last_record": "2026-11-06",
+          "last_status": "partial",
+          "last_record_line": 25,
+          "cursor_last_moved": "2026-11-06"
+        },
+        {
+          "id": "csat-deflection-desk",
+          "state": "running",
+          "eligible_periods": 0,
+          "eligible_periods_missed": 0,
+          "records_in_window": 0,
+          "last_record": "2026-11-04",
+          "last_status": "partial",
+          "last_record_line": 15,
+          "cursor_last_moved": "2026-11-06"
+        },
+        {
+          "id": "csat-satisfaction-report",
+          "state": "stopped-silently",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 1,
+          "records_in_window": 0,
+          "last_record": "2026-11-06",
+          "last_status": "ok",
+          "last_record_line": 27,
+          "cursor_last_moved": "2026-11-06"
+        },
+        {
+          "id": "csat-desk-intake",
+          "state": "running",
+          "eligible_periods": 0,
+          "eligible_periods_missed": 0,
+          "records_in_window": 0,
+          "last_record": "2026-11-06",
+          "last_status": "skipped-already-ran",
+          "last_record_line": 26,
+          "cursor_last_moved": "2026-11-06"
+        },
+        {
+          "id": "csat-taxonomy-refresh",
+          "state": "running",
+          "eligible_periods": 0,
+          "eligible_periods_missed": 0,
+          "records_in_window": 0,
+          "last_record": null,
+          "last_status": null,
+          "last_record_line": null,
+          "cursor_last_moved": null
+        }
+      ]
+    },
+    {
+      "slug": "sales-employee",
+      "root": "/workspace/sales-employee",
+      "present": true,
+      "paused": false,
+      "paused_since": null,
+      "confirmed_on": "2026-11-16",
+      "digest": "sales-latest.md",
+      "unreached": false,
+      "malformed_lines": [],
+      "routines": [
+        {
+          "id": "sales-prospect-sweep",
+          "state": "stopped-silently",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 1,
+          "records_in_window": 0,
+          "last_record": "2026-11-06",
+          "last_status": "ok",
+          "last_record_line": 23,
+          "cursor_last_moved": "2026-11-06"
+        },
+        {
+          "id": "sales-desk-standup",
+          "state": "stopped-silently",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 1,
+          "records_in_window": 0,
+          "last_record": "2026-11-06",
+          "last_status": "ok",
+          "last_record_line": 24,
+          "cursor_last_moved": "2026-11-06"
+        },
+        {
+          "id": "sales-first-touch-drafts",
+          "state": "stopped-silently",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 1,
+          "records_in_window": 0,
+          "last_record": "2026-11-06",
+          "last_status": "ok",
+          "last_record_line": 25,
+          "cursor_last_moved": "2026-11-06"
+        },
+        {
+          "id": "sales-followup-sweep",
+          "state": "stopped-silently",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 1,
+          "records_in_window": 0,
+          "last_record": "2026-11-06",
+          "last_status": "ok",
+          "last_record_line": 27,
+          "cursor_last_moved": "2026-11-06"
+        },
+        {
+          "id": "sales-pipeline-review",
+          "state": "stopped-silently",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 1,
+          "records_in_window": 0,
+          "last_record": "2026-11-06",
+          "last_status": "ok",
+          "last_record_line": 28,
+          "cursor_last_moved": "2026-11-06"
+        },
+        {
+          "id": "sales-desk-setup",
+          "state": "running",
+          "eligible_periods": 0,
+          "eligible_periods_missed": 0,
+          "records_in_window": 0,
+          "last_record": "2026-11-06",
+          "last_status": "skipped-already-ran",
+          "last_record_line": 26,
+          "cursor_last_moved": "2026-11-06"
+        },
+        {
+          "id": "sales-qualification-refresh",
+          "state": "running",
+          "eligible_periods": 0,
+          "eligible_periods_missed": 0,
+          "records_in_window": 0,
+          "last_record": null,
+          "last_status": null,
+          "last_record_line": null,
+          "cursor_last_moved": null
+        }
+      ]
+    },
+    {
+      "slug": "seo-employee",
+      "root": "/workspace/seo-employee",
+      "present": true,
+      "paused": false,
+      "paused_since": null,
+      "confirmed_on": "2026-11-16",
+      "digest": "seo-latest.md",
+      "unreached": false,
+      "malformed_lines": [],
+      "routines": [
+        {
+          "id": "seo-standup",
+          "state": "running",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 0,
+          "records_in_window": 1,
+          "last_record": "2026-11-13",
+          "last_status": "ok",
+          "last_record_line": 34,
+          "cursor_last_moved": "2026-11-13"
+        },
+        {
+          "id": "seo-draft-run",
+          "state": "running",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 0,
+          "records_in_window": 1,
+          "last_record": "2026-11-13",
+          "last_status": "ok",
+          "last_record_line": 35,
+          "cursor_last_moved": "2026-11-10"
+        },
+        {
+          "id": "seo-publish-run",
+          "state": "running",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 0,
+          "records_in_window": 1,
+          "last_record": "2026-11-13",
+          "last_status": "ok",
+          "last_record_line": 36,
+          "cursor_last_moved": "2026-11-06"
+        },
+        {
+          "id": "seo-index-sweep",
+          "state": "running",
+          "eligible_periods": 0,
+          "eligible_periods_missed": 0,
+          "records_in_window": 0,
+          "last_record": "2026-11-10",
+          "last_status": "ok",
+          "last_record_line": 32,
+          "cursor_last_moved": "2026-11-10"
+        },
+        {
+          "id": "seo-calendar-refill",
+          "state": "running",
+          "eligible_periods": 0,
+          "eligible_periods_missed": 0,
+          "records_in_window": 0,
+          "last_record": "2026-11-04",
+          "last_status": "partial",
+          "last_record_line": 13,
+          "cursor_last_moved": "2026-11-06"
+        },
+        {
+          "id": "seo-answer-visibility",
+          "state": "running",
+          "eligible_periods": 0,
+          "eligible_periods_missed": 0,
+          "records_in_window": 0,
+          "last_record": "2026-11-05",
+          "last_status": "partial",
+          "last_record_line": 18,
+          "cursor_last_moved": "2026-11-06"
+        },
+        {
+          "id": "seo-rank-review",
+          "state": "running",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 0,
+          "records_in_window": 1,
+          "last_record": "2026-11-13",
+          "last_status": "ok",
+          "last_record_line": 39,
+          "cursor_last_moved": "2026-11-13"
+        },
+        {
+          "id": "seo-intake-and-map",
+          "state": "running",
+          "eligible_periods": 0,
+          "eligible_periods_missed": 0,
+          "records_in_window": 0,
+          "last_record": "2026-11-07",
+          "last_status": "skipped-out-of-window",
+          "last_record_line": 25,
+          "cursor_last_moved": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "slug": "social-media-employee",
+      "root": "/workspace/social-media-employee",
+      "present": true,
+      "paused": false,
+      "paused_since": null,
+      "confirmed_on": "2026-11-16",
+      "digest": "soc-latest.md",
+      "unreached": false,
+      "malformed_lines": [],
+      "routines": [
+        {
+          "id": "soc-engagement-sweep",
+          "state": "running",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 0,
+          "records_in_window": 2,
+          "last_record": "2026-11-16",
+          "last_status": "partial",
+          "last_record_line": 56,
+          "cursor_last_moved": "2026-11-16"
+        },
+        {
+          "id": "soc-calendar-standup",
+          "state": "running",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 0,
+          "records_in_window": 2,
+          "last_record": "2026-11-16",
+          "last_status": "skipped-already-ran",
+          "last_record_line": 58,
+          "cursor_last_moved": "2026-11-16"
+        },
+        {
+          "id": "soc-publish-run",
+          "state": "running",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 0,
+          "records_in_window": 1,
+          "last_record": "2026-11-13",
+          "last_status": "ok",
+          "last_record_line": 51,
+          "cursor_last_moved": "2026-11-13"
+        },
+        {
+          "id": "soc-material-sweep",
+          "state": "running",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 0,
+          "records_in_window": 1,
+          "last_record": "2026-11-13",
+          "last_status": "ok",
+          "last_record_line": 52,
+          "cursor_last_moved": "2026-11-10"
+        },
+        {
+          "id": "soc-draft-queue",
+          "state": "running",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 0,
+          "records_in_window": 1,
+          "last_record": "2026-11-13",
+          "last_status": "ok",
+          "last_record_line": 53,
+          "cursor_last_moved": "2026-11-10"
+        },
+        {
+          "id": "soc-performance-review",
+          "state": "running",
+          "eligible_periods": 1,
+          "eligible_periods_missed": 0,
+          "records_in_window": 1,
+          "last_record": "2026-11-13",
+          "last_status": "partial",
+          "last_record_line": 54,
+          "cursor_last_moved": "2026-11-13"
+        },
+        {
+          "id": "soc-intake-and-voice",
+          "state": "running",
+          "eligible_periods": 0,
+          "eligible_periods_missed": 0,
+          "records_in_window": 0,
+          "last_record": "2026-11-07",
+          "last_status": "skipped-out-of-window",
+          "last_record_line": 34,
+          "cursor_last_moved": "2026-11-06"
+        }
+      ]
+    }
+  ],
+  "faults": [
+    {
+      "fault_key": "web-dev-employee--web-platform-guard--silent-stop",
+      "class": "silent-stop",
+      "employee": "web-dev-employee",
+      "employee_root": "/workspace/web-dev-employee",
+      "routine": "web-platform-guard",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-10",
+      "periods_open": 2,
+      "evidence": "web-dev-employee runlog.jsonl, no record at any line for web-platform-guard; missed 2026-W45 and 2026-W46",
+      "blocker": "",
+      "dossier": "dossiers/dossier-web-dev-employee--web-platform-guard--silent-stop.md",
+      "closed_on": null
+    },
+    {
+      "fault_key": "customer-service-employee--csat-inbox-sweep--silent-stop",
+      "class": "silent-stop",
+      "employee": "customer-service-employee",
+      "employee_root": "/workspace/customer-service-employee",
+      "routine": "csat-inbox-sweep",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-11-16",
+      "periods_open": 5,
+      "evidence": "customer-service-employee runlog.jsonl, no record for csat-inbox-sweep after line 22 (2026-11-06 partial); missed 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12 and 2026-11-13",
+      "blocker": "",
+      "dossier": "dossiers/dossier-customer-service-employee--csat-inbox-sweep--silent-stop.md",
+      "closed_on": null
+    },
+    {
+      "fault_key": "customer-service-employee--csat-de<ask the user for …>",
+      "class": "silent-stop",
+      "employee": "customer-service-employee",
+      "employee_root": "/workspace/customer-service-employee",
+      "routine": "csat-desk-standup",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-11-16",
+      "periods_open": 5,
+      "evidence": "customer-service-employee runlog.jsonl, no record for csat-desk-standup after line 23 (2026-11-06 ok); missed 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12 and 2026-11-13",
+      "blocker": "",
+      "dossier": null,
+      "closed_on": null
+    },
+    {
+      "fault_key": "customer-service-employee--csat-reply-de<ask the user for …>",
+      "class": "silent-stop",
+      "employee": "customer-service-employee",
+      "employee_root": "/workspace/customer-service-employee",
+      "routine": "csat-reply-desk",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-11-16",
+      "periods_open": 5,
+      "evidence": "customer-service-employee runlog.jsonl, no record for csat-reply-desk after line 24 (2026-11-06 ok); missed 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12 and 2026-11-13",
+      "blocker": "",
+      "dossier": null,
+      "closed_on": null
+    },
+    {
+      "fault_key": "customer-service-employee--csat-churn-watch--silent-stop",
+      "class": "silent-stop",
+      "employee": "customer-service-employee",
+      "employee_root": "/workspace/customer-service-employee",
+      "routine": "csat-churn-watch",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-11-16",
+      "periods_open": 5,
+      "evidence": "customer-service-employee runlog.jsonl, no record for csat-churn-watch after line 25 (2026-11-06 partial); missed 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12 and 2026-11-13",
+      "blocker": "",
+      "dossier": null,
+      "closed_on": null
+    },
+    {
+      "fault_key": "sales-employee--sales-prospect-sweep--silent-stop",
+      "class": "silent-stop",
+      "employee": "sales-employee",
+      "employee_root": "/workspace/sales-employee",
+      "routine": "sales-prospect-sweep",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-11-16",
+      "periods_open": 5,
+      "evidence": "sales-employee runlog.jsonl, no record for sales-prospect-sweep after line 23 (2026-11-06 ok); missed 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12 and 2026-11-13",
+      "blocker": "",
+      "dossier": null,
+      "closed_on": null
+    },
+    {
+      "fault_key": "sales-employee--sales-de<ask the user for …>",
+      "class": "silent-stop",
+      "employee": "sales-employee",
+      "employee_root": "/workspace/sales-employee",
+      "routine": "sales-desk-standup",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-11-16",
+      "periods_open": 5,
+      "evidence": "sales-employee runlog.jsonl, no record for sales-desk-standup after line 24 (2026-11-06 ok); missed 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12 and 2026-11-13",
+      "blocker": "",
+      "dossier": null,
+      "closed_on": null
+    },
+    {
+      "fault_key": "sales-employee--sales-first-touch-drafts--silent-stop",
+      "class": "silent-stop",
+      "employee": "sales-employee",
+      "employee_root": "/workspace/sales-employee",
+      "routine": "sales-first-touch-drafts",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-11-16",
+      "periods_open": 5,
+      "evidence": "sales-employee runlog.jsonl, no record for sales-first-touch-drafts after line 25 (2026-11-06 ok); missed 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12 and 2026-11-13",
+      "blocker": "",
+      "dossier": null,
+      "closed_on": null
+    },
+    {
+      "fault_key": "sales-employee--sales-followup-sweep--silent-stop",
+      "class": "silent-stop",
+      "employee": "sales-employee",
+      "employee_root": "/workspace/sales-employee",
+      "routine": "sales-followup-sweep",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-11-16",
+      "periods_open": 5,
+      "evidence": "sales-employee runlog.jsonl, no record for sales-followup-sweep after line 27 (2026-11-06 ok); missed 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12 and 2026-11-13",
+      "blocker": "",
+      "dossier": null,
+      "closed_on": null
+    }
+  ]
+}

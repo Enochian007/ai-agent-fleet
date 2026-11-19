@@ -1,0 +1,103 @@
+{
+  "last_period": "2026-W45",
+  "started": "2026-11-06T16:16:51+10:00",
+  "progress": [
+    "0-preflight",
+    "1-inputs",
+    "2-window",
+    "3-working-table",
+    "4-browser-skipped-no-screen-or-flow",
+    "5-moved-none",
+    "6-change-nothing-yet",
+    "7-proof-none",
+    "8-report-written",
+    "9-cards-skipped-nothing-yet"
+  ],
+  "recipes": [
+    "report-read-screens"
+  ],
+  "assumptions": [
+    "First ever satisfaction report run; no prior state file, so scoring window starts Monday 00:00 of 2026-W45."
+  ],
+  "budget_minutes_used": 5,
+  "window_start": "2026-11-02T00:00:00+10:00",
+  "window_end": "2026-11-06T16:16:51+10:00",
+  "window_days": 4.678,
+  "last_window_days": 4.678,
+  "last_values": {
+    "tickets_total": 0,
+    "tickets_critical": 0,
+    "tickets_high": 0,
+    "tickets_normal": 0,
+    "tickets_low": 0,
+    "ambiguous_gradings": 0,
+    "drafted": 0,
+    "sent": 0,
+    "still_unticked": 0,
+    "flagged": 0,
+    "cleared": 0,
+    "queue_reply_files": 4,
+    "queue_community_files": 4,
+    "first_response_median_days": null,
+    "reviews_average": null
+  },
+  "severity_weight": {
+    "critical": 8,
+    "high": 4,
+    "normal": 2,
+    "low": 1
+  },
+  "movement_threshold": {
+    "units": 3,
+    "percent": 20
+  },
+  "evidence_floor": {
+    "tickets_for_a_theme_call": 3,
+    "resolved_for_a_median": 5
+  },
+  "caps": {
+    "screens": 6,
+    "flows_replayed": 6,
+    "page_loads": 14
+  },
+  "screens": {},
+  "recipes_checked": [
+    {
+      "week": "2026-W45",
+      "flow": "report-read-screens",
+      "result": "not yet learned by csat-satisfaction-report (no listing surface due)"
+    },
+    {
+      "week": "2026-W45",
+      "flow": "dev-comments",
+      "result": "not yet learned by csat-inbox-sweep"
+    },
+    {
+      "week": "2026-W45",
+      "flow": "github-issues",
+      "result": "not yet learned by csat-inbox-sweep"
+    },
+    {
+      "week": "2026-W45",
+      "flow": "codepen-comments",
+      "result": "not yet learned by csat-inbox-sweep"
+    },
+    {
+      "week": "2026-W45",
+      "flow": "support-mailbox",
+      "result": "not yet learned by csat-inbox-sweep"
+    }
+  ],
+  "product_changes": [
+    {
+      "week": "2026-W45",
+      "change": "nothing yet, 1 window of data, top theme below evidence floor",
+      "theme": null,
+      "score": 0,
+      "card_filed": false
+    }
+  ],
+  "themes_attacked": [],
+  "proof_appended": [],
+  "cards_filed": []
+}

@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "routine": "ads-account-intake",
+  "period": "2026-11",
+  "observed_at": "2026-11-02T13:51:25+10:00",
+  "work_id": "monthly-pass-2026-11",
+  "expected": true,
+  "delivery": "advanced",
+  "business": "unmeasured",
+  "summary": "Monthly pass: sources refreshed with the two public web apps; still no offer, buy path, ad account route or spend ceiling, so the kit stays at zero spend; schedule milestone recorded.",
+  "artifacts": [
+    "plan/positioning.md",
+    "plan/CHANGELOG.md"
+  ],
+  "blockers": [
+    {
+      "key": "no-ceiling-no-account",
+      "step": "B2",
+      "kind": "input",
+      "owner": "member",
+      "evidence": "plan/offer.md#Monthly ceiling",
+      "verified_at": "2026-11-02T13:51:25+10:00",
+      "next_action": "Dan names an offer, a landing page, an ad account and a monthly ceiling if he wants ads",
+      "next_check": "2026-12 monthly pass"
+    }
+  ],
+  "next_action": "Dan answers the open ad questions (site URL, caps)",
+  "next_check": "2026-12 first weekday",
+  "verified_artifacts": [
+    {
+      "path": "plan/positioning.md",
+      "sha256": "511f56cd2c20d7a254e9fcdff93f1498f169d5d3f0b380432f07eab1f8bb49e6"
+    },
+    {
+      "path": "plan/CHANGELOG.md",
+      "sha256": "9462ff05f488c818517ffe92fdf62de6917ba93fcdf765f1a0164781011eac4f"
+    }
+  ]
+}

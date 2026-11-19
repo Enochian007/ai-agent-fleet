@@ -1,0 +1,20 @@
+What are Content Credentials? A signed label, built on the open C2PA standard, that can record which app created or edited an image.
+
+It can be stripped (for example by a screenshot or some uploads), so missing credentials prove nothing. You can inspect a file with the free Content Authenticity Initiative verify tool.
+
+Some photos now carry a hidden label that can show whether AI was involved in making them. It's called Content Credentials.
+
+It's built on an open standard called C2PA, backed by companies including Adobe, Microsoft, Google and OpenAI. Some cameras, editing apps and AI image tools can now add it automatically. 
+
+1) the credentials can record which app created or edited an image, and they're signed so tampering can be detected.
+2) the label can be stripped off, for example by a screenshot or some uploads, so missing credentials prove nothing.
+3) you can inspect a file yourself with the free verify tool from the Content Authenticity Initiative. Upload an image and it shows any credentials it can find.
+
+A label is a helpful clue, not a lie detector.
+
+Sources:
+• C2PA, About / members: https://c2pa.org/about/
+• Content Credentials verify tool (Content Authenticity Initiative): https://contentcredentials.org/verify
+• OpenAI joins C2PA steering committee (May 2024): https://openai.com/index/understanding-the-source-of-what-we-see-and-hear-online/
+
+#Shorts #AI #C2PA #ContentCredentials #Photography

@@ -1,0 +1,10 @@
+{
+  "routine": "soc-publish-run",
+  "period": "2026-11-16",
+  "start": "2026-11-16T07:53:27+10:00",
+  "end": "2026-11-16T07:54:10+10:00",
+  "status": "ok",
+  "outputs": [],
+  "blockers": [],
+  "notes": "1 slot skipped, destination not on the publish allow list in plan/channels.md (S-016 DEV, also no draft); veto window checks passed; Monday so no weekend handover; nothing handed over; scheduler route not probed; no browser lock taken; push: not available"
+}

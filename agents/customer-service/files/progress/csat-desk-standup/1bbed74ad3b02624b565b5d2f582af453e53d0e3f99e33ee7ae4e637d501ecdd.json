@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "routine": "csat-desk-standup",
+  "period": "2026-11-03",
+  "observed_at": "2026-11-03T08:01:13+10:00",
+  "work_id": "daily-desk-standup",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "First standup: desk board created with the eight seeded cards, morning brief and digest written, standing blockers aged from their first run record.",
+  "artifacts": [
+    "brief-latest.md",
+    "desk/desk.json",
+    "desk/DESK-BOARD.md",
+    "csat-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "Dan works the member cards on desk/DESK-BOARD.md; standup reconciles ticks next weekday",
+  "next_check": "2026-11-04",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "993f8d2589c9b4f397af231c7e5ece59d7416508bbf44aa3b0dba70ab4d80954"
+    },
+    {
+      "path": "desk/desk.json",
+      "sha256": "8813174c14f539fd0534761c38b7432f2a9d920562d8a65ab41cecf3e22f3541"
+    },
+    {
+      "path": "desk/DESK-BOARD.md",
+      "sha256": "3a73305f33a759cc80c3ae64b02780cb3b4ab28dad366c6801e5af4cfca439df"
+    },
+    {
+      "path": "csat-latest.md",
+      "sha256": "e3f59491df9188c08c9ffee28f0cedbdb7fef854201ef724fe6ff5ca7aa7ada3"
+    }
+  ]
+}

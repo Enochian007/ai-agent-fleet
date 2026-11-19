@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "routine": "web-standup",
+  "period": "2026-11-06",
+  "observed_at": "2026-11-06T07:53:30+10:00",
+  "work_id": "morning-brief",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Dan's C-022 answer folded: C-022 closed, QuantumApp cards C-001 to C-015 parked; Shorts blob card folded as C-030; board, review board, brief and digest rewritten and copy-checked.",
+  "artifacts": [
+    "brief-latest.md",
+    "board/board.json",
+    "board/REVIEW-BOARD.md",
+    "web-latest.md",
+    "briefs/brief-2026-11-06.md"
+  ],
+  "blockers": [],
+  "next_action": "web-inventory-refresh works C-024 to C-030 on its next pass, or Dan asks for them sooner",
+  "next_check": "2026-11-09",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "6d3cbd9fa5fdadfcca98eab2e1f490c2c99adaf998adf2044ad5e22cbc2e52a3"
+    },
+    {
+      "path": "board/board.json",
+      "sha256": "f1f2dc9db8f0623d59ef0d1b7e7262e9124fb79ed88e625497e6f1e053c659b1"
+    },
+    {
+      "path": "board/REVIEW-BOARD.md",
+      "sha256": "6287b6bc35551083e8d71b2a09d105b00477949027917bcc944ee95a770ddce6"
+    },
+    {
+      "path": "web-latest.md",
+      "sha256": "a9ea2be0fca2cb68354a0d1c53519fbcdf0d613141f0d6afc9b95b483abaacfd"
+    },
+    {
+      "path": "briefs/brief-2026-11-06.md",
+      "sha256": "6d3cbd9fa5fdadfcca98eab2e1f490c2c99adaf998adf2044ad5e22cbc2e52a3"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "routine": "ads-account-intake",
+  "period": "2026-10",
+  "observed_at": "2026-10-23T11:40:00+11:00",
+  "work_id": "first-intake",
+  "expected": true,
+  "delivery": "advanced",
+  "business": "unmeasured",
+  "summary": "Plan folder, doctrine, seeded inbox, dashboard and schedule commands written; business offer and ad accounts still unresolved",
+  "artifacts": [
+    "plan/offer.md",
+    "plan/positioning.md",
+    "plan/measurement.md",
+    "creative/doctrine.md",
+    "board/inbox.jsonl",
+    "dashboard/index.html",
+    "schedule-commands.txt"
+  ],
+  "blockers": [
+    {
+      "key": "no-home-url",
+      "step": "research",
+      "kind": "input",
+      "owner": "member",
+      "evidence": "plan/positioning.md#Sources read",
+      "verified_at": "2026-10-23",
+      "next_action": "member names the home page of the business the ads advertise",
+      "next_check": "next standup"
+    },
+    {
+      "key": "no-ad-account",
+      "step": "account-read",
+      "kind": "access",
+      "owner": "member",
+      "evidence": "plan/account-map.md",
+      "verified_at": "2026-10-23",
+      "next_action": "member connects an ad account read only or signs in on the box browser",
+      "next_check": "next account read"
+    }
+  ],
+  "next_action": "member answers the home page question and sets the ceiling and cap",
+  "next_check": "2026-10-26 standup",
+  "verified_artifacts": [
+    {
+      "path": "plan/offer.md",
+      "sha256": "80784f828837b141b8e1e8618a24aff3e545fea84010cc1efd1fac818b5056fc"
+    },
+    {
+      "path": "plan/positioning.md",
+      "sha256": "481ff6a5edf949ef17c982b1f3fd1c9eb2eabe46262568830a9ed9652339dd36"
+    },
+    {
+      "path": "plan/measurement.md",
+      "sha256": "baf92c05f5dd5a6371c343da458358ea049e41fd52ff878571a9eebaf5bf8a19"
+    },
+    {
+      "path": "creative/doctrine.md",
+      "sha256": "1bd278b3279b1563bae5aa6d56bd8a4ff3f7a336577b875be4510714ae319a1a"
+    },
+    {
+      "path": "board/inbox.jsonl",
+      "sha256": "d8fbadf0148febda32760a41be895194acba36a77b014b5144a061cba5000d1a"
+    },
+    {
+      "path": "dashboard/index.html",
+      "sha256": "a1c865d13b61a03d980c9e5bbf9d4853f2b8f41778605b79989db6a0391c9ac6"
+    },
+    {
+      "path": "schedule-commands.txt",
+      "sha256": "ce35bde1a982d125672b0ed75a11ecdb6225c1c5e934277d14abf767eadc349a"
+    }
+  ]
+}

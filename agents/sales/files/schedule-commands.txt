@@ -1,0 +1,31 @@
+# Sales Employee schedule commands, Grok Bot recurring tasks
+# Harness: Grok Bot. schedule.register has no route from inside the kit, so the parent Grok Bot session creates one recurring task per line.
+# Timezone for every cron: Australia/Sydney. One task per routine, named exactly after the routine id. Never chain them.
+
+name: sales-prospect-sweep
+cron: 55 6 * * 1-5   (06:55 Mon to Fri, Australia/Sydney)
+prompt: Read /workspace/sales-employee/routines/sales-prospect-sweep/SKILL.md and follow it.
+
+name: sales-desk-standup
+cron: 25 7 * * 1-5   (07:25 Mon to Fri, Australia/Sydney)
+prompt: Read /workspace/sales-employee/routines/sales-desk-standup/SKILL.md and follow it.
+
+name: sales-first-touch-drafts
+cron: 25 8 * * 1-5   (08:25 Mon to Fri, Australia/Sydney)
+prompt: Read /workspace/sales-employee/routines/sales-first-touch-drafts/SKILL.md and follow it.
+
+name: sales-followup-sweep
+cron: 35 13 * * 1-5   (13:35 Mon to Fri, Australia/Sydney)
+prompt: Read /workspace/sales-employee/routines/sales-followup-sweep/SKILL.md and follow it.
+
+name: sales-pipeline-review
+cron: 15 16 * * 5   (16:15 Fri, Australia/Sydney)
+prompt: Read /workspace/sales-employee/routines/sales-pipeline-review/SKILL.md and follow it.
+
+name: sales-desk-setup
+cron: 10 11 1-7 * *   (11:10 on days 1 to 7, guard keeps the first weekday only, Australia/Sydney)
+prompt: Read /workspace/sales-employee/routines/sales-desk-setup/SKILL.md and follow it.
+
+name: sales-qualification-refresh
+cron: 30 11 25-31 * *   (11:30 on days 25 to 31, guard keeps one last weekday run, Australia/Sydney)
+prompt: Read /workspace/sales-employee/routines/sales-qualification-refresh/SKILL.md and follow it.

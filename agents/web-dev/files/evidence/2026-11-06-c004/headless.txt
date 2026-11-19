@@ -1,0 +1,16 @@
+{
+ "path": "/",
+ "ms": 7186,
+ "title": "AstrologyPro",
+ "ld": 1,
+ "svgs": [
+  "CANVAS"
+ ],
+ "bodyText": "Skip to birth data ✦ AstrologyPro Chart Reading Sky Saved ☾ Natal chart Apparent geocentric longitudes in the tropical zodiac, calculated on this device. Enter the birth clock time, an IANA time zone, and geographic coordinates. Birth data Name Date Local time IANA time zone Latitude North positiv",
+ "errors": [
+  "error: Failed to load resource: the server responded with a status of 404 ()"
+ ],
+ "failed": [
+  "404 https://astrology-pro-ten.vercel.app/favicon.ico"
+ ]
+}

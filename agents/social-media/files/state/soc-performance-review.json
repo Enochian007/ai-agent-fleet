@@ -1,0 +1,175 @@
+{
+  "last_period": "2026-W46",
+  "started": "2026-11-13T16:35:49+10:00",
+  "progress": [
+    "step-1",
+    "step-2",
+    "step-3",
+    "step-4",
+    "step-5",
+    "step-6-skipped",
+    "step-7",
+    "step-8",
+    "step-9",
+    "step-10",
+    "step-11",
+    "step-12"
+  ],
+  "recipes": [
+    "review-read-screens"
+  ],
+  "assumptions": [
+    "window 2026-11-06T16:44:56 to 2026-11-13T16:35:49 (6.99 days) vs last 4.7 days: count comparisons n/a, Moved skipped",
+    "Shorts sent by Dan's Buffer schedules are counted from soc-engagement-sweep sent-confirmed lines, not as kit published lines",
+    "metrics rows lacking screen_path but carrying screen 'Buffer list_posts includeMetrics' accepted as sourced readings",
+    "engagement cut uses latest reading of all 35 posts with a reading; the four-window cohort could not be isolated because 17 posts carry no sent_at",
+    "do-more call (YouTube Shorts) not filed to calendar/inbox.jsonl: Shorts slots are set by Dan directly in Buffer and the kit calendar would duplicate them",
+    "no figures appended to voice/proof-inventory.md: no ledger figure this week is one the draft queue would quote in copy",
+    "browser phase skipped: run has no browser control and TikTok session is signed out"
+  ],
+  "budget_minutes_used": 0,
+  "window_start": "2026-11-06T16:44:56+10:00",
+  "window_end": "2026-11-13T16:35:49+10:00",
+  "window_days": 6.99,
+  "last_window_end": "2026-11-13T16:35:49+10:00",
+  "last_window_days": 6.99,
+  "weeks_scored": 2,
+  "last_values": {
+    "published": 0,
+    "buffer_sent_confirmed": 18,
+    "live_confirmed": 9,
+    "live_missing": 0,
+    "held": 0,
+    "drafted_never_published": 2,
+    "inbound": 5,
+    "answered": 1,
+    "material_still_drafted": 3,
+    "by_framework": {
+      "short-note": 2
+    },
+    "by_pillar": {
+      "p-1": 1,
+      "p-2": 1
+    },
+    "by_platform": {
+      "dev": 2
+    },
+    "views_per_post": {
+      "youtube": {
+        "avg": 883.8,
+        "median": 526.5,
+        "n": 12
+      },
+      "tiktok": {
+        "avg": 353.2,
+        "median": 131,
+        "n": 23
+      }
+    },
+    "likes_per_post": {
+      "youtube": 29.2,
+      "tiktok": 19.6
+    }
+  },
+  "sources": {
+    "published": "posts/posts.jsonl",
+    "live_confirmed": "posts/posts.jsonl",
+    "live_missing": "posts/posts.jsonl",
+    "held": "posts/posts.jsonl",
+    "drafted_never_published": "posts/posts.jsonl",
+    "inbound": "engagement/inbound.jsonl",
+    "answered": "engagement/inbound.jsonl",
+    "engagement": "posts/metrics.jsonl",
+    "material_still_drafted": "material/material.jsonl",
+    "followers": "n/a (no browser control in this run)",
+    "buffer_sent_confirmed": "posts/posts.jsonl"
+  },
+  "screens": {
+    "DEV dashboard": {
+      "last_read": null,
+      "window": null,
+      "consecutive_failures": 0,
+      "note": "n/a (no browser control capability configured)"
+    }
+  },
+  "recipes_checked": [
+    {
+      "flow": "review-read-screens",
+      "period": "2026-W45",
+      "result": "n/a (no browser control capability configured)",
+      "failing_step": null,
+      "owner": "soc-performance-review"
+    },
+    {
+      "flow": "review-read-screens",
+      "period": "2026-W46",
+      "result": "n/a (no browser control in this run)",
+      "failing_step": null,
+      "owner": "soc-performance-review"
+    }
+  ],
+  "framework_history": {
+    "short-note": {
+      "retired_on": null,
+      "weeks_below_median": 0,
+      "platform": "dev"
+    },
+    "question": {
+      "retired_on": null,
+      "weeks_below_median": 0,
+      "platform": "dev"
+    },
+    "walkthrough": {
+      "retired_on": null,
+      "weeks_below_median": 0,
+      "platform": "dev"
+    }
+  },
+  "stopped": [
+    {
+      "period": "2026-W45",
+      "call": "nothing yet",
+      "basis": "1 window of data, 0 published, below sample floor 8"
+    },
+    {
+      "period": "2026-W46",
+      "call": "nothing yet",
+      "basis": "2 windows; every cut except platform below sample floor 8"
+    }
+  ],
+  "scaled": [
+    {
+      "period": "2026-W45",
+      "call": "nothing yet",
+      "basis": "1 window of data, 0 published, below sample floor 8"
+    },
+    {
+      "period": "2026-W46",
+      "call": "YouTube Shorts",
+      "basis": "median views per post 526.5 (n=12) vs TikTok 131 (n=23), posts/metrics.jsonl"
+    }
+  ],
+  "slots_filed": [],
+  "proof_appended": [],
+  "malformed_lines": {
+    "posts/posts.jsonl": 0,
+    "posts/metrics.jsonl": 0,
+    "engagement/inbound.jsonl": 0,
+    "material/material.jsonl": 0,
+    "runlog.jsonl": 0
+  },
+  "movement_threshold": {
+    "units": 3,
+    "percent": 20
+  },
+  "sample_floor": 8,
+  "standards_written_on": "2026-11-13",
+  "archive_last_run": "2026-W46",
+  "trimmed_from_scorecard": {
+    "slot_time": "tiktok afternoon 3 (median 131), evening 6 (median 93), morning 3 (median 97); youtube afternoon 3 (median 406), evening 3 (median 194); below floor",
+    "framework": "shorts carry no framework; dev short-note 2",
+    "pillar": "dev p-1 1, p-2 1",
+    "post_length": "shorts carry no length; dev bodies 230 and 239",
+    "not_tracked": "saves, clicks, impressions"
+  }
+}

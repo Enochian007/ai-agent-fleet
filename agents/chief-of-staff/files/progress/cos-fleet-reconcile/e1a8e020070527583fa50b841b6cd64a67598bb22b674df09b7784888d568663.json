@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "routine": "cos-fleet-reconcile",
+  "period": "2026-11-10",
+  "observed_at": "2026-11-10T07:33:25+10:00",
+  "work_id": "fleet-reconcile-2026-11-10",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Morning fleet reconcile wrote brief-latest.md, fleet/fleet.json and cos-latest.md. Ten routines were stopped-silently; one silent-stop fault is open for web-platform-guard.",
+  "artifacts": [
+    "brief-latest.md",
+    "briefs/brief-2026-11-10.md",
+    "fleet/fleet.json",
+    "cos-latest.md",
+    "decisions/REGISTER.md"
+  ],
+  "blockers": [],
+  "next_action": "Member ticks the eight open rows on decisions/REGISTER.md; cos-fault-dossier may pick up web-platform-guard this afternoon",
+  "next_check": "2026-11-11",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "edf43a0c30a3559c7544669964290cbb96090ee29e9245e9b5225239cec24df0"
+    },
+    {
+      "path": "briefs/brief-2026-11-10.md",
+      "sha256": "edf43a0c30a3559c7544669964290cbb96090ee29e9245e9b5225239cec24df0"
+    },
+    {
+      "path": "fleet/fleet.json",
+      "sha256": "9b1feec2c655c9b8f1ed2ad74812d1038a2adb3981081a7d1cf4e5be280120a5"
+    },
+    {
+      "path": "cos-latest.md",
+      "sha256": "b53003104249718feef5fe7820f8a1ff6e3ea54cb847fc3479bfcc04581dc915"
+    },
+    {
+      "path": "decisions/REGISTER.md",
+      "sha256": "742150ea9abcca5f67fc6931e418d86c4d0c409accc5aaeb3859cd3ca397c1aa"
+    }
+  ]
+}

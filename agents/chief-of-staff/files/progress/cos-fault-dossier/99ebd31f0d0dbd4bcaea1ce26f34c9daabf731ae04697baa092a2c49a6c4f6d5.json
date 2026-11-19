@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "cos-fault-dossier",
+  "period": "2026-11-02",
+  "observed_at": "2026-11-02T14:58:00+10:00",
+  "work_id": "web-dev-employee--web-standup--silent-stop",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Dossier written for the web-standup silent stop; its job is now registered, so the fix is a watch on tomorrow's first fire rather than a member action",
+  "artifacts": [
+    "dossiers/dossier-web-dev-employee--web-standup--silent-stop.md"
+  ],
+  "blockers": [],
+  "next_action": "cos-fleet-reconcile checks for web-dev records after 2026-11-03",
+  "next_check": "2026-11-03",
+  "verified_artifacts": [
+    {
+      "path": "dossiers/dossier-web-dev-employee--web-standup--silent-stop.md",
+      "sha256": "fa877ca42d9f2aabe3aef7f85cab1dc58ab8a9846885060b0f4176b17a58cd22"
+    }
+  ]
+}

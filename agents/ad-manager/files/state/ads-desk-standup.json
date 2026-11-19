@@ -1,0 +1,97 @@
+{
+ "last_period": "2026-11-16",
+ "started": "2026-11-16T07:46:59+10:00",
+ "progress": [
+  "preflight",
+  "ledgers-folded",
+  "ticks-reconciled",
+  "inbox-folded",
+  "readiness",
+  "board-written",
+  "blockers-aged",
+  "brief-written",
+  "digest-written",
+  "summary-written",
+  "archive-checked"
+ ],
+ "assumptions": [],
+ "budget_minutes_used": 5,
+ "inbox_cursor": 6,
+ "runlog_lines_read": 40,
+ "change_ticks_reconciled": [],
+ "upload_ticks_reconciled": [],
+ "receipts_reconciled": [],
+ "next_card_id": 7,
+ "blocker_ages": {
+  "ads-account-intake|no offer, landing page, ad account or monthly ceiling is recorded, so the kit plans at zero spend and reads no account": {
+   "first_seen": "2026-11-03",
+   "last_seen": "2026-11-03",
+   "routine": "ads-account-intake",
+   "runlog_line": 4
+  },
+  "ads-account-read|no ad account is recorded or connected, so no account screen was opened and nothing was read": {
+   "first_seen": "2026-11-03",
+   "last_seen": "2026-11-16",
+   "routine": "ads-account-read",
+   "runlog_line": 40
+  },
+  "ads-build-desk|no workable card: 2 (runlog.jsonl line 8) waiting on the member, 4 (runlog.jsonl line 8) blocked on inputs, 0 (runlog.jsonl line 8) waiting on dependencies, 0 (runlog.jsonl line 8) parked. C-006 waits on the daily cap, C-003 waits on an offer and angle, C-002 waits on an ad account": {
+   "first_seen": "2026-11-04",
+   "last_seen": "2026-11-04",
+   "routine": "ads-build-desk",
+   "runlog_line": 8
+  },
+  "ads-creative-studio|ads-account-intake: plan/positioning.md holds no one liner or angle, plan/offer.md no offer or landing URL, and plan/proof-inventory.md no claims, unchanged since 2026-11-03, so no set was written": {
+   "first_seen": "2026-11-05",
+   "last_seen": "2026-11-05",
+   "routine": "ads-creative-studio",
+   "runlog_line": 12
+  },
+  "ads-change-list|metrics/daily.jsonl held no row inside the window (file absent); ads-account-read has no reachable ad account, C-002 already open": {
+   "first_seen": "2026-11-09",
+   "last_seen": "2026-11-09",
+   "routine": "ads-change-list",
+   "runlog_line": 25
+  },
+  "ads-change-list|plan/offer.md monthly ceiling and daily cap are unresolved; C-006 already open for the member": {
+   "first_seen": "2026-11-09",
+   "last_seen": "2026-11-09",
+   "routine": "ads-change-list",
+   "runlog_line": 25
+  },
+  "ads-creative-studio|no angle, offer, landing URL or claim in plan/ and no metrics ledger; any ad string would be invention (waits on C-003 and C-005)": {
+   "first_seen": "2026-11-13",
+   "last_seen": "2026-11-13",
+   "routine": "ads-creative-studio",
+   "runlog_line": 33
+  },
+  "ads-build-desk|no workable card: 2 (runlog.jsonl line 34) waiting on the member (C-005, C-006), 4 (runlog.jsonl line 34) blocked on inputs (C-001..C-004), 0 (runlog.jsonl line 34) waiting on dependencies, 0 (runlog.jsonl line 34) parked": {
+   "first_seen": "2026-11-13",
+   "last_seen": "2026-11-13",
+   "routine": "ads-build-desk",
+   "runlog_line": 34
+  },
+  "ads-creative-studio|no offer, angle or claims recorded; nothing to write from (C-003, C-005)": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "routine": "ads-creative-studio",
+   "runlog_line": 37
+  },
+  "ads-build-desk|no workable card: board cards open but none ready; offer, landing page, ad account, cap not recorded": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "routine": "ads-build-desk",
+   "runlog_line": 38
+  }
+ },
+ "assumptions_seen": [
+  "first run with no cursor, so run records from the last four calendar days (from 2026-10-30) were folded; earlier records stay unreported here",
+  "a tick observed today is today's work even when it sits in an older file; the archive window bounds how far back boxes are read",
+  "working days and cards per day taken from plan/offer.md, Monday to Friday, three cards a day"
+ ],
+ "improvements_cursor": 0,
+ "archive_last_run": "2026-11-16",
+ "last_run_end": "2026-11-16T07:51:30+10:00",
+ "capacity_default_recorded": true,
+ "kit_news_seen_on": "2026-11-02"
+}

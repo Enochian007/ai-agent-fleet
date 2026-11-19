@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "web-weekly-report",
+  "period": "2026-W46",
+  "observed_at": "2026-11-13T15:43:33+10:00",
+  "work_id": "weekly-score-2026-W46",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Scored 2026-W46 from the ledgers with sources on every figure; no fix or stop card qualified; replay not run (no browser tool, no flow files).",
+  "artifacts": [
+    "reports/report-2026-W46.md"
+  ],
+  "blockers": [],
+  "next_action": "web-standup surfaces the report in Monday's brief; weekly report next Friday.",
+  "next_check": "2026-W47",
+  "verified_artifacts": [
+    {
+      "path": "reports/report-2026-W46.md",
+      "sha256": "fab385d2391d94b03f0983fb196deced91c9b3d9802b41ca869c499692f45d08"
+    }
+  ]
+}

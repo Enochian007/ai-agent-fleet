@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "routine": "soc-performance-review",
+  "period": "2026-W45",
+  "observed_at": "2026-11-06T16:46:34+10:00",
+  "work_id": "scorecard-2026-W45",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "First Friday scorecard and drafting standards written from file ledgers. Zero published; browser phase skipped (no browser control). Stop/do-more are nothing yet below sample floor.",
+  "artifacts": [
+    "scorecard/scorecard-2026-W45.md",
+    "standards/drafting-standards.md"
+  ],
+  "blockers": [
+    {
+      "key": "no-browser-control",
+      "step": "step-6",
+      "kind": "access",
+      "owner": "member",
+      "evidence": "executor has no browser/desktop/computerUse tools",
+      "verified_at": "2026-11-06T16:46:34+10:00",
+      "next_action": "configure browser control or keep scoring from file ledgers only",
+      "next_check": "2026-W46"
+    },
+    {
+      "key": "dev-publish-allow-list-empty",
+      "step": "step-9",
+      "kind": "permission",
+      "owner": "member",
+      "evidence": "plan/channels.md publish_allow_list empty for DEV; 4 drafted never published",
+      "verified_at": "2026-11-06T16:46:34+10:00",
+      "next_action": "member adds DEV Community enochian007 to publish allow list if DEV should go live",
+      "next_check": "2026-W46"
+    },
+    {
+      "key": "dev-signed-in-session-absent",
+      "step": "step-3",
+      "kind": "access",
+      "owner": "member",
+      "evidence": "runlog blockers from soc-engagement-sweep inside window",
+      "verified_at": "2026-11-06T16:46:34+10:00",
+      "next_action": "member signs in to DEV on this computer",
+      "next_check": "2026-W46"
+    }
+  ],
+  "next_action": "soc-calendar-standup surfaces Needs you on Monday; member decides on DEV allow list and sessions",
+  "next_check": "2026-W46",
+  "verified_artifacts": [
+    {
+      "path": "scorecard/scorecard-2026-W45.md",
+      "sha256": "e981c6e9215b02458c7c3fed02045727c7bffa245c3d458108a57bd0a1721470"
+    },
+    {
+      "path": "standards/drafting-standards.md",
+      "sha256": "d1e54dad6433bf92fee54cd0afc4c4f988cceddea8354b0b369c2a303080a79e"
+    }
+  ]
+}

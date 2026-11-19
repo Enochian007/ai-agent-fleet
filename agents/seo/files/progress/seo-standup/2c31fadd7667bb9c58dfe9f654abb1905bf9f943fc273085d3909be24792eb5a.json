@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "routine": "seo-standup",
+  "period": "2026-11-16",
+  "observed_at": "2026-11-16T07:44:00+10:00",
+  "work_id": "morning-brief-2026-11-16",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Brief refreshed; no new inbox, ticks or ledger changes since 2026-11-13; no next card",
+  "artifacts": [
+    "brief-latest.md",
+    "briefs/brief-2026-11-16.md"
+  ],
+  "blockers": [],
+  "next_action": "member answers C-012 and names properties",
+  "next_check": "2026-11-17 standup",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "fec392b28ba32071e13f94118582ea2d90002af513983632c82e29a918d1b035"
+    },
+    {
+      "path": "briefs/brief-2026-11-16.md",
+      "sha256": "fec392b28ba32071e13f94118582ea2d90002af513983632c82e29a918d1b035"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "routine": "cos-fleet-reconcile",
+  "period": "2026-11-16",
+  "observed_at": "2026-11-16T07:40:17+10:00",
+  "work_id": "fleet-reconcile-2026-11-16",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Morning fleet reconcile wrote brief-latest.md, fleet/fleet.json and cos-latest.md. Ten routines were stopped-silently; nine silent-stop faults remain open, including the eight customer-service-employee and sales-employee weekday routines plus web-platform-guard. Two Friday weekly routines missed one period and are not yet faults.",
+  "artifacts": [
+    "brief-latest.md",
+    "briefs/brief-2026-11-16.md",
+    "fleet/fleet.json",
+    "cos-latest.md",
+    "decisions/REGISTER.md"
+  ],
+  "blockers": [],
+  "next_action": "Member ticks the ten open rows on decisions/REGISTER.md; social-media-employee notes the Buffer media host returned 402 DEPLOYMENT_DISABLED ahead of tonight's posts",
+  "next_check": "2026-11-17",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "655034fdbc46382baa491914705f7bcc40d8f5d28345888bce203bd7285627f5"
+    },
+    {
+      "path": "briefs/brief-2026-11-16.md",
+      "sha256": "655034fdbc46382baa491914705f7bcc40d8f5d28345888bce203bd7285627f5"
+    },
+    {
+      "path": "fleet/fleet.json",
+      "sha256": "827682d3cada843a76ffd83ce87b210b9f439c69ce4769ddccb2a5867f55aebe"
+    },
+    {
+      "path": "cos-latest.md",
+      "sha256": "153310db9e91670b86af71d759e6bffd945f0b819c458b4b5d5b5c3ae0c666eb"
+    },
+    {
+      "path": "decisions/REGISTER.md",
+      "sha256": "f75b4e35ede7462c3e4d24505e8342275451eea93bb534f387a95200a20a4518"
+    }
+  ]
+}

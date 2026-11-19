@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "cos-fault-dossier",
+  "period": "2026-11-16",
+  "observed_at": "2026-11-16T04:50:00.000Z",
+  "work_id": "fleet-fault-diagnosis",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Dossier for the csat desk silent-stop family, now showing the stop looks deliberate (jobs removed 2026-11-13); member decision needed: retire or re-register.",
+  "artifacts": [
+    "dossiers/dossier-customer-service-employee--csat-de<ask the user for …>.md"
+  ],
+  "blockers": [],
+  "next_action": "Member decides retire or re-register the csat and sales desks; cos-fault-dossier takes the next fault",
+  "next_check": "2026-11-17",
+  "verified_artifacts": [
+    {
+      "path": "dossiers/dossier-customer-service-employee--csat-de<ask the user for …>.md",
+      "sha256": "ee0d8ad608b344063d2a27cca851f0a7411305f0bf0dc2f35a01f972bc6d5b3f"
+    }
+  ]
+}

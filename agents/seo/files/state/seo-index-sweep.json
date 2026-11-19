@@ -1,0 +1,21 @@
+{
+ "last_period": "2026-W46",
+ "started": "2026-11-10T11:08:33+10:00",
+ "progress": [],
+ "assumptions": [
+  "zero-work exit: no property declares a sitemap or post prefix"
+ ],
+ "budget_minutes_used": 0,
+ "recipes": [
+  "search-console-read"
+ ],
+ "property_ids": {},
+ "requests_spent": 0,
+ "second_requests_spent": 0,
+ "allowance_refused_at": null,
+ "sitemaps": {},
+ "property_cursor": null,
+ "checkpoint": null,
+ "proposed_keys": [],
+ "unverified": []
+}

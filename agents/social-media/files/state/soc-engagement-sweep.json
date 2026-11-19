@@ -1,0 +1,61 @@
+{
+  "last_period": "2026-11-20",
+  "started": "2026-11-20T05:42:10+10:00",
+  "progress": [
+    "ledgers-folded",
+    "live:youtube",
+    "live:tiktok",
+    "counts:youtube",
+    "counts:tiktok",
+    "inbound:youtube",
+    "inbound:tiktok",
+    "replies"
+  ],
+  "recipes": [],
+  "assumptions": [
+    "2026-11-03: DEV public article API (dev.to/api/articles?username=enochian007) used as the read only route for comment counts on the member's own posts; notifications and mentions need the member's signed in session, which is not on this computer, so they were not read",
+    "2026-11-06: Buffer MCP (list_posts/get_post) used as engagement.read for YouTube and TikTok AI-Myths channels; no browser tab opened for those. Public channel page fetch for YouTube Shorts returned 404 (channel may have no Shorts yet before first publish); TikTok profile fetch timed out. Inbound notifications and DMs on YT/TT need a signed-in session and were not read.",
+    "2026-11-09: Buffer MCP plus TubeAlfred used as engagement.read; YouTube public Shorts confirmed live on @AIMythsExplained; TikTok comment text pending public page read",
+    "2026-11-09: TikTok public video pages readable without a session for at least two posts; comment text required a sign-in wall (Log in to comment) so no TikTok inbound lines were written",
+    "2026-11-10: Buffer channel 6aebeb63e29c69a171683188 (old AI-Myths Explained YT) returns 403 and was dropped from the sweep; YouTube swept on @AIMythsExplained (6aecdf5ae29c69a17174e04b). TubeAlfred credits low (19 left). TikTok signed in but slider captcha blocked comment reads.",
+    "2026-11-13: Buffer sent/error + includeMetrics for live and counts (18 sent 10-12 Nov, 0 error, 0 overdue); YouTube Studio comments page read in box browser; TikTok signed out in box browser, inbound not read.",
+    "2026-11-16: Buffer sent/error + includeMetrics for live and counts; 2 errors 15 Nov (media host shorts-media-axiss-projects-b5a335f2.vercel.app returns 402 DEPLOYMENT_DISABLED); browser lane blocked by box memory exhaustion, no inbound read.",
+    "2026-11-20: Buffer sent/error + includeMetrics for live and counts; YouTube Studio and TikTok Studio comments read in box browser, both signed in; 1 YouTube reply posted and verified."
+  ],
+  "budget_minutes_used": 8,
+  "next_reply_number": 3,
+  "platform_state": {
+    "dev": {
+      "last_ok": "2026-11-06",
+      "consecutive_empty": 4,
+      "last_inbound_id": null,
+      "page_cursor": 1,
+      "counts_readable": true,
+      "disabled": false
+    },
+    "youtube": {
+      "last_ok": "2026-11-20",
+      "consecutive_empty": 0,
+      "last_inbound_id": "youtube:UgwcXY7YEbkDrU9ippN4AaABAg.AdGh4h1ZmFMAdHTHLUNm-O",
+      "page_cursor": 1,
+      "counts_readable": true,
+      "disabled": false
+    },
+    "tiktok": {
+      "last_ok": "2026-11-20",
+      "consecutive_empty": 0,
+      "last_inbound_id": null,
+      "page_cursor": 1,
+      "counts_readable": true,
+      "disabled": false
+    }
+  },
+  "caps": {
+    "page_loads": 24,
+    "posts_confirmed": 20,
+    "metric_reads": 20,
+    "inbound_items": 25,
+    "replies_drafted": 15,
+    "metrics_window_days": 14
+  }
+}

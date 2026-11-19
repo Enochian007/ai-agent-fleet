@@ -1,0 +1,19 @@
+How to spot a deepfake? Don't rely on glitches like odd blinking or strange hands: many fakes no longer have obvious ones.
+
+Check the source and context instead: who posted it first, whether trusted outlets report it, and what a reverse image search or fact-check turns up.
+
+Think you can spot a deepfake by looking for weird blinking or strange hands? That trick is out of date.
+
+AI video, image and voice tools have improved so fast that many fakes no longer have obvious glitches you can see. Even experts often need special tools and the original file to be sure. 
+
+1) check the source. Who posted it first, and are trusted news outlets reporting the same thing?
+2) look for context. A reverse image search can turn up older or original versions of a picture or clip. Fact-checking sites may have already looked into a viral clip.
+3) be most careful when something makes you angry or feel urgent, because that reaction is exactly what fakers want.
+
+Don't trust your eyes alone. Trust the source and the context.
+
+Sources:
+• Hany Farid / UC Berkeley, overview of deepfake detection limits: https://farid.berkeley.edu/
+• eSafety Commissioner (Australia), Deepfake trends and challenges: https://www.esafety.gov.au/industry/tech-trends-and-challenges/deepfakes
+
+#Shorts #Deepfake #AI #OnlineSafety #Tech

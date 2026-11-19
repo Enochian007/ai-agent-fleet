@@ -1,0 +1,1338 @@
+{
+"tiktok": [
+{
+"id": "6aef8439562f2e6de97abbe2",
+"dueAt": "2026-11-14T07:00:00.000Z",
+"slug": "hidden-cost-free-ai-tools",
+"status": "draft"
+},
+{
+"id": "6aec1eca660b2991f1564c72",
+"dueAt": "2026-11-14T10:00:00.000Z",
+"slug": "hidden-cost-free-ai-tools",
+"status": "scheduled"
+},
+{
+"id": "6aef843e51492b796ef9e05f",
+"dueAt": "2026-11-15T00:00:00.000Z",
+"slug": "ai-reads-error-messages",
+"status": "draft"
+},
+{
+"id": "6aef8443d6bbae6fa1aaa70c",
+"dueAt": "2026-11-15T07:00:00.000Z",
+"slug": "ai-vs-photoshop-bg-removal",
+"status": "draft"
+},
+{
+"id": "6aec1f5180f7fd0537f3a491",
+"dueAt": "2026-11-15T10:00:00.000Z",
+"slug": "ai-vs-photoshop-bg-removal",
+"status": "scheduled"
+},
+{
+"id": "6aef8448229bf05daf6fd780",
+"dueAt": "2026-11-16T00:00:00.000Z",
+"slug": "recommendation-algorithms-profile",
+"status": "draft"
+},
+{
+"id": "6aef844d51492b796ef9e65b",
+"dueAt": "2026-11-16T07:00:00.000Z",
+"slug": "is-ai-conscious",
+"status": "draft"
+},
+{
+"id": "6aee8e48a7751de7c9bf4cf5",
+"dueAt": "2026-11-16T10:00:00.000Z",
+"slug": "is-ai-conscious",
+"status": "scheduled"
+},
+{
+"id": "6aef84529214322f6813106e",
+"dueAt": "2026-11-17T00:00:00.000Z",
+"slug": "spotting-deepfakes",
+"status": "draft"
+},
+{
+"id": "6aef84579214322f6813122d",
+"dueAt": "2026-11-17T07:00:00.000Z",
+"slug": "content-credentials",
+"status": "draft"
+},
+{
+"id": "6aee8e48d6bbae6fa15e6198",
+"dueAt": "2026-11-17T10:00:00.000Z",
+"slug": "content-credentials",
+"status": "scheduled"
+},
+{
+"id": "6aef8467004e4879a7790d32",
+"dueAt": "2026-11-18T00:00:00.000Z",
+"slug": "why-ai-answers-vary",
+"status": "draft"
+},
+{
+"id": "6aef846c004e4879a7790e4f",
+"dueAt": "2026-11-18T07:00:00.000Z",
+"slug": "ai-bad-at-maths",
+"status": "draft"
+},
+{
+"id": "6aee8e47229bf05daf22db66",
+"dueAt": "2026-11-18T10:00:00.000Z",
+"slug": "ai-bad-at-maths",
+"status": "scheduled"
+},
+{
+"id": "6aef8471d6bbae6fa1aabfa5",
+"dueAt": "2026-11-19T00:00:00.000Z",
+"slug": "bigger-ai-not-always-better",
+"status": "draft"
+},
+{
+"id": "6aef8475229bf05daf6fee2a",
+"dueAt": "2026-11-19T07:00:00.000Z",
+"slug": "no-magic-prompt",
+"status": "draft"
+},
+{
+"id": "6aee8e5f004e4879a72c45e0",
+"dueAt": "2026-11-19T10:00:00.000Z",
+"slug": "no-magic-prompt",
+"status": "scheduled"
+},
+{
+"id": "6aef847b9214322f68131dcc",
+"dueAt": "2026-11-20T00:00:00.000Z",
+"slug": "voice-clone-scam-safe-word",
+"status": "draft"
+},
+{
+"id": "6aef8480229bf05daf6ff61e",
+"dueAt": "2026-11-20T07:00:00.000Z",
+"slug": "ai-phishing-no-typos",
+"status": "draft"
+},
+{
+"id": "6aee8e5e9214322f68c65f3a",
+"dueAt": "2026-11-20T10:00:00.000Z",
+"slug": "ai-phishing-no-typos",
+"status": "scheduled"
+},
+{
+"id": "6aef848451492b796efa0338",
+"dueAt": "2026-11-21T00:00:00.000Z",
+"slug": "rag-explained",
+"status": "draft"
+},
+{
+"id": "6aef8489562f2e6de97ad81f",
+"dueAt": "2026-11-21T07:00:00.000Z",
+"slug": "open-weights-vs-open-source",
+"status": "draft"
+},
+{
+"id": "6aee8e73229bf05daf22eb20",
+"dueAt": "2026-11-21T10:00:00.000Z",
+"slug": "open-weights-vs-open-source",
+"status": "scheduled"
+},
+{
+"id": "6aef84939214322f68132751",
+"dueAt": "2026-11-22T00:00:00.000Z",
+"slug": "how-ai-sees-images",
+"status": "draft"
+},
+{
+"id": "6aef8498562f2e6de97adcbe",
+"dueAt": "2026-11-22T07:00:00.000Z",
+"slug": "ai-translation-limits",
+"status": "draft"
+},
+{
+"id": "6aee8e73d6bbae6fa15e71fa",
+"dueAt": "2026-11-22T10:00:00.000Z",
+"slug": "ai-translation-limits",
+"status": "scheduled"
+},
+{
+"id": "6aef849ed6bbae6fa1aad843",
+"dueAt": "2026-11-23T00:00:00.000Z",
+"slug": "ai-summaries-miss-details",
+"status": "draft"
+},
+{
+"id": "6aef84a251492b796efa0ed0",
+"dueAt": "2026-11-23T07:00:00.000Z",
+"slug": "ai-code-security",
+"status": "draft"
+},
+{
+"id": "6aee8e8aaf7e526d43f6523a",
+"dueAt": "2026-11-23T10:00:00.000Z",
+"slug": "ai-code-security",
+"status": "scheduled"
+},
+{
+"id": "6aef84a7004e4879a7792c1b",
+"dueAt": "2026-11-24T00:00:00.000Z",
+"slug": "fine-tuning-vs-prompting",
+"status": "draft"
+},
+{
+"id": "6aef84ac004e4879a7792db4",
+"dueAt": "2026-11-24T07:00:00.000Z",
+"slug": "ai-sycophancy",
+"status": "draft"
+},
+{
+"id": "6aee8e8ad6bbae6fa15e7526",
+"dueAt": "2026-11-24T10:00:00.000Z",
+"slug": "ai-sycophancy",
+"status": "scheduled"
+},
+{
+"id": "6aef84b151492b796efa1415",
+"dueAt": "2026-11-25T00:00:00.000Z",
+"slug": "ai-hallucinations",
+"status": "draft"
+},
+{
+"id": "6aef84b69214322f68133ac6",
+"dueAt": "2026-11-25T07:00:00.000Z",
+"slug": "ai-knowledge-cutoff",
+"status": "draft"
+},
+{
+"id": "6aeeac66229bf05daf2aae9a",
+"dueAt": "2026-11-25T10:00:00.000Z",
+"slug": "ai-knowledge-cutoff",
+"status": "scheduled"
+},
+{
+"id": "6aef84c0229bf05daf701078",
+"dueAt": "2026-11-26T07:00:00.000Z",
+"slug": "does-chatgpt-remember-you",
+"status": "draft"
+},
+{
+"id": "6af2da5c69951ef15d594b91",
+"dueAt": "2026-11-26T10:00:00.000Z",
+"slug": "ai-benchmark-scores-inflated",
+"status": "scheduled"
+},
+{
+"id": "6aef84c5229bf05daf701269",
+"dueAt": "2026-11-27T00:00:00.000Z",
+"slug": "ai-water-use",
+"status": "draft"
+},
+{
+"id": "6aef838651492b796ef99795",
+"dueAt": "2026-11-27T03:00:00.000Z",
+"slug": "ai-water-use",
+"status": "draft"
+},
+{
+"id": "6aef84ca229bf05daf701487",
+"dueAt": "2026-11-27T07:00:00.000Z",
+"slug": "ai-electricity-use",
+"status": "draft"
+},
+{
+"id": "6aef838a229bf05daf6f7938",
+"dueAt": "2026-11-27T10:00:00.000Z",
+"slug": "ai-electricity-use",
+"status": "scheduled"
+},
+{
+"id": "6aef84cfd6bbae6fa1aaef27",
+"dueAt": "2026-11-28T00:00:00.000Z",
+"slug": "turing-test-myth",
+"status": "draft"
+},
+{
+"id": "6aef84d4004e4879a7794174",
+"dueAt": "2026-11-28T07:00:00.000Z",
+"slug": "ai-jobs-tasks-not-jobs",
+"status": "draft"
+},
+{
+"id": "6aef83969214322f6812b880",
+"dueAt": "2026-11-28T10:00:00.000Z",
+"slug": "ai-jobs-tasks-not-jobs",
+"status": "scheduled"
+},
+{
+"id": "6aef84d9562f2e6de97af418",
+"dueAt": "2026-11-29T00:00:00.000Z",
+"slug": "chatgpt-training-on-chats",
+"status": "draft"
+},
+{
+"id": "6aef84ded6bbae6fa1aaf355",
+"dueAt": "2026-11-29T07:00:00.000Z",
+"slug": "reasoning-models-explained",
+"status": "draft"
+},
+{
+"id": "6aef83a6004e4879a778abd8",
+"dueAt": "2026-11-29T10:00:00.000Z",
+"slug": "reasoning-models-explained",
+"status": "scheduled"
+},
+{
+"id": "6aef84e351492b796efa3533",
+"dueAt": "2026-11-30T00:00:00.000Z",
+"slug": "ai-reasoning-not-faithful",
+"status": "draft"
+},
+{
+"id": "6aef84edd6bbae6fa1aafab3",
+"dueAt": "2026-11-30T07:00:00.000Z",
+"slug": "ai-art-copyright",
+"status": "draft"
+},
+{
+"id": "6aef83b3562f2e6de97a7abf",
+"dueAt": "2026-11-30T10:00:00.000Z",
+"slug": "ai-art-copyright",
+"status": "scheduled"
+},
+{
+"id": "6aef84f251492b796efa3cd1",
+"dueAt": "2026-12-01T00:00:00.000Z",
+"slug": "ai-watermarks-synthid",
+"status": "draft"
+},
+{
+"id": "6aef84f7562f2e6de97b04b6",
+"dueAt": "2026-12-01T07:00:00.000Z",
+"slug": "ai-bias-training-data",
+"status": "draft"
+},
+{
+"id": "6aef83be004e4879a778be71",
+"dueAt": "2026-12-01T10:00:00.000Z",
+"slug": "ai-bias-training-data",
+"status": "scheduled"
+},
+{
+"id": "6aef84fd004e4879a779530c",
+"dueAt": "2026-12-02T00:00:00.000Z",
+"slug": "face-recognition-errors",
+"status": "draft"
+},
+{
+"id": "6aef8501d6bbae6fa1aaffbc",
+"dueAt": "2026-12-02T07:00:00.000Z",
+"slug": "ai-model-collapse",
+"status": "draft"
+},
+{
+"id": "6aef83cf004e4879a778c7e3",
+"dueAt": "2026-12-02T10:00:00.000Z",
+"slug": "ai-model-collapse",
+"status": "scheduled"
+},
+{
+"id": "6aef850651492b796efa42d8",
+"dueAt": "2026-12-03T00:00:00.000Z",
+"slug": "ai-guardrails-jailbreaks",
+"status": "draft"
+},
+{
+"id": "6aef850b9214322f68135d8b",
+"dueAt": "2026-12-03T07:00:00.000Z",
+"slug": "neural-network-not-brain",
+"status": "draft"
+},
+{
+"id": "6aef83db229bf05daf6fa7f3",
+"dueAt": "2026-12-03T10:00:00.000Z",
+"slug": "neural-network-not-brain",
+"status": "scheduled"
+},
+{
+"id": "6aef851051492b796efa443b",
+"dueAt": "2026-12-04T00:00:00.000Z",
+"slug": "ai-vs-machine-learning",
+"status": "draft"
+},
+{
+"id": "6aef851a9214322f681364ad",
+"dueAt": "2026-12-04T07:00:00.000Z",
+"slug": "embeddings-explained",
+"status": "draft"
+},
+{
+"id": "6aef83ec562f2e6de97a9bdb",
+"dueAt": "2026-12-04T10:00:00.000Z",
+"slug": "embeddings-explained",
+"status": "scheduled"
+},
+{
+"id": "6aef851e51492b796efa512f",
+"dueAt": "2026-12-05T00:00:00.000Z",
+"slug": "attention-transformers",
+"status": "draft"
+},
+{
+"id": "6aef8523562f2e6de97b1624",
+"dueAt": "2026-12-05T07:00:00.000Z",
+"slug": "how-chatbots-trained",
+"status": "draft"
+},
+{
+"id": "6aef83f7004e4879a778dac7",
+"dueAt": "2026-12-05T10:00:00.000Z",
+"slug": "how-chatbots-trained",
+"status": "scheduled"
+},
+{
+"id": "6aef852bd6bbae6fa1ab0a9b",
+"dueAt": "2026-12-06T00:00:00.000Z",
+"slug": "system-prompt-explained",
+"status": "draft"
+},
+{
+"id": "6aef852d004e4879a779660d",
+"dueAt": "2026-12-06T07:00:00.000Z",
+"slug": "diffusion-image-generators",
+"status": "draft"
+},
+{
+"id": "6aef8402562f2e6de97aa831",
+"dueAt": "2026-12-06T10:00:00.000Z",
+"slug": "diffusion-image-generators",
+"status": "scheduled"
+},
+{
+"id": "6aef8532562f2e6de97b1a89",
+"dueAt": "2026-12-07T00:00:00.000Z",
+"slug": "pasting-secrets-into-ai",
+"status": "draft"
+},
+{
+"id": "6aef85389214322f68136d54",
+"dueAt": "2026-12-07T07:00:00.000Z",
+"slug": "ai-health-advice",
+"status": "draft"
+},
+{
+"id": "6aef8412562f2e6de97aad84",
+"dueAt": "2026-12-07T10:00:00.000Z",
+"slug": "ai-health-advice",
+"status": "scheduled"
+},
+{
+"id": "6aef853c51492b796efa5a02",
+"dueAt": "2026-12-08T00:00:00.000Z",
+"slug": "self-driving-levels",
+"status": "draft"
+},
+{
+"id": "6aef854651492b796efa5b7a",
+"dueAt": "2026-12-08T07:00:00.000Z",
+"slug": "ai-weather-forecasting",
+"status": "draft"
+},
+{
+"id": "6aef841d9214322f6812f12d",
+"dueAt": "2026-12-08T10:00:00.000Z",
+"slug": "ai-weather-forecasting",
+"status": "scheduled"
+},
+{
+"id": "6aef854bd6bbae6fa1ab1430",
+"dueAt": "2026-12-09T00:00:00.000Z",
+"slug": "alphafold-protein-nobel",
+"status": "draft"
+},
+{
+"id": "6aef854f9214322f681371de",
+"dueAt": "2026-12-09T07:00:00.000Z",
+"slug": "ai-invented-1956",
+"status": "draft"
+},
+{
+"id": "6aef8432d6bbae6fa1aa9be2",
+"dueAt": "2026-12-09T10:00:00.000Z",
+"slug": "ai-invented-1956",
+"status": "scheduled"
+},
+{
+"id": "6aef855451492b796efa5d43",
+"dueAt": "2026-12-10T00:00:00.000Z",
+"slug": "eliza-effect",
+"status": "draft"
+},
+{
+"id": "6aef85599214322f68137305",
+"dueAt": "2026-12-10T07:00:00.000Z",
+"slug": "ai-fake-reviews",
+"status": "draft"
+},
+{
+"id": "6aef843d51492b796ef9e026",
+"dueAt": "2026-12-10T10:00:00.000Z",
+"slug": "ai-fake-reviews",
+"status": "scheduled"
+},
+{
+"id": "6aef855e9214322f681373fc",
+"dueAt": "2026-12-11T00:00:00.000Z",
+"slug": "deepfake-celebrity-ads",
+"status": "draft"
+},
+{
+"id": "6aef8564004e4879a7796eec",
+"dueAt": "2026-12-11T07:00:00.000Z",
+"slug": "robots-txt-ai-crawlers",
+"status": "draft"
+},
+{
+"id": "6aef84489214322f68130974",
+"dueAt": "2026-12-11T10:00:00.000Z",
+"slug": "robots-txt-ai-crawlers",
+"status": "scheduled"
+},
+{
+"id": "6aef8569004e4879a7796fb9",
+"dueAt": "2026-12-12T00:00:00.000Z",
+"slug": "eu-ai-act-explained",
+"status": "draft"
+},
+{
+"id": "6aef8573229bf05daf704d78",
+"dueAt": "2026-12-12T07:00:00.000Z",
+"slug": "why-ai-uses-gpus",
+"status": "draft"
+},
+{
+"id": "6aef84599214322f681312a8",
+"dueAt": "2026-12-12T10:00:00.000Z",
+"slug": "why-ai-uses-gpus",
+"status": "scheduled"
+},
+{
+"id": "6aef857951492b796efa62a3",
+"dueAt": "2026-12-13T00:00:00.000Z",
+"slug": "overfitting-explained",
+"status": "draft"
+},
+{
+"id": "6aef857d51492b796efa6365",
+"dueAt": "2026-12-13T07:00:00.000Z",
+"slug": "agi-no-definition",
+"status": "draft"
+},
+{
+"id": "6aef8464004e4879a7790c62",
+"dueAt": "2026-12-13T10:00:00.000Z",
+"slug": "agi-no-definition",
+"status": "scheduled"
+},
+{
+"id": "6aef85829214322f68137ace",
+"dueAt": "2026-12-14T00:00:00.000Z",
+"slug": "ai-games-deep-blue-alphago",
+"status": "draft"
+},
+{
+"id": "6aef8587562f2e6de97b2ccf",
+"dueAt": "2026-12-14T07:00:00.000Z",
+"slug": "tokens-cost-more-languages",
+"status": "draft"
+},
+{
+"id": "6aef847351492b796ef9f92e",
+"dueAt": "2026-12-14T10:00:00.000Z",
+"slug": "tokens-cost-more-languages",
+"status": "scheduled"
+},
+{
+"id": "6aef858cd6bbae6fa1ab1fd8",
+"dueAt": "2026-12-15T00:00:00.000Z",
+"slug": "mixture-of-experts",
+"status": "draft"
+},
+{
+"id": "6aef85919214322f68137c77",
+"dueAt": "2026-12-15T07:00:00.000Z",
+"slug": "quantisation-explained",
+"status": "draft"
+},
+{
+"id": "6aef847f229bf05daf6ff599",
+"dueAt": "2026-12-15T10:00:00.000Z",
+"slug": "quantisation-explained",
+"status": "scheduled"
+},
+{
+"id": "6aef8597562f2e6de97b2efb",
+"dueAt": "2026-12-16T00:00:00.000Z",
+"slug": "ai-predictive-text-phone",
+"status": "draft"
+},
+{
+"id": "6aef859c229bf05daf70574f",
+"dueAt": "2026-12-16T07:00:00.000Z",
+"slug": "ai-emergent-abilities",
+"status": "draft"
+},
+{
+"id": "6aef848a562f2e6de97ad896",
+"dueAt": "2026-12-16T10:00:00.000Z",
+"slug": "ai-emergent-abilities",
+"status": "scheduled"
+},
+{
+"id": "6af2da73ce343d8a0184f8c3",
+"dueAt": "2026-12-17T10:00:00.000Z",
+"slug": "ai-mammogram-screening",
+"status": "scheduled"
+},
+{
+"id": "6af2da856043a21c9f5ab2f4",
+"dueAt": "2026-12-18T10:00:00.000Z",
+"slug": "ai-search-citations-wrong",
+"status": "scheduled"
+},
+{
+"id": "6af2da8c69951ef15d595748",
+"dueAt": "2026-12-19T10:00:00.000Z",
+"slug": "ai-math-olympiad-gold",
+"status": "scheduled"
+},
+{
+"id": "6af64fb6da25c4db3e82967b",
+"dueAt": "2026-12-20T10:00:00.000Z",
+"slug": "chatgpt-temporary-chat-private",
+"status": "scheduled"
+},
+{
+"id": "6af7e7134b28296eb1355d46",
+"dueAt": "2026-12-21T07:00:00.000Z",
+"slug": "ai-image-text-spelling",
+"status": "scheduled"
+},
+{
+"id": "6af7e71a97efac0554db488a",
+"dueAt": "2026-12-22T07:00:00.000Z",
+"slug": "ai-notetaker-privacy",
+"status": "scheduled"
+},
+{
+"id": "6af7e71e97efac0554db499f",
+"dueAt": "2026-12-23T07:00:00.000Z",
+"slug": "ai-water-use",
+"status": "scheduled"
+},
+{
+"id": "6af7e724bb36d00909ea10eb",
+"dueAt": "2026-12-24T07:00:00.000Z",
+"slug": "perplexity-vs-google",
+"status": "scheduled"
+},
+{
+"id": "6af7e727bb36d00909ea1184",
+"dueAt": "2026-12-25T07:00:00.000Z",
+"slug": "ai-fake-citations",
+"status": "scheduled"
+},
+{
+"id": "6af7e72dd16af15d4df17abe",
+"dueAt": "2026-12-26T07:00:00.000Z",
+"slug": "gemini-vs-chatgpt",
+"status": "scheduled"
+},
+{
+"id": "6af7e7314b28296eb13567e9",
+"dueAt": "2026-12-27T07:00:00.000Z",
+"slug": "is-ai-art-stealing",
+"status": "scheduled"
+},
+{
+"id": "6aec1f107877e0eab27ae8fd",
+"dueAt": "2026-12-28T10:00:00.000Z",
+"slug": "ai-reads-error-messages",
+"status": "scheduled"
+},
+{
+"id": "6aec1fa73ddb81d2210b3c62",
+"dueAt": "2026-12-29T10:00:00.000Z",
+"slug": "recommendation-algorithms-profile",
+"status": "scheduled"
+},
+{
+"id": "6aee8e48a7751de7c9bf4d21",
+"dueAt": "2026-12-30T10:00:00.000Z",
+"slug": "spotting-deepfakes",
+"status": "scheduled"
+},
+{
+"id": "6aee8e489214322f68c6527b",
+"dueAt": "2026-12-31T10:00:00.000Z",
+"slug": "why-ai-answers-vary",
+"status": "scheduled"
+},
+{
+"id": "6aee8e5daf7e526d43f647ba",
+"dueAt": "2027-01-01T10:00:00.000Z",
+"slug": "bigger-ai-not-always-better",
+"status": "scheduled"
+},
+{
+"id": "6aee8e5fa7751de7c9bf5cf4",
+"dueAt": "2027-01-02T10:00:00.000Z",
+"slug": "voice-clone-scam-safe-word",
+"status": "scheduled"
+},
+{
+"id": "6aee8e74a7751de7c9bf62ef",
+"dueAt": "2027-01-03T10:00:00.000Z",
+"slug": "rag-explained",
+"status": "scheduled"
+},
+{
+"id": "6aee8e73229bf05daf22eafa",
+"dueAt": "2027-01-04T10:00:00.000Z",
+"slug": "how-ai-sees-images",
+"status": "scheduled"
+},
+{
+"id": "6aee8e8a229bf05daf22ed9e",
+"dueAt": "2027-01-05T10:00:00.000Z",
+"slug": "ai-summaries-miss-details",
+"status": "scheduled"
+},
+{
+"id": "6aee8e89af7e526d43f65218",
+"dueAt": "2027-01-06T10:00:00.000Z",
+"slug": "fine-tuning-vs-prompting",
+"status": "scheduled"
+},
+{
+"id": "6aeeac5d004e4879a73405e7",
+"dueAt": "2027-01-07T10:00:00.000Z",
+"slug": "ai-hallucinations",
+"status": "scheduled"
+},
+{
+"id": "6aeeac6fd6bbae6fa166037e",
+"dueAt": "2027-01-08T10:00:00.000Z",
+"slug": "does-chatgpt-remember-you",
+"status": "scheduled"
+},
+{
+"id": "6aef8391229bf05daf6f7d50",
+"dueAt": "2027-01-09T10:00:00.000Z",
+"slug": "turing-test-myth",
+"status": "scheduled"
+},
+{
+"id": "6aef839b9214322f6812b9a6",
+"dueAt": "2027-01-10T10:00:00.000Z",
+"slug": "chatgpt-training-on-chats",
+"status": "scheduled"
+},
+{
+"id": "6aef83acd6bbae6fa1aa5fd3",
+"dueAt": "2027-01-11T10:00:00.000Z",
+"slug": "ai-reasoning-not-faithful",
+"status": "scheduled"
+},
+{
+"id": "6aef83b8d6bbae6fa1aa6831",
+"dueAt": "2027-01-12T10:00:00.000Z",
+"slug": "ai-watermarks-synthid",
+"status": "scheduled"
+},
+{
+"id": "6aef83ca229bf05daf6f9be1",
+"dueAt": "2027-01-13T10:00:00.000Z",
+"slug": "face-recognition-errors",
+"status": "scheduled"
+},
+{
+"id": "6aef83d5d6bbae6fa1aa78e5",
+"dueAt": "2027-01-14T10:00:00.000Z",
+"slug": "ai-guardrails-jailbreaks",
+"status": "scheduled"
+},
+{
+"id": "6aef83e0004e4879a778cdd9",
+"dueAt": "2027-01-15T10:00:00.000Z",
+"slug": "ai-vs-machine-learning",
+"status": "scheduled"
+},
+{
+"id": "6aef83f2004e4879a778d5ea",
+"dueAt": "2027-01-16T10:00:00.000Z",
+"slug": "attention-transformers",
+"status": "scheduled"
+},
+{
+"id": "6aef83fc51492b796ef9cbe3",
+"dueAt": "2027-01-17T10:00:00.000Z",
+"slug": "system-prompt-explained",
+"status": "scheduled"
+},
+{
+"id": "6aef840c562f2e6de97aabf7",
+"dueAt": "2027-01-18T10:00:00.000Z",
+"slug": "pasting-secrets-into-ai",
+"status": "scheduled"
+},
+{
+"id": "6aef8418229bf05daf6fc007",
+"dueAt": "2027-01-19T10:00:00.000Z",
+"slug": "self-driving-levels",
+"status": "scheduled"
+},
+{
+"id": "6aef8424004e4879a778e99e",
+"dueAt": "2027-01-20T10:00:00.000Z",
+"slug": "alphafold-protein-nobel",
+"status": "scheduled"
+},
+{
+"id": "6aef843751492b796ef9deef",
+"dueAt": "2027-01-21T10:00:00.000Z",
+"slug": "eliza-effect",
+"status": "scheduled"
+},
+{
+"id": "6aef84439214322f681304f2",
+"dueAt": "2027-01-22T10:00:00.000Z",
+"slug": "deepfake-celebrity-ads",
+"status": "scheduled"
+},
+{
+"id": "6aef84549214322f68131170",
+"dueAt": "2027-01-23T10:00:00.000Z",
+"slug": "eu-ai-act-explained",
+"status": "scheduled"
+},
+{
+"id": "6aef845d9214322f681313b9",
+"dueAt": "2027-01-24T10:00:00.000Z",
+"slug": "overfitting-explained",
+"status": "scheduled"
+},
+{
+"id": "6aef8469562f2e6de97aca20",
+"dueAt": "2027-01-25T10:00:00.000Z",
+"slug": "ai-games-deep-blue-alphago",
+"status": "scheduled"
+},
+{
+"id": "6aef8479004e4879a77918e0",
+"dueAt": "2027-01-26T10:00:00.000Z",
+"slug": "mixture-of-experts",
+"status": "scheduled"
+},
+{
+"id": "6aef848551492b796efa0356",
+"dueAt": "2027-01-27T10:00:00.000Z",
+"slug": "ai-predictive-text-phone",
+"status": "scheduled"
+},
+{
+"id": "6af2da6fce343d8a0184f7fc",
+"dueAt": "2027-01-28T10:00:00.000Z",
+"slug": "ai-lost-in-the-middle",
+"status": "scheduled"
+},
+{
+"id": "6af2da7669951ef15d595066",
+"dueAt": "2027-01-29T10:00:00.000Z",
+"slug": "mcp-explained",
+"status": "scheduled"
+},
+{
+"id": "6af2da891586e43ae33ecdcb",
+"dueAt": "2027-01-30T10:00:00.000Z",
+"slug": "whisper-speech-to-text",
+"status": "scheduled"
+}
+],
+"youtube": [
+{
+"id": "6aece13c845dce9f766503af",
+"dueAt": "2026-11-14T09:00:00.000Z",
+"slug": "hidden-cost-free-ai-tools",
+"status": "scheduled"
+},
+{
+"id": "6aece144fb4f34c06a7eb850",
+"dueAt": "2026-11-15T09:00:00.000Z",
+"slug": "ai-vs-photoshop-bg-removal",
+"status": "scheduled"
+},
+{
+"id": "6aee8e48d6bbae6fa15e616b",
+"dueAt": "2026-11-16T09:00:00.000Z",
+"slug": "is-ai-conscious",
+"status": "scheduled"
+},
+{
+"id": "6aee8e48af7e526d43f63c8a",
+"dueAt": "2026-11-17T09:00:00.000Z",
+"slug": "content-credentials",
+"status": "scheduled"
+},
+{
+"id": "6aee8e47a7751de7c9bf4cd6",
+"dueAt": "2026-11-18T09:00:00.000Z",
+"slug": "ai-bad-at-maths",
+"status": "scheduled"
+},
+{
+"id": "6aee8e5f9214322f68c65f86",
+"dueAt": "2026-11-19T09:00:00.000Z",
+"slug": "no-magic-prompt",
+"status": "scheduled"
+},
+{
+"id": "6aee8e5fd6bbae6fa15e6b90",
+"dueAt": "2026-11-20T09:00:00.000Z",
+"slug": "ai-phishing-no-typos",
+"status": "scheduled"
+},
+{
+"id": "6aee8e73af7e526d43f64f12",
+"dueAt": "2026-11-21T09:00:00.000Z",
+"slug": "open-weights-vs-open-source",
+"status": "scheduled"
+},
+{
+"id": "6aee8e74a7751de7c9bf62ec",
+"dueAt": "2026-11-22T09:00:00.000Z",
+"slug": "ai-translation-limits",
+"status": "scheduled"
+},
+{
+"id": "6aee8e8aaf7e526d43f65246",
+"dueAt": "2026-11-23T09:00:00.000Z",
+"slug": "ai-code-security",
+"status": "scheduled"
+},
+{
+"id": "6aee8e89d6bbae6fa15e7507",
+"dueAt": "2026-11-24T09:00:00.000Z",
+"slug": "ai-sycophancy",
+"status": "scheduled"
+},
+{
+"id": "6aeeac63a7751de7c9c72694",
+"dueAt": "2026-11-25T09:00:00.000Z",
+"slug": "ai-knowledge-cutoff",
+"status": "scheduled"
+},
+{
+"id": "6af2d285b59b34913a666f35",
+"dueAt": "2026-11-26T09:00:00.000Z",
+"slug": "ai-benchmark-scores-inflated",
+"status": "scheduled"
+},
+{
+"id": "6aef837e562f2e6de97a5fb0",
+"dueAt": "2026-11-27T02:00:00.000Z",
+"slug": "ai-water-use",
+"status": "draft"
+},
+{
+"id": "6aef838a229bf05daf6f7853",
+"dueAt": "2026-11-27T09:00:00.000Z",
+"slug": "ai-electricity-use",
+"status": "scheduled"
+},
+{
+"id": "6aef8393004e4879a778a3e9",
+"dueAt": "2026-11-28T09:00:00.000Z",
+"slug": "ai-jobs-tasks-not-jobs",
+"status": "scheduled"
+},
+{
+"id": "6aef83a451492b796ef9a3aa",
+"dueAt": "2026-11-29T09:00:00.000Z",
+"slug": "reasoning-models-explained",
+"status": "scheduled"
+},
+{
+"id": "6aef83af229bf05daf6f85c5",
+"dueAt": "2026-11-30T09:00:00.000Z",
+"slug": "ai-art-copyright",
+"status": "scheduled"
+},
+{
+"id": "6aef83bc229bf05daf6f91c5",
+"dueAt": "2026-12-01T09:00:00.000Z",
+"slug": "ai-bias-training-data",
+"status": "scheduled"
+},
+{
+"id": "6aef83cd562f2e6de97a8b2e",
+"dueAt": "2026-12-02T09:00:00.000Z",
+"slug": "ai-model-collapse",
+"status": "scheduled"
+},
+{
+"id": "6aef83d8562f2e6de97a9166",
+"dueAt": "2026-12-03T09:00:00.000Z",
+"slug": "neural-network-not-brain",
+"status": "scheduled"
+},
+{
+"id": "6aef83eb229bf05daf6fadfe",
+"dueAt": "2026-12-04T09:00:00.000Z",
+"slug": "embeddings-explained",
+"status": "scheduled"
+},
+{
+"id": "6aef83f451492b796ef9c9a9",
+"dueAt": "2026-12-05T09:00:00.000Z",
+"slug": "how-chatbots-trained",
+"status": "scheduled"
+},
+{
+"id": "6aef83ff51492b796ef9ccd2",
+"dueAt": "2026-12-06T09:00:00.000Z",
+"slug": "diffusion-image-generators",
+"status": "scheduled"
+},
+{
+"id": "6aef841051492b796ef9d2aa",
+"dueAt": "2026-12-07T09:00:00.000Z",
+"slug": "ai-health-advice",
+"status": "scheduled"
+},
+{
+"id": "6aef841b51492b796ef9d570",
+"dueAt": "2026-12-08T09:00:00.000Z",
+"slug": "ai-weather-forecasting",
+"status": "scheduled"
+},
+{
+"id": "6aef84309214322f6812fb51",
+"dueAt": "2026-12-09T09:00:00.000Z",
+"slug": "ai-invented-1956",
+"status": "scheduled"
+},
+{
+"id": "6aef843b004e4879a778f869",
+"dueAt": "2026-12-10T09:00:00.000Z",
+"slug": "ai-fake-reviews",
+"status": "scheduled"
+},
+{
+"id": "6aef8446229bf05daf6fd6f7",
+"dueAt": "2026-12-11T09:00:00.000Z",
+"slug": "robots-txt-ai-crawlers",
+"status": "scheduled"
+},
+{
+"id": "6aef845551492b796ef9edad",
+"dueAt": "2026-12-12T09:00:00.000Z",
+"slug": "why-ai-uses-gpus",
+"status": "scheduled"
+},
+{
+"id": "6aef8461d6bbae6fa1aab88b",
+"dueAt": "2026-12-13T09:00:00.000Z",
+"slug": "agi-no-definition",
+"status": "scheduled"
+},
+{
+"id": "6aef8471562f2e6de97ad0ce",
+"dueAt": "2026-12-14T09:00:00.000Z",
+"slug": "tokens-cost-more-languages",
+"status": "scheduled"
+},
+{
+"id": "6aef847d562f2e6de97ad573",
+"dueAt": "2026-12-15T09:00:00.000Z",
+"slug": "quantisation-explained",
+"status": "scheduled"
+},
+{
+"id": "6aef8488562f2e6de97ad7e4",
+"dueAt": "2026-12-16T09:00:00.000Z",
+"slug": "ai-emergent-abilities",
+"status": "scheduled"
+},
+{
+"id": "6af2d2aed35dff5701eb08ce",
+"dueAt": "2026-12-17T09:00:00.000Z",
+"slug": "ai-mammogram-screening",
+"status": "scheduled"
+},
+{
+"id": "6af2d2c9d35dff5701eb0eca",
+"dueAt": "2026-12-18T09:00:00.000Z",
+"slug": "ai-search-citations-wrong",
+"status": "scheduled"
+},
+{
+"id": "6af2d2d0d35dff5701eb114c",
+"dueAt": "2026-12-19T09:00:00.000Z",
+"slug": "ai-math-olympiad-gold",
+"status": "scheduled"
+},
+{
+"id": "6af64fb0ba218f326367ddd6",
+"dueAt": "2026-12-20T09:00:00.000Z",
+"slug": "chatgpt-temporary-chat-private",
+"status": "scheduled"
+},
+{
+"id": "6af7e711bb36d00909ea0dc5",
+"dueAt": "2026-12-21T09:00:00.000Z",
+"slug": "ai-image-text-spelling",
+"status": "scheduled"
+},
+{
+"id": "6af7e719d16af15d4df176cc",
+"dueAt": "2026-12-22T09:00:00.000Z",
+"slug": "ai-notetaker-privacy",
+"status": "scheduled"
+},
+{
+"id": "6af7e71c81e1228421e33979",
+"dueAt": "2026-12-23T09:00:00.000Z",
+"slug": "ai-water-use",
+"status": "scheduled"
+},
+{
+"id": "6af7e723d16af15d4df178fe",
+"dueAt": "2026-12-24T09:00:00.000Z",
+"slug": "perplexity-vs-google",
+"status": "scheduled"
+},
+{
+"id": "6af7e7264b28296eb1356373",
+"dueAt": "2026-12-25T09:00:00.000Z",
+"slug": "ai-fake-citations",
+"status": "scheduled"
+},
+{
+"id": "6af7e72c4b28296eb1356478",
+"dueAt": "2026-12-26T09:00:00.000Z",
+"slug": "gemini-vs-chatgpt",
+"status": "scheduled"
+},
+{
+"id": "6af7e73081e1228421e33ccc",
+"dueAt": "2026-12-27T09:00:00.000Z",
+"slug": "is-ai-art-stealing",
+"status": "scheduled"
+},
+{
+"id": "6aece1409f2731311a67914d",
+"dueAt": "2026-12-28T09:00:00.000Z",
+"slug": "ai-reads-error-messages",
+"status": "scheduled"
+},
+{
+"id": "6aece1489f2731311a6794e2",
+"dueAt": "2026-12-29T09:00:00.000Z",
+"slug": "recommendation-algorithms-profile",
+"status": "scheduled"
+},
+{
+"id": "6aee8e48af7e526d43f63c88",
+"dueAt": "2026-12-30T09:00:00.000Z",
+"slug": "spotting-deepfakes",
+"status": "scheduled"
+},
+{
+"id": "6aee8e48004e4879a72c3853",
+"dueAt": "2026-12-31T09:00:00.000Z",
+"slug": "why-ai-answers-vary",
+"status": "scheduled"
+},
+{
+"id": "6aee8e5d004e4879a72c44dc",
+"dueAt": "2027-01-01T09:00:00.000Z",
+"slug": "bigger-ai-not-always-better",
+"status": "scheduled"
+},
+{
+"id": "6aee8e5ea7751de7c9bf5cd5",
+"dueAt": "2027-01-02T09:00:00.000Z",
+"slug": "voice-clone-scam-safe-word",
+"status": "scheduled"
+},
+{
+"id": "6aee8e74a7751de7c9bf62e9",
+"dueAt": "2027-01-03T09:00:00.000Z",
+"slug": "rag-explained",
+"status": "scheduled"
+},
+{
+"id": "6aee8e74229bf05daf22eb3d",
+"dueAt": "2027-01-04T09:00:00.000Z",
+"slug": "how-ai-sees-images",
+"status": "scheduled"
+},
+{
+"id": "6aee8e8a229bf05daf22ed7f",
+"dueAt": "2027-01-05T09:00:00.000Z",
+"slug": "ai-summaries-miss-details",
+"status": "scheduled"
+},
+{
+"id": "6aee8e89a7751de7c9bf65c7",
+"dueAt": "2027-01-06T09:00:00.000Z",
+"slug": "fine-tuning-vs-prompting",
+"status": "scheduled"
+},
+{
+"id": "6aeeac5a9214322f68cdfd90",
+"dueAt": "2027-01-07T09:00:00.000Z",
+"slug": "ai-hallucinations",
+"status": "scheduled"
+},
+{
+"id": "6aeeac6c229bf05daf2aaf4c",
+"dueAt": "2027-01-08T09:00:00.000Z",
+"slug": "does-chatgpt-remember-you",
+"status": "scheduled"
+},
+{
+"id": "6aef838e004e4879a778a2b8",
+"dueAt": "2027-01-09T09:00:00.000Z",
+"slug": "turing-test-myth",
+"status": "scheduled"
+},
+{
+"id": "6aef8399d6bbae6fa1aa542a",
+"dueAt": "2027-01-10T09:00:00.000Z",
+"slug": "chatgpt-training-on-chats",
+"status": "scheduled"
+},
+{
+"id": "6aef83aad6bbae6fa1aa5f12",
+"dueAt": "2027-01-11T09:00:00.000Z",
+"slug": "ai-reasoning-not-faithful",
+"status": "scheduled"
+},
+{
+"id": "6aef83b6562f2e6de97a7bea",
+"dueAt": "2027-01-12T09:00:00.000Z",
+"slug": "ai-watermarks-synthid",
+"status": "scheduled"
+},
+{
+"id": "6aef83c79214322f6812cf91",
+"dueAt": "2027-01-13T09:00:00.000Z",
+"slug": "face-recognition-errors",
+"status": "scheduled"
+},
+{
+"id": "6aef83d351492b796ef9ba94",
+"dueAt": "2027-01-14T09:00:00.000Z",
+"slug": "ai-guardrails-jailbreaks",
+"status": "scheduled"
+},
+{
+"id": "6aef83de229bf05daf6fa8cc",
+"dueAt": "2027-01-15T09:00:00.000Z",
+"slug": "ai-vs-machine-learning",
+"status": "scheduled"
+},
+{
+"id": "6aef83ef004e4879a778d3b5",
+"dueAt": "2027-01-16T09:00:00.000Z",
+"slug": "attention-transformers",
+"status": "scheduled"
+},
+{
+"id": "6aef83fa562f2e6de97aa1cd",
+"dueAt": "2027-01-17T09:00:00.000Z",
+"slug": "system-prompt-explained",
+"status": "scheduled"
+},
+{
+"id": "6aef840a562f2e6de97aab6e",
+"dueAt": "2027-01-18T09:00:00.000Z",
+"slug": "pasting-secrets-into-ai",
+"status": "scheduled"
+},
+{
+"id": "6aef84169214322f6812ed91",
+"dueAt": "2027-01-19T09:00:00.000Z",
+"slug": "self-driving-levels",
+"status": "scheduled"
+},
+{
+"id": "6aef8421d6bbae6fa1aa983b",
+"dueAt": "2027-01-20T09:00:00.000Z",
+"slug": "alphafold-protein-nobel",
+"status": "scheduled"
+},
+{
+"id": "6aef84359214322f6812fe26",
+"dueAt": "2027-01-21T09:00:00.000Z",
+"slug": "eliza-effect",
+"status": "scheduled"
+},
+{
+"id": "6aef8440004e4879a778fa5f",
+"dueAt": "2027-01-22T09:00:00.000Z",
+"slug": "deepfake-celebrity-ads",
+"status": "scheduled"
+},
+{
+"id": "6aef845051492b796ef9e912",
+"dueAt": "2027-01-23T09:00:00.000Z",
+"slug": "eu-ai-act-explained",
+"status": "scheduled"
+},
+{
+"id": "6aef845b51492b796ef9ef21",
+"dueAt": "2027-01-24T09:00:00.000Z",
+"slug": "overfitting-explained",
+"status": "scheduled"
+},
+{
+"id": "6aef8466d6bbae6fa1aaba01",
+"dueAt": "2027-01-25T09:00:00.000Z",
+"slug": "ai-games-deep-blue-alphago",
+"status": "scheduled"
+},
+{
+"id": "6aef8476562f2e6de97ad274",
+"dueAt": "2027-01-26T09:00:00.000Z",
+"slug": "mixture-of-experts",
+"status": "scheduled"
+},
+{
+"id": "6aef848351492b796efa02be",
+"dueAt": "2027-01-27T09:00:00.000Z",
+"slug": "ai-predictive-text-phone",
+"status": "scheduled"
+},
+{
+"id": "6af2d2abe261c09accac89dc",
+"dueAt": "2027-01-28T09:00:00.000Z",
+"slug": "ai-lost-in-the-middle",
+"status": "scheduled"
+},
+{
+"id": "6af2d2b3e261c09accac8e10",
+"dueAt": "2027-01-29T09:00:00.000Z",
+"slug": "mcp-explained",
+"status": "scheduled"
+},
+{
+"id": "6af2d2cb26f9e6aeeaf3adb7",
+"dueAt": "2027-01-30T09:00:00.000Z",
+"slug": "whisper-speech-to-text",
+"status": "scheduled"
+}
+]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "routine": "cos-fleet-reconcile",
+  "period": "2026-10-30",
+  "observed_at": "2026-10-30T07:30:00+11:00",
+  "work_id": "fleet-reconcile-daily",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Fleet reconciled across the week of missed runs: four silent-stop faults raised, the three inbox decisions rendered on the register, brief written.",
+  "artifacts": [
+    "brief-latest.md",
+    "fleet/fleet.json",
+    "cos-latest.md",
+    "decisions/REGISTER.md"
+  ],
+  "blockers": [],
+  "next_action": "cos-fleet-reconcile walks the fleet again at the next weekday fire and ages the open faults",
+  "next_check": "2026-11-02",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "8a8b7a3dd0386922d0d42446611ee79f064290a037a6656764642f4b32b4a415"
+    },
+    {
+      "path": "fleet/fleet.json",
+      "sha256": "50230dd6ee6cdcbb07c3454c741998b3f5b684c31f520d4d15c5b1a66ddbd9f5"
+    },
+    {
+      "path": "cos-latest.md",
+      "sha256": "eab02e0c0cc801663fe2a1abceb55836fd055b44411d94b12741f7f670ea7a84"
+    },
+    {
+      "path": "decisions/REGISTER.md",
+      "sha256": "15416d5c4961bca2823b1739c6295b4c6dc101478f34584729deb3d82c077350"
+    }
+  ]
+}

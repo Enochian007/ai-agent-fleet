@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "cos-decision-brief",
+  "period": "2026-W45",
+  "observed_at": "2026-11-06T16:20:53+10:00",
+  "work_id": "decision-brief-2026-W45",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Usable sourced decision brief for 2026-W45 with 3 proposed moves from this week's metrics and fleet evidence.",
+  "artifacts": [
+    "decisions/decision-2026-W45.md"
+  ],
+  "blockers": [],
+  "next_action": "Member ticks the open register rows and considers the three new proposals on decisions/decision-2026-W45.md",
+  "next_check": "2026-W46 Friday decision brief window",
+  "verified_artifacts": [
+    {
+      "path": "decisions/decision-2026-W45.md",
+      "sha256": "cf483e2cea0836dcf7bb801f7d191bbe7242e5241c80bf65a6e9f660e228a2a0"
+    }
+  ]
+}

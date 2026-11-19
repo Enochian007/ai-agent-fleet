@@ -1,0 +1,71 @@
+{
+ "last_period": "2026-11-16",
+ "started": "2026-11-16T07:45:00+10:00",
+ "progress": [
+  "0 claim",
+  "1 preflight",
+  "2 fold",
+  "3 no changes drafted",
+  "4 six 402 incidents open, no regressions",
+  "5 board consistent, inbox cursor 30",
+  "6 board written",
+  "7 brief written",
+  "8 digest written",
+  "9 archive skipped"
+ ],
+ "assumptions": [],
+ "budget_minutes_used": 6,
+ "inbox_cursor": 30,
+ "runlog_lines_read": 34,
+ "changes_resolved": [],
+ "next_card_id": "C-031",
+ "blocker_ages": {
+  "web-inventory-refresh|quantumapp has an empty GitHub remote and no Vercel project, so every code and host field is still null after two passes": {
+   "first_seen": "2026-11-03",
+   "last_seen": "2026-11-03",
+   "routine": "web-inventory-refresh"
+  },
+  "web-inventory-refresh|no web-dev routine has a run record since 2026-10-22, so the scheduled jobs may not be registered": {
+   "first_seen": "2026-11-03",
+   "last_seen": "2026-11-03",
+   "routine": "web-inventory-refresh"
+  },
+  "web-dependency-run|no project in inventory/projects.json has package_manager, production_branch and gate commands together": {
+   "first_seen": "2026-11-05",
+   "last_seen": "2026-11-05",
+   "routine": "web-dependency-run"
+  },
+  "web-weekly-report|changes/ ledger not present (owner web-fix-runner)": {
+   "first_seen": "2026-11-06",
+   "last_seen": "2026-11-06",
+   "routine": "web-weekly-report"
+  },
+  "web-weekly-report|deps/ ledger not present (owner web-dependency-run)": {
+   "first_seen": "2026-11-06",
+   "last_seen": "2026-11-06",
+   "routine": "web-weekly-report"
+  },
+  "web-site-sweep|no browser.headless route, console errors and render perf not measured": {
+   "first_seen": "2026-11-09",
+   "last_seen": "2026-11-13",
+   "routine": "web-site-sweep"
+  },
+  "web-site-sweep|quantumapp declares no public paths or log surfaces": {
+   "first_seen": "2026-11-09",
+   "last_seen": "2026-11-13",
+   "routine": "web-site-sweep"
+  }
+ },
+ "assumptions_seen": [
+  "capacity of three cards a day, policy/budgets.md names hours but no card count",
+  "C-023 arrived in board/inbox.jsonl already closed (member-action, done 2026-11-04) on the member approval relayed by the Chief of Staff, with evidence/2026-11-04-c003/DEPLOY-RECORD.md; folded as ticked, untick it to reopen",
+  "C-001 to C-015 parked on the member note under C-022 in board/REVIEW-BOARD.md",
+  "C-030 waits for web-inventory-refresh although its project ai-myths-media is not yet in inventory/projects.json"
+ ],
+ "incident_verdicts": {},
+ "expiry_warned": {},
+ "archive_last_run": "2026-11-05",
+ "last_run_end": "2026-11-16T07:52:00+10:00",
+ "capacity_default_recorded": true,
+ "kit_news_seen_on": "2026-11-02"
+}

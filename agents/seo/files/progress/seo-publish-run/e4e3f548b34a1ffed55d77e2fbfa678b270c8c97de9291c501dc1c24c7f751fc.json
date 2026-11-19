@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "routine": "seo-publish-run",
+  "period": "2026-11-06",
+  "observed_at": "2026-11-06T09:19:30+10:00",
+  "work_id": "publish-queue-2026-11-06",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "No ready article draft in content/drafts.jsonl; all three properties still have publish_route n/a and RELEASES.md has no publish row, so nothing was published.",
+  "artifacts": [],
+  "blockers": [],
+  "next_action": "seo-draft-run produces a ready article draft once a property has an article route and Dan releases publishing in RELEASES.md",
+  "next_check": "next weekday publish window",
+  "verified_artifacts": []
+}

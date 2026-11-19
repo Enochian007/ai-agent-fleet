@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "sales-first-touch-drafts",
+  "period": "2026-11-06",
+  "observed_at": "2026-11-06T08:41:40+10:00",
+  "work_id": "first-touch-2026-11-06",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Three first-touch drafts queued in queue/2026-11-06-first-touch.md; mailbox phase skipped because strategy/accounts.md ## Mailbox is n/a (not settled).",
+  "artifacts": [
+    "queue/2026-11-06-first-touch.md"
+  ],
+  "blockers": [],
+  "next_action": "Member reads queue/2026-11-06-first-touch.md, edits if wanted, sends by hand; desk standup ticks tomorrow.",
+  "next_check": "2026-11-07",
+  "verified_artifacts": [
+    {
+      "path": "queue/2026-11-06-first-touch.md",
+      "sha256": "f889609a9d8505d7d1c39a2334e7b186b7720212bfda5baa7dc90c091f578b6e"
+    }
+  ]
+}

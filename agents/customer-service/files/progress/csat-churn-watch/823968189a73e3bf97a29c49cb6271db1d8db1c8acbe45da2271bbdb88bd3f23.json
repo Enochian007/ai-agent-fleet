@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "routine": "csat-churn-watch",
+  "period": "2026-11-03",
+  "observed_at": "2026-11-03T09:31:00+10:00",
+  "work_id": "churn-watch-daily-monitor",
+  "expected": true,
+  "delivery": "quiet",
+  "business": "unknown",
+  "summary": "First churn watch run. Ticket ledger is empty and the inbox sweep has recorded 2 of 8 scheduled fires, so no flag can honestly be raised; digest written naming the gap and the untestable wires.",
+  "artifacts": [
+    "risk/at-risk-latest.md"
+  ],
+  "blockers": [
+    {
+      "key": "csat-churn-watch:sweep-coverage",
+      "step": "Step 2 new flags",
+      "kind": "dependency",
+      "owner": "csat-inbox-sweep",
+      "evidence": "runlog.jsonl shows 2 csat-inbox-sweep records since 2026-10-23; tickets/tickets.jsonl has 0 lines",
+      "verified_at": "2026-11-03T09:30:00+10:00",
+      "next_action": "csat-inbox-sweep fills the ledger once a support mailbox is connected",
+      "next_check": "2026-11-04"
+    }
+  ],
+  "next_action": "Rerun wires next weekday once the ledger has tickets; owner csat-churn-watch",
+  "next_check": "2026-11-04",
+  "verified_artifacts": [
+    {
+      "path": "risk/at-risk-latest.md",
+      "sha256": "e1e0ec8d59731999f54828f8cf8feb260912bb88eace2679c5a0e8ae93c32066"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "last_period": "2026-W46",
+  "started": "2026-11-13T16:09:45+10:00",
+  "progress": [
+    "guard-run",
+    "state-reset",
+    "inputs-read",
+    "window-set",
+    "working-table-empty",
+    "dead-week-scored",
+    "landing-check-skipped",
+    "change-list-written",
+    "cards-deduped-no-new",
+    "archive-swept-none-due",
+    "state-final"
+  ],
+  "assumptions": [
+    "shipped movement_threshold taken as 3 units and 20 percent, and evidence_floor as 5 reporting days, because plan/guardrails.md ## Change list settings is empty (same defaults ads-account-read records when the section is absent)",
+    "no research card filed for missing metrics/daily.jsonl because board C-002 already owns that definition of done",
+    "no research card filed for unresolved ceiling because board C-006 already owns that definition of done",
+    "landing page check skipped: no scale or test line sends spend to a landing URL, and plan/offer.md Landing URL is unresolved",
+    "window_days 6.995 versus last_window_days 4.68, a difference of more than one day, but no measured totals were compared; last window cells stay baseline week because last_values is empty"
+  ],
+  "budget_minutes_used": 2,
+  "last_values": {},
+  "sources": {
+    "spend:account": "n/a (metrics/daily.jsonl absent)",
+    "results:account": "n/a (metrics/daily.jsonl absent)",
+    "cost_per_result:account": "n/a (metrics/daily.jsonl absent)"
+  },
+  "window_start": "2026-11-06T16:16:36+10:00",
+  "window_end": "2026-11-13T16:09:45+10:00",
+  "window_days": 6.995,
+  "last_window_end": "2026-11-13T16:09:45+10:00",
+  "last_window_days": 6.995,
+  "proposed": {},
+  "applied_outcomes": {},
+  "killed": [
+    {
+      "week": "2026-W45",
+      "call": "nothing yet, 0 weeks of data",
+      "basis": "no metrics rows in window"
+    },
+    {
+      "week": "2026-W46",
+      "call": "unchanged from 2026-W45, no new evidence",
+      "basis": "no metrics rows in window, weeks_scored still 0"
+    }
+  ],
+  "scaled": [
+    {
+      "week": "2026-W45",
+      "call": "nothing yet, 0 weeks of data",
+      "basis": "no metrics rows in window"
+    },
+    {
+      "week": "2026-W46",
+      "call": "unchanged from 2026-W45, no new evidence",
+      "basis": "no metrics rows in window, weeks_scored still 0"
+    }
+  ],
+  "cards_filed": [],
+  "proof_appended": [],
+  "movement_threshold": {
+    "units": 3,
+    "percent": 20
+  },
+  "evidence_floor": {
+    "reporting_days": 5
+  },
+  "weeks_scored": 0,
+  "archive_last_run": "2026-W46"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "cos-fault-dossier",
+  "period": "2026-11-13",
+  "observed_at": "2026-11-13T05:01:00.000Z",
+  "work_id": "fleet-fault-diagnosis",
+  "expected": true,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "Wrote a dossier for customer-service-employee csat-inbox-sweep silent-stop, open since 2026-11-09, read from fleet/fleet.json generated 2026-11-13. Likely cause: scheduled jobs not registered; fix is a registration, no correction line.",
+  "artifacts": [
+    "dossiers/dossier-customer-service-employee--csat-inbox-sweep--silent-stop.md"
+  ],
+  "blockers": [],
+  "next_action": "member registers the csat jobs from schedule-commands.txt; next run re-checks for a new record",
+  "next_check": "2026-11-16",
+  "verified_artifacts": [
+    {
+      "path": "dossiers/dossier-customer-service-employee--csat-inbox-sweep--silent-stop.md",
+      "sha256": "9b7bd7509b1ec5692a0b8c9d3970aa87faaeb3acb8725fcfc065e9f426ff2a70"
+    }
+  ]
+}

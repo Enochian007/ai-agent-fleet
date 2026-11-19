@@ -1,0 +1,155 @@
+{
+  "last_period": "2026-W45",
+  "started": "2026-11-06T16:24:59+10:00",
+  "progress": [
+    "step-1",
+    "step-2",
+    "step-3",
+    "step-4",
+    "step-5",
+    "step-6",
+    "step-7",
+    "step-8",
+    "step-9",
+    "step-11"
+  ],
+  "recipes": [],
+  "assumptions": [
+    "first run: scoring window starts at local Monday midnight of 2026-W45 because last_window_end was absent",
+    "counted replies against the window their send falls in",
+    "status queued on prospects counts as qualified or later",
+    "kill and scale are nothing yet: 1 window and 0 sends give no reply evidence for a call",
+    "no kill/scale cards filed because the call is nothing yet, not an actionable change"
+  ],
+  "budget_minutes_used": 1,
+  "window_start": "2026-11-02T00:00:00+10:00",
+  "window_end": "2026-11-06T16:24:59+10:00",
+  "window_days": 4.68,
+  "last_window_end": "2026-11-06T16:24:59+10:00",
+  "last_window_days": 4.68,
+  "weeks_scored": 1,
+  "last_values": {
+    "qualified": 12,
+    "disqualified": 2,
+    "drafted": 11,
+    "sent": 0,
+    "replies_this_window": 0,
+    "opted_out": 0,
+    "dropped": 3,
+    "drafts_still_queued": 11,
+    "contacts_added": 12,
+    "cards_closed": 1,
+    "cards_open": 4,
+    "segment_1_qualified": 6,
+    "segment_2_qualified": 6
+  },
+  "sources": {
+    "qualified": "crm/prospects.jsonl",
+    "disqualified": "crm/prospects.jsonl",
+    "drafted": "crm/contacted.jsonl",
+    "sent": "crm/contacted.jsonl",
+    "replies": "crm/contacted.jsonl",
+    "opted_out": "crm/contacted.jsonl",
+    "dropped": "crm/contacted.jsonl",
+    "drafts_still_queued": "crm/contacted.jsonl",
+    "contacts_added": "crm/contacts.csv",
+    "cards_closed": "pipeline/pipeline.json",
+    "cards_open": "pipeline/pipeline.json"
+  },
+  "recipes_checked": [],
+  "killed": [
+    {
+      "period": "2026-W45",
+      "call": "nothing yet",
+      "basis": "1 windows of data and 0 sends"
+    }
+  ],
+  "scaled": [
+    {
+      "period": "2026-W45",
+      "call": "nothing yet",
+      "basis": "1 windows of data and 0 sends"
+    }
+  ],
+  "cards_filed": [],
+  "proof_appended": [],
+  "malformed_lines": {
+    "crm/prospects.jsonl": 0,
+    "crm/contacted.jsonl": 0,
+    "runlog.jsonl": 0,
+    "pipeline/inbox.jsonl": 0
+  },
+  "movement_threshold": {
+    "units": 3,
+    "percent": 20
+  },
+  "rate_floor": 30,
+  "archive_last_run": "2026-W45",
+  "numbers_full": {
+    "qualified": 12,
+    "disqualified": 2,
+    "drafted": 11,
+    "sent": 0,
+    "replies_this_window": 0,
+    "replies_prior_four": null,
+    "reply_rate": "n/a (below the rate floor, 0 of 30 sent)",
+    "opted_out": 0,
+    "dropped": 3,
+    "drafts_still_queued": 11,
+    "contacts_added": 12,
+    "cards_closed": 1,
+    "cards_open": 4,
+    "by_segment": {
+      "segment-1": {
+        "q": 6,
+        "d": 8,
+        "s": 0,
+        "r": 0
+      },
+      "segment-2": {
+        "q": 6,
+        "d": 3,
+        "s": 0,
+        "r": 0
+      }
+    },
+    "by_test": {
+      "role-fit": {
+        "q": 12,
+        "d": 8,
+        "s": 0,
+        "r": 0
+      },
+      "practice-fit": {
+        "q": 12,
+        "d": 8,
+        "s": 0,
+        "r": 0
+      },
+      "business-contact": {
+        "q": 8,
+        "d": 8,
+        "s": 0,
+        "r": 0
+      },
+      "no-casting-tool": {
+        "q": 10,
+        "d": 6,
+        "s": 0,
+        "r": 0
+      },
+      "no-ai-objection": {
+        "q": 11,
+        "d": 7,
+        "s": 0,
+        "r": 0
+      },
+      "active-recently": {
+        "q": 4,
+        "d": 4,
+        "s": 0,
+        "r": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "routine": "ads-change-list",
+  "period": "2026-W46",
+  "observed_at": "2026-11-13T16:12:04+10:00",
+  "work_id": "change-list-2026-W46",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Friday change list for 2026-W46 written as a dead week: metrics/daily.jsonl is still absent, so no account figure was scored. Kill, scale and test remain unchanged from 2026-W45 with no new evidence. Existing board cards C-002 and C-006 already cover the missing account read and unresolved ceiling.",
+  "artifacts": [
+    "changes/change-list-2026-W46.md"
+  ],
+  "blockers": [
+    {
+      "key": "metrics-ledger-absent",
+      "step": "score-week",
+      "kind": "input",
+      "owner": "ads-account-read",
+      "evidence": "metrics/ folder empty; state/ads-account-read.json last_read_date null; C-002 still open and blocked",
+      "verified_at": "2026-11-13T16:12:04+10:00",
+      "next_action": "ads-account-read needs a reachable ad account before any figure can be scored",
+      "next_check": "next weekday ads-account-read period"
+    }
+  ],
+  "next_action": "Member connects an ad account (or signs one in) so ads-account-read can fill metrics/daily.jsonl; standup names this change list path on Monday",
+  "next_check": "2026-W47 Friday ads-change-list"
+}

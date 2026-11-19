@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "routine": "seo-publish-run",
+  "period": "2026-11-04",
+  "observed_at": "2026-11-04T09:19:03+10:00",
+  "work_id": "publish-queue",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unknown",
+  "summary": "content/drafts.jsonl holds no ready line; today's draft run produced a technical change brief for C-003 (not an article), so there is nothing to publish.",
+  "artifacts": [],
+  "blockers": [],
+  "next_action": "seo-draft-run writes a ready article draft; next publish run takes it",
+  "next_check": "2026-11-05",
+  "verified_artifacts": []
+}

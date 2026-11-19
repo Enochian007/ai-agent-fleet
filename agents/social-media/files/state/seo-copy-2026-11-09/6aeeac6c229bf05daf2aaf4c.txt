@@ -1,0 +1,19 @@
+Does ChatGPT remember you? Within one chat it sees the conversation so far, and some assistants have a memory feature that can save details across chats.
+
+You can usually view, delete or turn off memories in settings, or use a temporary chat. Memory is separate from whether chats are used for training, so check both.
+
+Does ChatGPT remember everything you've ever told it? It depends on your settings.
+
+Within one chat, the model uses the conversation so far, subject to context limits. New chats may also use saved memories or relevant past chats when those features are enabled. 
+
+1) memory can save useful details across chats, but it doesn't remember every detail. Review what is saved before relying on it.
+2) temporary chats don't create memories, but personalised ones can use existing memories. Choose Unpersonalized to avoid that. Safety exceptions can still apply.
+3) you can review, delete or turn off memories in settings. Model training is a separate setting, so check both controls.
+
+Check what it remembers, and clear what you don't want kept.
+
+Sources:
+• OpenAI Help Center, Memory FAQ: https://help.openai.com/en/articles/8590148-memory-faq
+• OpenAI Help Center, Temporary Chat FAQ: https://help.openai.com/en/articles/8914046-temporary-chat-faq
+
+#Shorts #ChatGPT #AI #Privacy #Tech

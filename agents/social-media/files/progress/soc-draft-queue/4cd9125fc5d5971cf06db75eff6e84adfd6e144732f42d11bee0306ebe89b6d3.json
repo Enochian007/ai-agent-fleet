@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "soc-draft-queue",
+  "period": "2026-11-16",
+  "observed_at": "2026-11-16T09:31:00+10:00",
+  "work_id": "dev-slot-S-017",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Drafted tomorrow's DEV slot S-017 (p-1) as a short note pointing at the I Ching Oracle AI post; link fetched 200 today and copy-check passed on body and entry. No new material, so it is thin by design.",
+  "artifacts": [
+    "queue/2026-11-16-dev.md"
+  ],
+  "blockers": [],
+  "next_action": "soc-calendar-standup reads the hold box tomorrow; DEV is not on the publish allow list so nothing goes out automatically",
+  "next_check": "2026-11-17",
+  "verified_artifacts": [
+    {
+      "path": "queue/2026-11-16-dev.md",
+      "sha256": "d393051d774f0d7c8cfb1f963c6f1a3dc08ba9642bd52d3778efc51777cedb00"
+    }
+  ]
+}

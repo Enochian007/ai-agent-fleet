@@ -1,0 +1,22 @@
+{
+  "recorded_at": "2026-11-09T07:35:05+10:00",
+  "target": "https://www.tiktok.com/@aimyths.explained/video/7705587807045029141",
+  "target_duration_seconds_reported": 239.5,
+  "target_posted_brisbane_reported": "2026-11-08T10:16:00+10:00",
+  "status": "topic strongly matched, exact upload identity unconfirmed; proposed copy not posted",
+  "candidate_topic": "How recommendation algorithms profile you",
+  "script": "/workspace/shorts/recommendation-algorithms-profile/script.json",
+  "render": "/workspace/shorts/recommendation-algorithms-profile/render/scenes.py",
+  "source_copy": "/workspace/shorts/recommendation-algorithms-profile/publish/post-copy.md",
+  "matching_evidence": [
+    "render/scenes.py lines 23-24 contain IT WATCHES YOU and WATCH TIME verbatim",
+    "script.json sentence 1 contains algorithm built your profile",
+    "script.json sentence 3 contains How long you watch"
+  ],
+  "limitation": "Local final-short.mp4 duration is 47.167 seconds (ffprobe), not reported upload duration 239.5 seconds. No exact match for INSIGHT 1 found in topic file. Could be a longer compilation or altered upload; not verified from full video.",
+  "suggested_title": "How your feed profiles you",
+  "suggested_caption": "Watch time, replays, skips, likes and shares help shape your recommendations. Your feed can also draw on what similar viewers watch and test new topics. Each platform weighs these signals differently.",
+  "original_tiktok_caption": "You watched ONE cat video and now your whole feed is cats \ud83d\udc31 Here's how the algorithm profiled you. #AI #algorithm #fyp #techtok #learnontiktok",
+  "copy_path": "/workspace/social-media-employee/queue/2026-11-09-missing-caption-proposed.txt",
+  "external_actions": []
+}

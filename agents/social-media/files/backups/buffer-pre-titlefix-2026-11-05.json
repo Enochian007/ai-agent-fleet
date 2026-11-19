@@ -1,0 +1,279 @@
+{
+ "taken_at": "2026-11-05 ~17:25 AEST",
+ "posts": [
+  {
+   "id": "6aec1e4f7877e0eab27aae14",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "status": "draft",
+   "text": "Want ChatGPT Excel formulas? Ask AI to write the formula or script — don't let it rewrite your cell values.\nTest on a 10-row copy first, then save as a macro/Office Script so next week is one click.\n\nPasting your data into a chatbot and asking it to \"fix it\" is risky: a language model can quietly change or drop values while rewriting a table.\n\n1) Ask for a formula, not an answer: describe your columns and have the AI write the formula or script that does the clean-up.\n2) Test it on a copy: run it on ten rows you've checked by hand before trusting it on ten thousand.\n3) Save it and reuse it: Google Sheets macros/Apps Script and Excel's Office Scripts or macros can rerun the same steps, so next week it's one click.\n\nLet AI write the rules, and let the spreadsheet do the maths.\n\nThe spreadsheet and numbers in this video are made up for illustration.\n\nSources:\n• Google Docs Editors Help, Automate tasks in Google Sheets (macros): https://support.google.com/docs/answer/7665004\n• Microsoft Learn, Office Scripts in Excel: https://learn.microsoft.com/en-us/office/dev/scripts/overview/excel\n\n#Shorts #AI #Excel #GoogleSheets #Productivity #ChatGPT",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "dueAt": "2026-12-03T09:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:12:31.609Z",
+   "updatedAt": "2026-11-05T07:21:15.770Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/ai-spreadsheet-automation-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/SbxA0oc4u4RhC1v0YH_cdCbfvZ2xRZHDguxNLXmjEL0?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Fai-spreadsheet-automation-final.mp4",
+     "video": {
+      "durationMs": 46167,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#Shorts",
+      "indices": [
+       1099,
+       1106
+      ],
+      "text": "#Shorts",
+      "url": "https://www.youtube.com/hashtag/Shorts"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       1107,
+       1110
+      ],
+      "text": "#AI",
+      "url": "https://www.youtube.com/hashtag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Excel",
+      "indices": [
+       1111,
+       1117
+      ],
+      "text": "#Excel",
+      "url": "https://www.youtube.com/hashtag/Excel"
+     },
+     {
+      "type": "hashtag",
+      "content": "#GoogleSheets",
+      "indices": [
+       1118,
+       1131
+      ],
+      "text": "#GoogleSheets",
+      "url": "https://www.youtube.com/hashtag/GoogleSheets"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Productivity",
+      "indices": [
+       1132,
+       1145
+      ],
+      "text": "#Productivity",
+      "url": "https://www.youtube.com/hashtag/Productivity"
+     },
+     {
+      "type": "hashtag",
+      "content": "#ChatGPT",
+      "indices": [
+       1146,
+       1154
+      ],
+      "text": "#ChatGPT",
+      "url": "https://www.youtube.com/hashtag/ChatGPT"
+     }
+    ],
+    "title": "Stop Letting AI Edit Your Spreadsheet Data 📊 #Shorts",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+     "categoryId": "28",
+     "title": "Science & Technology"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  },
+  {
+   "id": "6aec1fa7660b2991f1569baf",
+   "allowedActions": [
+    "addPostToQueue",
+    "publishPostNow",
+    "updatePost",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink"
+   ],
+   "status": "draft",
+   "text": "Watch one cat video and suddenly your feed is all cats. Usually your phone doesn't need to listen to you; your behaviour says plenty.\n\n1) It watches what you do: watch time, replays, skips, likes and shares are all signals. TikTok says finishing a longer video is a strong signal of interest.\n2) It compares you to others: if people with similar viewing liked other videos, those get suggested to you next.\n3) It keeps testing: feeds mix in new topics to diversify recommendations, and whatever holds your attention gets more space.\n\nWant a different feed? Search for what you want, tap \"Not interested\", and clear or pause your watch history.\n\nThe feed grid in this video is illustrative. Each platform weights signals differently.\n\nSources:\n• TikTok Newsroom, How TikTok recommends videos #ForYou: https://newsroom.tiktok.com/en-us/how-tiktok-recommends-videos-for-you\n• TikTok Support, How TikTok recommends content (similar users, diversification): https://support.tiktok.com/en/using-tiktok/exploring-videos/how-tiktok-recommends-content\n• YouTube Help, View, delete, or pause watch history: https://support.google.com/youtube/answer/95725\n\n#Shorts #AI #Algorithm #SocialMedia #Tech",
+   "channelId": "6aebeb63e29c69a171683188",
+   "channelService": "youtube",
+   "dueAt": "2026-12-13T09:00:00.000Z",
+   "sentAt": null,
+   "schedulingType": "automatic",
+   "shareMode": "customScheduled",
+   "sharedNow": false,
+   "isCustomScheduled": true,
+   "createdAt": "2026-11-05T06:18:15.470Z",
+   "updatedAt": "2026-11-05T06:18:15.492Z",
+   "tags": [],
+   "assets": [
+    {
+     "__typename": "VideoAsset",
+     "id": null,
+     "type": "video",
+     "mimeType": "video/mp4",
+     "source": "https://cevad0jun3fptydo.public.blob.vercel-storage.com/shorts/recommendation-algorithms-profile-final.mp4",
+     "thumbnail": "https://images.buffer.com/thumbnail/wR-QdKPMoCkPq2mBeOc5awyw93YGsFk2pJdGL00-3qE?url=https%3A%2F%2Fcevad0jun3fptydo.public.blob.vercel-storage.com%2Fshorts%2Frecommendation-algorithms-profile-final.mp4",
+     "video": {
+      "durationMs": 47167,
+      "containerFormat": null,
+      "videoCodec": null,
+      "frameRate": null,
+      "title": "Untitled Video",
+      "thumbnailOffset": null
+     }
+    }
+   ],
+   "error": null,
+   "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+     {
+      "type": "hashtag",
+      "content": "#ForYou",
+      "indices": [
+       791,
+       798
+      ],
+      "text": "#ForYou",
+      "url": "https://www.youtube.com/hashtag/ForYou"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Shorts",
+      "indices": [
+       1146,
+       1153
+      ],
+      "text": "#Shorts",
+      "url": "https://www.youtube.com/hashtag/Shorts"
+     },
+     {
+      "type": "hashtag",
+      "content": "#AI",
+      "indices": [
+       1154,
+       1157
+      ],
+      "text": "#AI",
+      "url": "https://www.youtube.com/hashtag/AI"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Algorithm",
+      "indices": [
+       1158,
+       1168
+      ],
+      "text": "#Algorithm",
+      "url": "https://www.youtube.com/hashtag/Algorithm"
+     },
+     {
+      "type": "hashtag",
+      "content": "#SocialMedia",
+      "indices": [
+       1169,
+       1181
+      ],
+      "text": "#SocialMedia",
+      "url": "https://www.youtube.com/hashtag/SocialMedia"
+     },
+     {
+      "type": "hashtag",
+      "content": "#Tech",
+      "indices": [
+       1182,
+       1187
+      ],
+      "text": "#Tech",
+      "url": "https://www.youtube.com/hashtag/Tech"
+     }
+    ],
+    "title": "How Your Feed Built a Profile of You 🐱 #Shorts",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+     "categoryId": "28",
+     "title": "Science & Technology"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": true
+   },
+   "ideaId": null,
+   "via": "buffer",
+   "externalLink": null,
+   "notificationStatus": null,
+   "author": {
+    "id": "6aebe432d3906cc5bde2b5df",
+    "email": "dcmc9900@gmail.com",
+    "avatar": "https://www.gravatar.com/avatar/ca2f2804bbc5f7f644ed77b4060ffd62?d=https%3A%2F%2Fs3.amazonaws.com%2Fbuffer-ui%2FDefault%2BAvatar.png",
+    "isDeleted": false,
+    "name": "dcmc9900"
+   },
+   "notes": []
+  }
+ ]
+}

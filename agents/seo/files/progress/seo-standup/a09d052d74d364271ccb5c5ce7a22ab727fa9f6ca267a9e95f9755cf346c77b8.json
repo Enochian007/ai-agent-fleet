@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "routine": "seo-standup",
+  "period": "2026-11-10",
+  "observed_at": "2026-11-10T07:50:00+10:00",
+  "work_id": "morning-brief-2026-11-10",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Board reconciled against the 2026-11-09 route rejection and I Ching hold; C-013 marked blocked, no draft card chosen, brief states why",
+  "artifacts": [
+    "brief-latest.md",
+    "board/board.json",
+    "board/WORK-BOARD.md",
+    "seo-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "member answers C-012 buyer questions; seo-calendar-refill runs 2026-11-11",
+  "next_check": "2026-11-11",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "e0c79706555456e91a45504fc452225b31639c376daff6e170d7274ffefd93f5"
+    },
+    {
+      "path": "board/board.json",
+      "sha256": "93bfc7d59ad95be73e9d40cb905865f99e485b7d37b064e0d87d2a6d5550cbc2"
+    },
+    {
+      "path": "board/WORK-BOARD.md",
+      "sha256": "3a5348bf9eb80a06a7f6d2a80b31a88efcd328304337bfab452cef1a0eea7388"
+    },
+    {
+      "path": "seo-latest.md",
+      "sha256": "0b66404ae8f1d3aa083334b6263d67c3c62d0212a2580b08b4dc0528eed01138"
+    }
+  ]
+}

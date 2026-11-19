@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "routine": "ads-desk-standup",
+  "period": "2026-11-16",
+  "observed_at": "2026-11-16T07:51:30+10:00",
+  "work_id": "daily-de<ask the user for …>",
+  "expected": true,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "Board and brief reconciled; no ticks, no new inbox cards and no metrics row for 2026-11-15; waiting on offer, account, ceiling and cap. Friday studio, build-desk and week 2026-W46 change-list records folded. Work-cycle delivery remains stalled.",
+  "artifacts": [
+    "brief-latest.md",
+    "board/board.json",
+    "ads-latest.md",
+    "operating-summary.md"
+  ],
+  "blockers": [
+    {
+      "key": "no-ad-account",
+      "step": "account read",
+      "kind": "input",
+      "owner": "member",
+      "evidence": "runlog.jsonl line 40",
+      "verified_at": "2026-11-16T07:51:30+10:00",
+      "next_action": "Member names the offer, landing page and ad account, and sets ceiling and cap",
+      "next_check": "2026-11-17"
+    }
+  ],
+  "next_action": "Fold ticks and new run records on the next weekday",
+  "next_check": "2026-11-17",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "04593dce00d20d36e3c56804b4e8d27e9ceffa8449622e67f87b1fbf7d0291e2"
+    },
+    {
+      "path": "board/board.json",
+      "sha256": "1c529be2b15d355ad75a27b236591e19f6ca6f1f085df8b8f3bb8eedc44b473d"
+    },
+    {
+      "path": "ads-latest.md",
+      "sha256": "44a1095ddfff405c0bac7006d555ffb628db5fdc42e256046841d05cbf9d063d"
+    },
+    {
+      "path": "operating-summary.md",
+      "sha256": "a5ce014cc5f0051d0ed835a89b39a4b93fcc28ad5f79884c8df0970fd6e3e256"
+    }
+  ]
+}

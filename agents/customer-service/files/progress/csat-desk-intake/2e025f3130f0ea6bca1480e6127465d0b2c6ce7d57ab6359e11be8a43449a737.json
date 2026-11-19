@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "routine": "csat-desk-intake",
+  "period": "2026-11",
+  "observed_at": "2026-11-02T13:50:19+10:00",
+  "work_id": "monthly-pass-2026-11",
+  "expected": true,
+  "delivery": "advanced",
+  "business": "unmeasured",
+  "summary": "Monthly pass: product file now records the two live web apps with a hold note; public channels re-tested and still quiet; kit current.",
+  "artifacts": [
+    "strategy/product.md",
+    "strategy/CHANGELOG.md"
+  ],
+  "blockers": [
+    {
+      "key": "support-mailbox-unresolved",
+      "step": "B3",
+      "kind": "input",
+      "owner": "member",
+      "evidence": "strategy/channels.md#support-mailbox",
+      "verified_at": "2026-11-02T13:50:19+10:00",
+      "next_action": "Dan names a support mailbox by name",
+      "next_check": "2026-12 monthly pass"
+    }
+  ],
+  "next_action": "csat-desk-standup surfaces the change; Dan confirms severity rules",
+  "next_check": "2026-12 first weekday",
+  "verified_artifacts": [
+    {
+      "path": "strategy/product.md",
+      "sha256": "227a86bd71b8e64c665932717018b973937a2b71f7abed017a99d2c6accc9561"
+    },
+    {
+      "path": "strategy/CHANGELOG.md",
+      "sha256": "61ffce3344bd48151d84c9cf4c00502984e87c405f7e6676e78929a57dce042c"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "routine": "cos-fault-dossier",
+  "period": "2026-11-04",
+  "observed_at": "2026-11-04T04:52:54.131Z",
+  "work_id": "fleet-fault-diagnosis",
+  "expected": false,
+  "delivery": "quiet",
+  "business": "unmeasured",
+  "summary": "One open fault on the fleet (web-dev-employee web-weekly-report silent-stop, open since 2026-11-02, read from fleet/fleet.json generated 2026-11-04). It is a weekly routine still younger than one full period, so no dossier is due; no other open fault.",
+  "artifacts": [],
+  "blockers": [],
+  "next_action": "cos-fault-dossier re-checks web-weekly-report after its Friday 2026-11-06 fire",
+  "next_check": "2026-11-05",
+  "verified_artifacts": []
+}

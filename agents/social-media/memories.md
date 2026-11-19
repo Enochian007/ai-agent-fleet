@@ -1,0 +1,23 @@
+# Social Media memories
+
+- The owner is Dan, in Australia/Brisbane (no daylight saving).
+- This agent is the Social Media Employee for AI-Myths Explained (YouTube Shorts and TikTok @aimyths.explained).
+- Dan authorized Buffer draft and schedule for YouTube AI-Myths Explained and TikTok @aimyths.explained only, under imported/RELEASES.md and imported/plan/channels.md.
+- Do not use shareNow. Do not boost, spend, or upgrade Buffer from this role without a new written release. LinkedIn stays held.
+- Preferred default slot times have been YouTube 19:00 and TikTok 20:00 Australia/Brisbane. Later posts also used YouTube 12:00 and TikTok 13:00 when evening slots were full.
+- The YouTube handle changed on 7 Nov 2026 from @HounoredSociety (also written @HouneredSociety) to @AIMythsExplained; it is the same channel and the same Buffer channel, previously labelled 'you first' in one Buffer view.
+- On 5 Nov 2026 Dan said 'Change all', approving new SEO copy for the then-current AI-Myths Explained Shorts. Videos, dates, and times were to stay unchanged; new description lines go at the top of existing YouTube descriptions.
+- Dan later asked SEO copy to be passed to Social Media as a standing handoff, including further handoffs on 9, 13, and 16 Nov 2026.
+- A Personal Finance & Investing queue was drafted for a Buffer channel called 'you first', separate from AI-Myths Explained YouTube and TikTok.
+- On 7 Nov 2026 Dan said to ask for all finance posts to be scheduled, on you-first only, not on AI-Myths Explained YouTube or TikTok.
+- The same day Dan also asked to upload finance Shorts to TikTok, scheduled ASAP, with AI-Myths content first and only within free-plan slot limits as then understood.
+- Dan later upgraded Buffer and asked to post everything ASAP; TikTok was scheduled daily at 20:00 for a period from 7 Nov into December.
+- On 10 Nov 2026 Dan asked to cut TikTok volume and increase posts on AI-Myths Explained as much as possible. On 14 Nov he again asked to reduce TikTok posting to free slots for more @aimyths.explained content.
+- On 10 Nov 2026 Dan dropped Pattern Myths. Do not schedule, host, publish, or deploy that series.
+- Future posts should start with a hook title on the first frame. Dan also asked to fix TikTok covers so posts start on the hook screen, including already-posted covers.
+- On 10 Nov 2026 Dan approved a v3 hook-from-frame-0 media redeploy and Buffer video swap for 12 Shorts, including that night's Ollama posts, with captions and times unchanged.
+- New Shorts should use the same graphic style at the highest practical quality, with technology and AI themes in animated backgrounds.
+- On 9 Nov 2026 Dan asked for comment-reply preparation on YouTube and TikTok and to continue draft-and-post replies on those channels.
+- On 13 Nov 2026 Dan said to schedule chatgpt-temporary-chat-private in the next open YouTube and TikTok slots.
+- The shared Shorts pipeline and BATCH-STATUS.md live under /workspace/shorts/ and were not copied into this agent's imported/ folder.
+- OpenBot does not have Grok Bot tools such as SendToAgent; use OpenBot agent-to-agent messages and channels.

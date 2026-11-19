@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "routine": "seo-draft-run",
+  "period": "2026-11-06",
+  "observed_at": "2026-11-05T22:17:25.617Z",
+  "work_id": "C-005",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Change brief for iching-oracle crawl basics: FastAPI routes for robots.txt and sitemap.xml, the missing meta description, canonical, Open Graph and JSON-LD head tags, an optional clearer title, and the per hexagram page opening noted for C-006",
+  "artifacts": [
+    "drafts/c-005-iching-crawl-basics/brief.md",
+    "drafts/c-005-iching-crawl-basics/meta.json"
+  ],
+  "blockers": [],
+  "next_action": "Dan or Web Dev applies the brief to /workspace/iching/release and redeploys; seo-index-sweep verifies live",
+  "next_check": "2026-11-09",
+  "verified_artifacts": [
+    {
+      "path": "drafts/c-005-iching-crawl-basics/brief.md",
+      "sha256": "d45db6040b29a3074c1e54abc855596447d1380568c57614586161c1c28852ae"
+    },
+    {
+      "path": "drafts/c-005-iching-crawl-basics/meta.json",
+      "sha256": "2830e77e194db2ca1b998646ecf9a92bfd5e84735fae3b5b911e37aafed290c4"
+    }
+  ]
+}

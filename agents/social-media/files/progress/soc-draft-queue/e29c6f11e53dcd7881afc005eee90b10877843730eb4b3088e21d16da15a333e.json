@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "routine": "soc-draft-queue",
+  "period": "2026-11-05",
+  "observed_at": "2026-11-05T09:21:00+10:00",
+  "work_id": "draft-S-010",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Tomorrow's DEV slot S-010 on the Pegasus OS pillar has a copy-checked short-note draft ready for Dan to read or hold; thin because no unspent material exists.",
+  "artifacts": [
+    "queue/2026-11-05-dev.md"
+  ],
+  "blockers": [],
+  "next_action": "soc-material-sweep to capture new material so later slots are not short notes; soc-publish-run leaves it held until a destination is on the publish allow list",
+  "next_check": "2026-11-06",
+  "verified_artifacts": [
+    {
+      "path": "queue/2026-11-05-dev.md",
+      "sha256": "943dcad1d83aacf314069e7023704a0611693b50b76aaf0e663d12941a2fbbf5"
+    }
+  ]
+}

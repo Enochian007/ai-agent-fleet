@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "routine": "sales-first-touch-drafts",
+  "period": "2026-11-05",
+  "observed_at": "2026-11-05T08:40:00+10:00",
+  "work_id": "first-touch-2026-11-05",
+  "expected": true,
+  "delivery": "advanced",
+  "business": "unmeasured",
+  "summary": "Two first touch emails for newly qualified segment-2 prospects passed copy-check and are queued for Dan to review and send by hand",
+  "artifacts": [
+    "queue/2026-11-05-first-touch.md"
+  ],
+  "blockers": [
+    {
+      "key": "mailbox-unnamed",
+      "step": "mailbox phase",
+      "kind": "input",
+      "owner": "member",
+      "evidence": "strategy/accounts.md ## Mailbox reads not settled",
+      "verified_at": "2026-11-05T08:39:00+10:00",
+      "next_action": "Dan names the mailbox his drafts should land in, in strategy/accounts.md",
+      "next_check": "2026-11-06"
+    }
+  ],
+  "next_action": "Dan reviews and sends queue/2026-11-05-first-touch.md, ticking each sent box",
+  "next_check": "2026-11-06",
+  "verified_artifacts": [
+    {
+      "path": "queue/2026-11-05-first-touch.md",
+      "sha256": "f6f3636e82b7516a4ae5ba6e0e0397564f24b2dbc262c1df01564b7eeada211a"
+    }
+  ]
+}

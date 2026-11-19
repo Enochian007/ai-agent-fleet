@@ -1,0 +1,30 @@
+{
+ "last_period": "2026-11-06",
+ "started": "2026-11-06T13:48:10+10:00",
+ "progress": [
+  "guard",
+  "preflight",
+  "ledgers-folded",
+  "mailbox-skipped (accounts.md ## Mailbox not settled; no Gmail/Outlook connector)",
+  "search-list-built (0; no non-null sent_on rows)",
+  "staleness-sweep (0 stale; 11 queued rows inside 5-day TTL)",
+  "selection (0 due)",
+  "record"
+ ],
+ "recipes": [],
+ "assumptions": [
+  "follow_up_interval_days absent, shipped default 4 used",
+  "touch_cap absent, shipped default 2 used",
+  "queued_ttl_days absent, shipped default 5 used",
+  "daily_target absent, shipped default 6 used",
+  "caps absent, shipped default threads_read 20, page_loads 30, composes 6 used",
+  "2026-11-03: staleness sweep ran on queue/2026-10-23-first-touch.md because sales-desk-standup reconciled it this morning with no ticks, and its rows were 11 days past queued_on against a 5 day TTL"
+ ],
+ "budget_minutes_used": 2,
+ "skeletonLog": [],
+ "next_entry_number": 1,
+ "mailbox_drafted": [],
+ "drafts_count_before": null,
+ "replies_read": [],
+ "search_cursor": null
+}

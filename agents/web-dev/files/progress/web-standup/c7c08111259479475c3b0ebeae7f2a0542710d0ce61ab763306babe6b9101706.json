@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "routine": "web-standup",
+  "period": "2026-11-04",
+  "observed_at": "2026-11-04T07:48:40+10:00",
+  "work_id": "morning-brief",
+  "expected": true,
+  "delivery": "completed",
+  "business": "unmeasured",
+  "summary": "Board reconciled with the member ticks closing C-016 to C-021 and the morning brief rewritten; the one open member decision is still C-022 (QuantumApp code root).",
+  "artifacts": [
+    "brief-latest.md",
+    "board/board.json",
+    "board/REVIEW-BOARD.md",
+    "web-latest.md"
+  ],
+  "blockers": [],
+  "next_action": "Member answers C-022; web-standup folds the tick next weekday",
+  "next_check": "2026-11-05",
+  "verified_artifacts": [
+    {
+      "path": "brief-latest.md",
+      "sha256": "5f777092e07ff58313d05cf58cb3da185dcbab4bd4f2c2315b926e57726c1819"
+    },
+    {
+      "path": "board/board.json",
+      "sha256": "0c9a4617dfa9426180644b812ffb05a3508fb4d2916361b3718f8896d326b2b7"
+    },
+    {
+      "path": "board/REVIEW-BOARD.md",
+      "sha256": "540f3c6f3bda6944d08c941221aa0872edb675876c070c13a957a39d943a1598"
+    },
+    {
+      "path": "web-latest.md",
+      "sha256": "61da1ca5634007f4edcb960894658bdce63e40b727894fa371819c106df07c93"
+    }
+  ]
+}
